@@ -1,0 +1,67 @@
+.itemRow {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.leftItem {
+  padding: 24px 0;
+  background: var(--text-white);
+  border: 1px solid var(--elements-deviders);
+  border-radius: 8px;
+
+  .leftHeading {
+    display: flex;
+    align-items: center;
+    padding: 0 24px 12px;
+    border-bottom: 1px solid var(--elements-deviders);
+    margin-bottom: 24px;
+
+    :global {
+      .special {
+        margin-left: auto;
+      }
+    }
+  }
+
+  .leftRow {
+    padding: 0 24px 12px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--elements-deviders);
+
+    .image {
+      margin-right: 12px;
+    }
+  }
+
+  .leftText {
+    display: flex;
+    gap: 12px;
+    padding: 12px 24px;
+    justify-content: flex-end;
+    border-bottom: 1px solid var(--elements-deviders);
+
+    .heading {
+      font-weight: 600;
+    }
+  }
+
+  .lastText {
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #666;
+
+    svg {
+      color: #666;
+    }
+  }
+
+  .leftSubRow {
+    display: flex;
+    gap: 12px;
+    margin-left: auto;
+  }
+}

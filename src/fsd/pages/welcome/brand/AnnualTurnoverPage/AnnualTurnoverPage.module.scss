@@ -1,0 +1,39 @@
+.subtitle {
+  color: #666;
+  margin-top: 36px;
+
+  @media (max-width: 768px) {
+    font-size: 18px;
+  }
+}
+
+.subtitle:first-child {
+  margin-top: 0px;
+}
+
+.row {
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--fourlyColor);
+  margin-right: 30px;
+  margin-bottom: 20px;
+  padding: 26px 40px;
+}
+
+.btnsRow {
+  display: flex;
+  gap: 7px;
+
+  @media (max-width: 768px) {
+    button,
+    a {
+      flex: 0 1 50%;
+    }
+  }
+}
+
+.container {
+  margin: 0 16px;
+}

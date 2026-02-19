@@ -1,0 +1,19 @@
+.brandInfoSection {
+  margin-top: 96px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  background: #42594f1a;
+
+  p {
+    margin-right: 60px;
+    font-size: 16px;
+    color: var(--additional-8th);
+    width: 678px;
+    line-height: 24px;
+  }
+
+  button {
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,67 @@
+.heading {
+  font-family: var(--secondaryFont);
+  color: var(--graySlaceColor);
+}
+
+.h7 {
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0.39px;
+  text-transform: uppercase;
+  color: var(--text-dark);
+}
+
+.h6 {
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 18px;
+}
+.h5,
+.h5Secondary {
+  font-family: var(--thirdly-font);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.h5Secondary {
+  text-decoration: underline;
+}
+
+.h4 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+}
+.h3 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 30px;
+  font-family: var(--thirdly-font);
+}
+
+.h3Secondary {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 30px;
+  font-family: var(--thirdly-font);
+}
+
+.h2 {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 50px;
+  font-family: var(--secondaryFont);
+}
+
+.h1 {
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 60px;
+  font-family: var(--secondaryFont);
+}

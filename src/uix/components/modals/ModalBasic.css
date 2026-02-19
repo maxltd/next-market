@@ -1,0 +1,48 @@
+.uix-modal-basic {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: -9999;
+  opacity: 0;
+  transition:
+    opacity 0.3s,
+    z-index 0s 0.3s;
+}
+
+.uix-modal-basic.uix--visible {
+  opacity: 1;
+  z-index: 9999;
+  transition: opacity 0.3s;
+}
+
+.uix-modal-basic__modal {
+  position: relative;
+  width: var(--modal-width, 50vw);
+  padding: var(--modal-padding, 0);
+  background: var(--modal-background, transparent);
+  border: var(--modal-border, none);
+}
+
+.uix-modal-basic__close {
+  position: absolute;
+  cursor: pointer;
+  top: var(--modal-close-top, auto);
+  right: var(--modal-close-right, auto);
+  font-size: var(--modal-close-font-size, inherit);
+  color: var(--modal-close-color, inherit);
+}
+
+.uix-modal-basic__heading {
+  text-align: var(--modal-heading-text-align, left);
+  margin: var(--modal-heading-margin, 0);
+  font-family: var(--modal-heading-font-family, inherit);
+  font-size: var(--modal-heading-font-size, inherit);
+  font-weight: var(--modal-heading-font-weight, inherit);
+  color: var(--modal-heading-color, inherit);
+}

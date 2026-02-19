@@ -1,0 +1,129 @@
+.section {
+  position: absolute;
+  z-index: 2;
+  background: var(--background-main, #fcfcfc);
+  right: 0;
+  top: 0;
+  display: none;
+
+  .basketIcon {
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #000;
+    border-right: none;
+    top: calc(50% - 25px);
+    right: 0;
+    position: fixed;
+  }
+
+  .closeIcon {
+    display: none;
+  }
+
+  .content {
+    position: relative;
+    z-index: 200;
+
+    .title {
+      padding: 17px 12px 12px;
+      border-bottom: 1px solid var(--elements-deviders);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .items {
+      margin-bottom: 180px;
+
+      .item {
+        margin-top: 12px;
+        padding: 0 12px 12px;
+        border-bottom: 1px solid var(--elements-deviders);
+
+        .icon {
+          color: var(--text-white);
+        }
+
+        .box {
+          color: #666;
+          display: flex;
+
+          svg {
+            cursor: pointer;
+          }
+
+          p {
+            color: #666;
+          }
+        }
+
+        .price {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 8px;
+
+          p {
+            color: #666;
+          }
+        }
+      }
+    }
+
+    .basketContent {
+      max-width: 240px;
+      width: 100vw;
+      margin-left: 40px;
+    }
+
+    .finalSection {
+      margin-top: 180px;
+      background: #ebebeb;
+
+      p {
+        padding: 12px 0 12px 24px;
+        border-bottom: 1px solid var(--elements-deviders);
+      }
+
+      button {
+        margin-left: 24px;
+        margin-top: 16px;
+        margin-bottom: 20px;
+      }
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    width: 1px;
+    top: 0;
+    bottom: 0;
+    background: var(--elements-deviders);
+  }
+
+  @media (max-width: 1455px) {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-top: 16px;
+
+    .closeIcon {
+      display: block;
+    }
+
+    .basketIcon {
+      display: flex;
+    }
+
+    .hidden {
+      display: none;
+    }
+  }
+}

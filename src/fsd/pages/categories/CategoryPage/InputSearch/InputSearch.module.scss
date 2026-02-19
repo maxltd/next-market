@@ -1,0 +1,91 @@
+.searchContainer {
+  position: relative;
+  padding: 4px;
+
+  &.autocompleteEnabled {
+    border-radius: 4px 4px 0 0;
+    background: #f7f7f7;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    transition: border-radius .3s ease-in-out;
+
+    .label input {
+      background: #fcfcfc;
+    }
+
+    .autocompleteContainer {
+      display: flex;
+    }
+  }
+
+  .label {
+    position: relative;
+    display: block;
+
+    :global {
+      input {
+        height: 42px;
+        display: block;
+        background: var(--fourlyColor);
+        border-bottom: 2px solid #ebebeb;
+        border-radius: 4px;
+        padding-left: 1.0666rem;
+        padding-right: 2.4rem;
+        color: #000;
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.5;
+        width: 100%;
+
+        &::placeholder {
+          color: var(--lightGraySearchColor);
+          font-family: var(--primaryFont);
+          font-size: 1rem;
+          font-weight: 400;
+        }
+      }
+
+      svg {
+        position: absolute;
+        color: #666;
+        font-size: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 14px;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .autocompleteContainer {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--fourlyColor);
+    border-radius: 0 0 4px 4px;
+    z-index: 1;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    padding: 8px 0 10px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    align-self: stretch;
+
+    .autocompleteItem {
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #000;
+
+      .highlight {
+      font-weight: 700;
+      }
+
+      svg {
+        margin-right: 1.0666rem;
+      }
+    }
+  }
+}

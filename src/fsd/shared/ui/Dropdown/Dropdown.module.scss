@@ -1,0 +1,31 @@
+.dropdown {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--elements-deviders);
+
+  svg {
+    color: #666666;
+    font-size: 25px;
+    height: 24px;
+    width: 24px;
+  }
+
+  &.active {
+    .iconsWrapper {
+      margin-bottom: 12px;
+    }
+  }
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  max-width: 155px;
+  position: relative;
+}
+
+.iconsWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}

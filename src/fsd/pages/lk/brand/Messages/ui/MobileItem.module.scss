@@ -1,0 +1,44 @@
+.table {
+  font-family: var(--thirdly-font);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 12px;
+  gap: 12px;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  background: #fcfcfc;
+
+  h5 {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+
+  p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+  }
+}
+
+.date {
+  color: #666666;
+}
+
+.overflow {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}

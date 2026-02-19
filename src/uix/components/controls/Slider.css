@@ -1,0 +1,61 @@
+.slider {
+  position: relative;
+  width: calc(100% - 16px);
+  height: 20px;
+  margin: 10px auto;
+}
+
+.slider p {
+  margin-bottom: 10px;
+}
+
+.slider-flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.slider-flex-container input {
+  width: 100%;
+  border: 1px solid rgba(156, 163, 175, 0.60);
+  background: #FFF;
+  padding: 11px 10px 11px 12px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.slider-flex-container button {
+  font-size: 12px !important;
+  width: 50%;
+  padding: 0;
+  height: 34px;
+}
+
+.slider-track {
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #ddd;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.slider-range {
+  position: absolute;
+  height: 4px;
+  background: #000;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.slider-thumb {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: #000;
+  border-radius: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}

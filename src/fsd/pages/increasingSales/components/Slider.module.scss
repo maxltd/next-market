@@ -1,0 +1,61 @@
+.slider {
+  position: relative;
+  max-width: 1440px;
+  width: 100%;
+
+  div {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.image {
+  width: 708px;
+  height: 475px;
+  object-fit: cover;
+}
+
+.swiperSlide {
+  text-align: center;
+}
+
+.arrowRight {
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 53%;
+  right: 20.5%;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+
+  svg {
+    font-size: 16px;
+    height: auto;
+  }
+}
+
+.arrowLeft {
+  z-index: 99999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 53%;
+  left: 20.5%;
+  background: #fff;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  svg {
+    font-size: 16px;
+    height: auto;
+    transform: rotate(180deg);
+  }
+}

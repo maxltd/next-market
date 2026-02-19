@@ -1,0 +1,162 @@
+.uix-smart-text-field {
+  display: block;
+  width: var(--width, 100%);
+}
+
+.uix-smart-text-field__head {
+  display: flex;
+  align-items: center;
+  margin: var(--head-margin, 0);
+}
+
+.uix-smart-text-field__label {
+  width: 100%;
+  display: block;
+  font-family: var(--label-font-family, inherit);
+  font-size: var(--label-font-size, inherit);
+  font-weight: var(--label-font-weight, inherit);
+  line-height: var(--label-line-height, normal);
+  color: var(--label-color, inherit);
+}
+
+.uix-smart-text-field.uix--disabled .uix-smart-text-field__label {
+  color: var(--label-color-disabled, var(--label-color, inherit));
+}
+
+.uix-smart-text-field.uix--error .uix-smart-text-field__label {
+  color: var(--label-color-error, var(--label-color, inherit));
+}
+
+.uix-smart-text-field__symbols-length {
+  margin-left: auto;
+  font-family: var(--symbols-length-font-family, inherit);
+  font-size: var(--symbols-length-font-size, inherit);
+  font-weight: var(--symbols-length-font-weight, inherit);
+  line-height: var(--symbols-length-line-height, normal);
+  color: var(--symbols-length-color, inherit);
+}
+
+.uix-smart-text-field__inner {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border: var(--input-border, none);
+  border-radius: var(--input-border-radius, 0);
+  background: var(--input-background, transparent);
+  transition:
+    color 0.3s,
+    border-color 0.3s,
+    background-color 0.3s;
+}
+
+.uix-smart-text-field__inner:hover {
+  border: var(--input-border-hover, var(--input-border-focus, var(--input-border, none)));
+  color: var(--input-color-hover, var(--input-color-focus, var(--input-color, inherit)));
+}
+
+.uix-smart-text-field__inner:has(.uix-smart-text-field__input:focus) {
+  border: var(--input-border-focus, var(--input-border, none));
+  color: var(--input-color-focus, var(--input-color, inherit));
+  background: var(--input-background-focus, var(--input-background, transparent));
+}
+
+.uix-smart-text-field.uix--disabled .uix-smart-text-field__inner {
+  border: var(--input-border-disabled, var(--input-border, none));
+  background: var(--input-background-disabled, var(--input-background, transparent));
+}
+
+.uix-smart-text-field.uix--error .uix-smart-text-field__inner {
+  border: var(--input-border-error, var(--input-border, none));
+  color: var(--input-color-error, var(--input-color, inherit));
+  background: var(--input-background-error, var(--input-background, transparent));
+}
+
+.uix-smart-text-field__input {
+  width: 100%;
+  display: block;
+  padding: var(--input-padding, 0 var(--input-padding-x, 0));
+  height: var(--input-height, auto);
+  min-height: var(--input-min-height, 0);
+  font-family: var(--input-font-family, inherit);
+  font-size: var(--input-font-size, inherit);
+  font-weight: var(--input-font-weight, inherit);
+  text-align: var(--input-text-align, left);
+  color: var(--input-color, inherit);
+  flex: 1;
+}
+
+.uix-smart-text-field__input::placeholder {
+  font-family: var(--input-font-family, inherit);
+  font-size: var(--input-font-size, inherit);
+  font-weight: var(--input-font-weight, inherit);
+  text-align: var(--input-text-align, left);
+  color: var(--input-placeholder-color, inherit);
+}
+
+.uix-smart-text-field.uix--disabled .uix-smart-text-field__input::placeholder {
+  color: var(--input-placeholder-color-disabled, inherit);
+}
+
+.uix-smart-text-field.uix--disabled .uix-smart-text-field__input {
+  color: var(--input-color-disabled, var(--input-color, inherit));
+}
+
+.uix-smart-text-field.uix--without-arrows .uix-smart-text-field__input {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.uix-smart-text-field.uix--without-arrows .uix-smart-text-field__input::-webkit-outer-spin-button,
+.uix-smart-text-field.uix--without-arrows .uix-smart-text-field__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.uix-smart-text-field__help-text {
+  width: 100%;
+  font-family: var(--help-font-family, inherit);
+  font-size: var(--help-font-size, inherit);
+  font-weight: var(--help-font-weight, inherit);
+  text-align: var(--help-text-align, left);
+  color: var(--help-color, inherit);
+  margin: var(--help-margin, 0);
+}
+
+.uix-smart-text-field.uix--error .uix-smart-text-field__help-text {
+  color: var(--help-error-color, var(--help-color, inherit));
+}
+
+.uix-smart-text-field__suffix-container {
+  display: flex;
+  align-items: center;
+  padding: var(--suffix-container-padding, 0);
+}
+
+.uix-smart-text-field.uix--textarea .uix-smart-text-field__suffix-container {
+  position: absolute;
+  top: var(--suffix-container-top, 0);
+  right: var(--suffix-container-right, 0);
+}
+
+.uix-smart-text-field__suffix {
+  font-family: var(--suffix-text-font-family, inherit);
+  font-size: var(--suffix-text-font-size, inherit);
+  font-weight: var(--suffix-text-font-weight, inherit);
+  color: var(--suffix-text-color, inherit);
+  margin: var(--suffix-text-margin, 0);
+}
+
+.uix-smart-text-field__success-icon,
+.uix-smart-text-field__error-icon {
+  font-size: var(--suffix-icon-font-size, inherit);
+  margin: var(--suffix-icon-margin, 0);
+}
+
+.uix-smart-text-field__success-icon {
+  color: var(--suffix-icon-success-color, var(--suffix-text-color, inherit));
+}
+
+.uix-smart-text-field__error-icon {
+  color: var(--suffix-icon-error-color, var(--suffix-text-color, inherit));
+}

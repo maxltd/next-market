@@ -1,0 +1,17 @@
+.wrapper {
+  position: relative;
+}
+
+.stepsWrapper {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+.column {}
+
+.completedStep {
+  display: flex;
+  justify-content: center;
+  padding-top: 36px;
+}

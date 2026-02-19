@@ -1,0 +1,2 @@
+[*.{js,jsx,ts,tsx,scss,css,sass,less}]
+quote_type = single

@@ -1,0 +1,99 @@
+.table {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 44px;
+  max-width: 1368px;
+  min-height: 388px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  background: var(--background-main);
+}
+
+.returnBackButton {
+  margin: 43px 0 21px;
+}
+
+.header {
+  h5 {
+    line-height: 20px;
+    letter-spacing: 0.16px;
+    font-size: 16px;
+  }
+}
+
+.description {
+  margin-top: 12px;
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  text-align: center;
+  color: var(--text-secondary-dark);
+  line-height: 20px;
+}
+
+.textBlock {
+  margin-top: 24px;
+  max-width: 1368px;
+  width: 100%;
+  padding: 24px;
+  background: var(--background-main);
+  font-family: var(--thirdly-font);
+
+  p {
+    letter-spacing: 0.5px;
+    color: #000;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+  }
+
+  span {
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 768px) {
+  .returnBackButton {
+    margin-bottom: 12px;
+    margin-top: 24px;
+  }
+
+  .textBlock {
+    padding: 12px;
+    background: transparent;
+  }
+
+  .aboutPotentialBuyers {
+    .text {
+      line-height: 20px;
+      color: #000;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+
+      span {
+        font-weight: 600;
+      }
+    }
+  }
+
+  .table {
+    min-height: 358px;
+    margin-top: 24px;
+
+    .header {
+      h5 {
+        line-height: 20px;
+        letter-spacing: 0.16px;
+        font-size: 15px;
+      }
+
+      .description {
+        margin-top: 8px;
+        font-size: 13px;
+      }
+    }
+  }
+}

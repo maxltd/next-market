@@ -1,0 +1,19 @@
+.box {
+  margin-top: 24px;
+  box-shadow: 6px 0px 0px 0px rgba(164, 21, 23, 0.8) inset;
+
+  .boxContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    a {
+      margin-left: 12px;
+      white-space: nowrap;
+    }
+  }
+
+  .text {
+    max-width: 500px;
+  }
+}

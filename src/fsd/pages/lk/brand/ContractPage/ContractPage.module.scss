@@ -1,0 +1,143 @@
+.header {
+  display: flex;
+  align-items: center;
+  padding: 24px;
+  background: var(--text-white);
+
+  .title {
+    margin-right: 24px;
+  }
+
+  .step {
+    margin-left: auto;
+    font-family: var(--thirdly-font);
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 36px;
+    letter-spacing: 0.3px;
+  }
+}
+
+.columns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 90px;
+
+  @media (max-width: 1200px) {
+    flex-wrap: wrap;
+  }
+
+  .column {
+    flex: 0 1 35%;
+    padding: 0 24px 24px 24px;
+    background: var(--text-white);
+
+    .title {
+      margin-bottom: 8px;
+      margin-top: 24px;
+      font-family: var(--thirdly-font);
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 18px;
+    }
+
+    .ul {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--elements-deviders);
+
+      .li {
+        position: relative;
+        padding-left: 24px;
+      }
+
+      .li::before {
+        content: '';
+        position: absolute;
+        width: 2px;
+        height: 2px;
+        border-radius: 50%;
+        background: var(--text-dark);
+        left: 10px;
+        top: 9px;
+      }
+    }
+
+    p {
+      font-family: var(--thirdly-font);
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    :global {
+      .uix-x-button-secondary {
+        width: 100%;
+        margin-top: 24px;
+      }
+    }
+
+    @media (max-width: 1200px) {
+      flex: 0 1 100%;
+    }
+  }
+
+  .item {
+    flex: 0 1 64%;
+
+    @media (max-width: 1200px) {
+      flex: 0 1 100%;
+    }
+
+    .thanks,
+    .financies {
+      background: var(--text-white);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .financies {
+      .text {
+        color: #666666;
+        margin-bottom: 24px;
+      }
+
+      :global {
+        .uix-x-button-thirdly {
+          width: 100%;
+          margin-top: 24px;
+        }
+      }
+
+      .input {
+        width: 100%;
+        margin-bottom: 8px;
+      }
+    }
+
+    .thanks {
+      border-radius: 2px;
+      box-shadow: 6px 0px 0px 0px rgba(15, 122, 64, 0.6) inset;
+
+      @media (max-width: 1200px) {
+        margin-top: 24px;
+      }
+
+      @media (max-width: 768px) {
+        box-shadow: 0px 3px 0px 0px rgba(15, 122, 64, 0.6) inset;
+      }
+
+      .text {
+        font-size: 12px;
+      }
+    }
+
+    .title {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+.btn {
+  height: 34px;
+}

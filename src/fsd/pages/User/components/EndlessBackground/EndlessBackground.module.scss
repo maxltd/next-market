@@ -1,0 +1,128 @@
+.footer {
+  background: var(--additional-8th);
+  padding: 72px 0;
+  color: var(--whiteColor);
+  position: relative;
+  z-index: 1;
+
+  .row {
+    max-width: 1440px;
+    margin: 72px auto;
+    display: flex;
+    gap: 24px;
+
+    @media (max-width: 1150px) {
+      flex-wrap: wrap;
+
+      margin-top: 0;
+      // margin-bottom: 0;
+    }
+  }
+
+  .item {
+    color: var(--whiteColor);
+    max-width: 586px;
+    margin: 0 auto;
+    flex: 0 1 50%;
+
+    @media (max-width: 1150px) {
+      flex: 0 1 100%;
+    }
+
+    .itemText {
+      font-family: var(--primaryFont);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 32px;
+
+      @media (max-width: 768px) {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 21px;
+      }
+    }
+
+    .form {
+      margin-top: 36px;
+      display: flex;
+      align-items: center;
+
+      @media (max-width: 1150px) {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        bottom: 31px;
+        gap: 12px;
+        left: 50%;
+        transform: translate(-50%);
+      }
+
+      input {
+        width: 100%;
+
+        @media (max-width: 1150px) {
+          width: 580px;
+        }
+
+        @media (max-width: 768px) {
+          width: 500px;
+        }
+
+        @media (max-width: 520px) {
+          width: 350px;
+        }
+
+        @media (max-width: 370px) {
+          width: 300px;
+        }
+      }
+
+      button {
+        margin-left: 8px;
+
+        @media (max-width: 1150px) {
+          width: 580px;
+          margin-left: 0;
+        }
+
+        @media (max-width: 768px) {
+          width: 500px;
+        }
+
+        @media (max-width: 520px) {
+          width: 350px;
+        }
+
+        @media (max-width: 370px) {
+          width: 300px;
+        }
+      }
+    }
+
+    .text {
+      color: var(--whiteColor);
+
+      @media (max-width: 768px) {
+        font-size: 20px;
+        line-height: 28px;
+      }
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: var(--whiteColor);
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: var(--additional-8th);
+    bottom: 0;
+    top: 0;
+    left: -10000px;
+    right: -10000px;
+    z-index: -1;
+  }
+}

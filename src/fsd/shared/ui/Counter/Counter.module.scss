@@ -1,0 +1,47 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  user-select: none;
+
+  .toggle {
+    font-size: 0;
+    cursor: pointer;
+
+    .minusIcon {
+      width: 20px;
+      height: auto;
+      color: #999999;
+    }
+
+    .plusIcon {
+      width: 16px;
+      height: 16px;
+      color: var(--text-dark);
+    }
+  }
+
+  .count {
+    padding: 4px 8px;
+    min-width: 40px;
+    text-align: center;
+    min-height: 40px;
+    line-height: 40px;
+    border: 1px solid #f2f2f4;
+  }
+}
+
+.disabled {
+  pointer-events: none;
+
+  .count {
+    color: #999999;
+    background: #fcfcfc;
+  }
+
+  .toggle {
+    .plusIcon {
+      color: #999999;
+    }
+  }
+}

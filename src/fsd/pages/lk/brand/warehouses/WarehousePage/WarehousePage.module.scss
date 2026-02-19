@@ -1,0 +1,196 @@
+.columns {
+  position: relative;
+  display: flex;
+  margin-bottom: 72px;
+
+  @media (max-width: 1024px) {
+    flex-wrap: wrap;
+  }
+
+  .left {
+    min-width: 340px;
+    width: 340px;
+
+    @media (max-width: 1200px) {
+      min-width: 200px;
+      width: 200px;
+    }
+
+    @media (max-width: 1024px) {
+      margin-bottom: 12px;
+    }
+  }
+
+  .right {
+    padding: 24px;
+    background: var(--primaryColor);
+    height: fit-content;
+
+    .box {
+      display: flex;
+      align-items: center;
+      margin-top: 24px;
+      margin-bottom: 24px;
+      gap: 24px;
+
+      @media (max-width: 1000px) {
+        flex-wrap: wrap;
+
+        .inputBig {
+          width: 100%;
+
+          @media (max-width: 1000px) {
+            flex: 0 1 100%;
+          }
+        }
+      }
+    }
+
+    .inputLong {
+      width: 100%;
+    }
+
+    .inputBig {
+      flex: 0 1 75%;
+
+      input {
+        width: 100%;
+      }
+    }
+
+    .inputSmall {
+      margin-left: 24px;
+      flex: 0 1 25%;
+
+      @media (max-width: 1000px) {
+        flex: 0 1 100%;
+        margin-left: 0;
+      }
+
+      input {
+        width: 100%;
+      }
+    }
+
+    .inputThree {
+      flex-shrink: 0;
+      flex-grow: 1;
+
+      @media (max-width: 1000px) {
+        margin-right: 0;
+      }
+
+      input {
+        width: 100%;
+
+        @media (max-width: 1000px) {
+          min-width: 100%;
+        }
+      }
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    height: 1px;
+    background: #9ca3af;
+    left: -1000px;
+    right: -10000px;
+    bottom: -32px;
+  }
+}
+
+.boxInputHalf {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+
+  @media (max-width: 1000px) {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+
+  .inputHalf {
+    flex: 0 1 100%;
+
+    input {
+      width: 100%;
+    }
+  }
+}
+
+.checkbox {
+  margin-top: 24px;
+}
+
+.text {
+  color: #666;
+  margin-top: 10px;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+
+  :global {
+    .uix-x-button-cancel {
+      @media (max-width: 1000px) {
+        flex: 0 1 32%;
+      }
+    }
+
+    .uix-x-button-thirdly {
+      margin-left: auto;
+
+      @media (max-width: 1000px) {
+        flex: 0 1 65%;
+      }
+    }
+  }
+}
+
+.select {
+  margin-bottom: 24px;
+  margin-top: 24px;
+  display: flex;
+  height: 45px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+
+  svg {
+    color: var(--text-dark);
+  }
+
+  span {
+    display: none;
+  }
+}
+
+.option {
+  height: 20px;
+  padding: 0px 15px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.classNameLabel {
+  margin-bottom: -8px;
+  margin-top: 12px;
+}
+
+.isSelectedOption {
+  height: 20px;
+  padding: 0px 15px;
+  background: #9ca3af;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.menu {
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  background: var(--background-main);
+}
+
+.inputLongWrapper {
+  margin-bottom: 24px;
+}

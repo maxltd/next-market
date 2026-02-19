@@ -1,0 +1,25 @@
+.subheader {
+  margin-left: 10px;
+  margin-bottom: 24px;
+  color: #666;
+}
+
+.card_wrapper {
+  margin-bottom: 36px;
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+
+  @media (max-width: 426px) {
+    a,
+    button {
+      width: 50%;
+    }
+  }
+}
+
+.wrapper {
+  margin: 0 10px;
+}

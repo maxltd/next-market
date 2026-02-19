@@ -1,0 +1,78 @@
+.container {
+  max-width: 708px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.btns {
+  display: flex;
+  gap: 7px;
+
+  @media (max-width: 426px) {
+    a,
+    button {
+      width: 50%;
+    }
+  }
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 50px;
+  position: relative;
+
+  .inputWrapper {
+    margin-top: 24px;
+    width: 100%;
+  }
+
+  .input {
+    max-width: 708px;
+  }
+}
+
+.label {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+  margin-bottom: 10px;
+}
+
+.select {
+  margin-top: 12px;
+  margin-bottom: 24px;
+  display: flex;
+  max-width: 708px;
+  height: 45px;
+  border: 1px solid #bab8b3;
+
+  svg {
+    color: var(--text-dark);
+  }
+
+  span {
+    display: none;
+  }
+}
+
+.option {
+  height: 20px;
+  padding: 0px 15px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.isSelectedOption {
+  height: 20px;
+  padding: 0px 15px;
+  background: #9ca3af;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.menu {
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  background: var(--background-main);
+}

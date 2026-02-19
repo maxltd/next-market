@@ -1,0 +1,27 @@
+.wrapper {
+  min-height: 100vh;
+  flex-grow: 1;
+  background: var(--background-main);
+}
+
+.container {
+  max-width: var(--containerMaxlWidthXxl);
+  padding: 0 var(--containerXPaddingsXxl);
+  width: 100%;
+  flex-grow: 1;
+  margin: 0 auto;
+}
+
+@media (max-width: 1560px) {
+  .container {
+    margin: 0 auto;
+    max-width: 1132px;
+  }
+}
+
+@media (max-width: 1160px) {
+  .container {
+    margin: 0 auto;
+    max-width: 940px;
+  }
+}

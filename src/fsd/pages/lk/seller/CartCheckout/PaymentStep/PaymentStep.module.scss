@@ -1,0 +1,25 @@
+.wrapper {
+  position: relative;
+  border-radius: 8px 8px 0 0;
+  background: #FCFCFC;
+}
+
+.header {
+  border: 1px solid #9CA3AF33;
+  border-radius: 8px 8px 0 0;
+  padding: 24px;
+
+  p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+}
+
+.paymentItem {
+  border-bottom: 1px solid #9CA3AF33;
+}
+
+.error {
+  margin-bottom: 24px;
+}

@@ -1,0 +1,34 @@
+.label {
+  display: block;
+  width: 100%;
+  position: relative;
+
+  :global {
+    input {
+      height: 2.6666rem;
+      display: block;
+      background: var(--fourlyColor);
+      border-radius: 4px;
+      padding-left: 1.0666rem;
+      padding-right: 2.4rem;
+      color: var(--lightGraySearchColor);
+      width: 100%;
+      border: 1px solid var(--elements-deviders);
+
+      &::placeholder {
+        color: var(--lightGraySearchColor);
+        font-family: var(--primaryFont);
+        font-size: 1rem;
+      }
+    }
+
+    svg {
+      position: absolute;
+      color: #666;
+      font-size: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 14px;
+    }
+  }
+}

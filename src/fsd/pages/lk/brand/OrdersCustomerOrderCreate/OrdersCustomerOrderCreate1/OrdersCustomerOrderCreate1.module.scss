@@ -1,0 +1,63 @@
+.box {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.boxHeading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--elements-deviders);
+}
+
+.subheading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.input {
+  width: 100px;
+  margin-left: auto;
+}
+
+.subinput {
+  font-size: 13px;
+  color: #666;
+}
+
+.longInputWrapper {
+  margin-top: 24px;
+}
+
+.longInput {
+  width: 100%;
+}
+
+.inputs {
+  margin-top: 24px;
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.inputShortWrapper {
+  width: 100%;
+  flex: 0 1 33%;
+}
+
+.shortInput {
+  width: 100%;
+}
+
+.text {
+  white-space: nowrap;
+}
+
+.btn {
+  display: flex;
+  margin-left: auto;
+  margin-bottom: 24px;
+}

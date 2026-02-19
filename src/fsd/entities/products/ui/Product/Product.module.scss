@@ -1,0 +1,21 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-family: var(--thirdly-font);
+  font-weight: 600;
+  letter-spacing: 0.39px;
+  line-height: 12px;
+  margin-right: 12px;
+
+  .itemHead {
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .itemSubHead {
+    margin-top: 6px;
+    font-size: 11px;
+  }
+}

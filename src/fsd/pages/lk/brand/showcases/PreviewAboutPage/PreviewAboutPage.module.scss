@@ -1,0 +1,115 @@
+.empty {
+  padding-top: 12px;
+}
+
+.alert {
+  color: var(--additional-7th);
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  padding: 12px;
+  background: #984f351a;
+  margin-bottom: 28px;
+  border-radius: 4px;
+}
+
+.breadcrumbs {
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--thirdly-font);
+
+  .mainPage {
+    color: var(--text-dark-text);
+  }
+
+  .navigateIcon {
+    width: 16px;
+    height: 16px;
+    rotate: 180deg;
+  }
+
+  .currentPage {
+    color: var(--text-numbrs);
+  }
+}
+
+.background {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.4) 100%),
+    rgba(0, 0, 0, 0.02);
+  height: 270px;
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    color: var(--text-white);
+
+    .buttons {
+      display: flex;
+      margin-left: auto;
+      gap: 8px;
+    }
+
+    .brandname {
+      font-family: var(--secondaryFont);
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 30px;
+    }
+
+    .city {
+      margin-top: 4px;
+      font-family: var(--thirdly-font);
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+    }
+
+    .image {
+      margin-right: 24px;
+      width: 112px;
+      height: 112px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+  }
+}
+
+.content {
+  margin-top: 24px;
+  padding-bottom: 96px;
+}
+
+.descriptionHeadeing {
+  margin-bottom: 24px;
+  text-align: center;
+  color: var(--text-dark, #000);
+  font-family: var(--secondaryFont);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.description {
+  text-align: center;
+  color: var(--text-dark, #000);
+  font-family: var(--thirdly-font);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.mainSlider {
+  margin-top: 96px;
+}

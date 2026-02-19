@@ -1,0 +1,26 @@
+.root {
+  --radio-icon-size: 10px;
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.icon {
+  color: #000000;
+}
+
+.radio {
+  border: 2px solid #000000;
+
+  &:checked {
+    background: none;
+  }
+
+  &:disabled {
+    border: 2px solid var(--text-light-gray-signature);
+  }
+}

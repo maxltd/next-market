@@ -1,0 +1,83 @@
+.cellPadding {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.cellPositioning {
+  vertical-align: middle;
+  text-align: center;
+}
+
+.cellFont {
+  font-family: var(--thirdly-font);
+}
+
+.table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+.tableBordered {
+  border: 1px solid #9CA3AF33;
+}
+
+.striped {
+  .bodyRow {
+    border: 0;
+  }
+
+  .bodyRow:nth-child(odd) {
+    background: #f2f2f4;
+  }
+}
+
+.headerRow {
+  background: #F2F2F4;
+}
+
+.headerCell {
+  composes: cellPadding;
+  composes: cellPositioning;
+  composes: cellFont;
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 14px;
+}
+
+.bodyRow {
+  .bordered {
+    border-bottom: 1px solid #9CA3AF33;
+  }
+}
+
+.bodyCell {
+  composes: cellPadding;
+  composes: cellPositioning;
+  composes: cellFont;
+}
+
+.fixed {
+  table-layout: fixed;
+}
+
+.alignLeft {
+  text-align: left;
+}
+
+.alignRight {
+  text-align: right;
+}
+
+.footerRow {}
+
+.footerCell {
+  composes: cellPadding;
+  composes: cellPositioning;
+  composes: cellFont;
+
+  text-align: left;
+}

@@ -1,0 +1,102 @@
+.missionStatement {
+  display: flex;
+  align-items: center;
+  margin-top: 80px;
+  background: #f2f2f4;
+  height: fit-content;
+
+  position: relative;
+  z-index: 2;
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: var(--thirdlyColor);
+    height: 100%;
+    z-index: -1;
+    left: -10000px;
+    right: -10000px;
+    bottom: 0;
+  }
+}
+
+.missionContent {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionContent {
+  max-width: 708px;
+  width: 100%;
+  margin-right: 120px;
+}
+
+.text {
+  margin-bottom: 14px;
+}
+
+.missionHeading {
+  font-family: var(--secondaryFont);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 132%;
+  letter-spacing: 0.34px;
+}
+
+.textSection {
+  p {
+    margin-top: 12px;
+    font-size: 18px;
+    font-family: var(--thirdly-font);
+  }
+}
+
+.missionForm {
+  padding-top: 30px;
+
+  :global {
+    .uix-x-button-thirdly {
+      margin-right: 8px;
+    }
+  }
+}
+.imageWrapper {
+  img {
+    object-fit: cover;
+    max-width: 536px;
+    width: 100%;
+    min-height: 540px;
+    height: 100%;
+    max-height: 636px;
+  }
+}
+
+@media (max-width: 1360px) {
+  .sectionContent {
+    max-width: 612px;
+  }
+
+  .missionHeading {
+    font-size: 30px;
+    line-height: normal;
+  }
+}
+
+@media (max-width: 1280px) {
+  .sectionContent {
+    max-width: 564px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .sectionContent {
+    max-width: 460px;
+  }
+
+  .missionHeading {
+    font-size: 24px;
+    line-height: normal;
+  }
+}

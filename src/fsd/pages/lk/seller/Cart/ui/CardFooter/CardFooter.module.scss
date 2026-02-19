@@ -1,0 +1,44 @@
+.footer {
+  padding: 14px 24px;
+  display: flex;
+  gap: 6px;
+  font-family: var(--thirdly-font);
+
+  .okayIcon {
+    color: green;
+    width: 16px;
+    height: auto;
+  }
+
+  .minPrice {
+    font-size: 12px;
+  }
+
+  .footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background: #ddb25433;
+    padding: 12px;
+    height: fit-content;
+
+    .footerText {
+      font-size: 12px;
+    }
+
+    .text {
+      font-size: 12px;
+      font-weight: 500;
+      margin-left: 10px;
+
+      svg {
+        font-size: 10px;
+        margin-left: 8px;
+      }
+    }
+  }
+
+  span {
+    font-weight: 700;
+  }
+}

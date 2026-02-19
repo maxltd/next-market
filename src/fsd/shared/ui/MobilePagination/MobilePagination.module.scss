@@ -1,0 +1,51 @@
+.box {
+  position: relative;
+  width: fit-content;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  border-radius: 0 0 8px 8px;
+}
+
+.pagination {
+  height: 36px;
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 12px;
+
+  .active {
+    padding: 11px 15.5px;
+  }
+
+  .page {
+    padding: 12px 15.5px;
+    border: 1px solid var(--background-thirdly);
+    cursor: pointer;
+    color: var(--text-light-gray-search);
+
+    &:nth-last-child(2) {
+      border-right: 2px solid var(--background-thirdly);
+    }
+
+    &:hover {
+      background: var(--background-thirdly);
+    }
+  }
+
+  .icon2 {
+    rotate: 180deg;
+  }
+
+  svg {
+    padding: 6px 4px;
+    font-size: 36px;
+    cursor: pointer;
+    color: var(--text-light-gray-signature);
+  }
+}

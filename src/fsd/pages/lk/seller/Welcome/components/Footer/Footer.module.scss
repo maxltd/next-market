@@ -1,0 +1,48 @@
+.section {
+  height: 430px;
+  background: var(--additional-8th);
+  font-family: var(--secondaryFont);
+  padding: 70px 0;
+}
+
+.wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.header {
+  color: var(--text-white);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.image {
+  display: block;
+  margin: 0 auto;
+}
+
+.description {
+  font-family: var(--primaryFont);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32px;
+  color: var(--text-white);
+  margin-top: 39px;
+  margin-bottom: 24px;
+
+  strong {
+    font-weight: 700;
+  }
+}
+
+.btn {
+  color: var(--text-dark);
+  background: var(--text-white);
+  border: none;
+
+  &:hover {
+    color: var(--text-dark);
+    background: var(--text-white);
+  }
+}

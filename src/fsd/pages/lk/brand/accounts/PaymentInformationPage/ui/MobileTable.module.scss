@@ -1,0 +1,59 @@
+.mobileTable {
+  display: none;
+  padding-bottom: 12px;
+
+  .item {
+    padding: 12px;
+    margin: 12px;
+    border: 1px solid #9ca3af33;
+    position: relative;
+
+    .status {
+      position: absolute;
+      right: 12px;
+      top: 12px;
+    }
+
+    .columns {
+      margin: 12px 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      .special {
+        flex: 0 1 100%;
+        margin-bottom: 12px;
+      }
+    }
+
+    h6 {
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 18px;
+      margin-bottom: 6px;
+    }
+
+    :global {
+      .uix-x-button-secondary {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        svg {
+          position: absolute;
+          right: 28px;
+          border-left: 1px solid var(--text-dark);
+          padding-left: 16px;
+          height: 34px;
+          max-width: 32px;
+          margin-left: auto;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}

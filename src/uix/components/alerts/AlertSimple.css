@@ -1,0 +1,5 @@
+.uix-alert-simple.uix--type-error {
+  color: var(--color-error, inherit);
+  background: var(--background-error, transparent);
+  border: var(--border-error, none);
+}

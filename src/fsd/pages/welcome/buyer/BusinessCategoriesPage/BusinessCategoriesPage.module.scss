@@ -1,0 +1,26 @@
+.subheader {
+  font-weight: 100;
+  font-size: 16px;
+  margin-bottom: 34px;
+  text-align: left;
+}
+
+.content_wrapper {
+  padding: 0 20px;
+
+  :global {
+    .special {
+      margin-top: 24px;
+
+      @media (max-width: 768px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.card_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}

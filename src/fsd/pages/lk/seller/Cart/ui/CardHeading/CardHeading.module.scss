@@ -1,0 +1,96 @@
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--elements-deviders);
+  padding: 12px 24px 12px 24px;
+
+  @media (max-width: 768px) {
+    flex-flow: row wrap;
+    padding: 14px 12px;
+    gap: 12px;
+  }
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+.previousPrice {
+  font-weight: 400;
+  text-decoration: line-through;
+  margin-right: 4px;
+  color: #666;
+}
+
+.infoWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex: 1;
+}
+
+.removeWrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 8px
+}
+
+.pricePlate {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.btnCheckout {
+  height: 34px;
+
+  @media (max-width: 768px) {
+    order: 2;
+    width: 100%;
+    margin-left: 0;
+    font-size: 12px;
+  }
+}
+
+.recycleBtn {
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+
+  &.mobile {
+    display: none;
+
+    @media (max-width: 768px) {
+      display: block;
+    }
+  }
+
+  &.desktop {
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+}
+
+.error {
+  font-size: 15px;
+  color: #a41517;
+  padding: 12px 24px;
+  border-bottom: 1px solid #f2f2f4;
+}

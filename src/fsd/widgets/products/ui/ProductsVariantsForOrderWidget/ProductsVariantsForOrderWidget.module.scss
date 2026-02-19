@@ -1,0 +1,128 @@
+.tableOuter {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.table {
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+
+  img {
+    margin-right: 12px;
+    border: 1px solid #ebebeb;
+  }
+}
+
+.rowGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.rowSpaceBetween {
+  justify-content: space-between;
+}
+
+.columnFirst {
+  max-width: 304px;
+}
+
+.columnSecond {
+  max-width: 80px;
+}
+
+.columnThird {
+  max-width: 190px;
+}
+
+.button svg {
+  margin-right: 6px;
+}
+
+.sort {
+  width: 100%;
+  max-width: 90px;
+  margin-right: 24px;
+}
+
+.marga {
+  color: #0f7a40;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 14px;
+}
+
+.description {
+  margin-top: 2px;
+  color: #666666;
+}
+
+.mobileCards {
+  font-family: var(--thirdly-font);
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+
+  .card {
+    padding: 12px 12px 48px;
+    border: 1px solid rgba(156, 163, 175, 0.2);
+    margin: 24px 0;
+    position: relative;
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 12px 0;
+
+      .margin {
+        color: var(--service-green);
+      }
+
+      .quanity {
+        & > div {
+          display: flex;
+          flex-wrap: wrap;
+
+          button {
+            width: 95%;
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+          }
+        }
+      }
+
+      h3 {
+        font-weight: 500;
+        max-width: 240px;
+      }
+    }
+
+    button {
+      height: 34px;
+      width: 100%;
+    }
+  }
+}
+
+.result {
+  text-align: center;
+  margin-top: 96px;
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+}

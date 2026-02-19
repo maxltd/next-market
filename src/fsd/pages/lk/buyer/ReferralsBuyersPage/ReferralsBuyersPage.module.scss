@@ -1,0 +1,44 @@
+.title {
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--elements-deviders);
+}
+
+.text {
+  padding: 24px 0;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+
+  .formField {
+    width: 100%;
+  }
+
+  :global {
+    .uix-x-button-new-color {
+      background: var(--additional-8th);
+      color: var(--whiteColor);
+      border: none;
+
+      &:hover {
+        border: none;
+        background: rgba(66, 89, 79, 0.8);
+      }
+    }
+  }
+
+  .btn {
+    height: 40px;
+  }
+
+  input {
+    height: 46px;
+
+    width: 100%;
+  }
+}

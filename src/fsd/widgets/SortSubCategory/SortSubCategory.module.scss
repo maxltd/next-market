@@ -1,0 +1,57 @@
+.nav {
+  font-family: var(--primaryFont);
+  max-width: 210px;
+  width: 100%;
+
+  h3 {
+    font-size: 20px;
+    font-family: var(--thirdly-font);
+  }
+
+  .back,
+  .item {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 16px;
+    font-family: var(--primaryFont);
+  }
+
+  .back {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: 8px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #000;
+
+    .icon {
+      font-size: 10px;
+      margin-right: 6px;
+      transform: rotate(180deg);
+    }
+  }
+
+  .item {
+    margin: 12px 0 0 46px;
+
+    a {
+      display: block;
+      width: fit-content;
+    }
+
+    span {
+      color: var(--text-dark);
+      font-size: 15px;
+    }
+  }
+
+  h5 {
+    font-family: var(--primaryFont);
+    margin-left: 10px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+  }
+}

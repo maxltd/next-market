@@ -1,0 +1,187 @@
+.mainWrapper {
+  padding-bottom: 96px;
+}
+
+.link {
+  color: var(--text-numbrs);
+}
+
+.mainSection {
+  .header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+
+    svg {
+      width: 8px;
+      height: 8px;
+    }
+
+    .main {
+      margin-right: 6px;
+    }
+
+    .submain {
+      margin-left: 6px;
+      color: #999;
+    }
+  }
+
+  .headBrand {
+    margin-bottom: 36px;
+  }
+
+  .contentWrapper {
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: 1024px) {
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 12px 0;
+    }
+  }
+}
+
+.mainCol {
+  width: calc(100% - 20px - 342px);
+  flex-shrink: 0;
+
+  @media (max-width: 1024px) {
+    width: 100%;
+    flex: 0 1 100%;
+    margin: 0 auto;
+  }
+}
+
+.arrow {
+  height: 24px;
+  position: relative;
+  right: 40px;
+  width: 24px;
+}
+
+.sliderr {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: var(--background-thirdly, #f2f2f4);
+    left: -10000px;
+    right: -10000px;
+    bottom: -60px;
+    top: -60px;
+  }
+}
+
+.mainSlider {
+  position: relative;
+
+  @media (max-width: 1024px) {
+    display: none;
+  }
+}
+
+.theArrow {
+  display: block;
+  position: absolute;
+  right: 180px;
+  z-index: 10000;
+  top: 235px;
+}
+
+.backgroundSection {
+  background: #f5f3ee;
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+  margin-top: 80px;
+
+  .backgroundImage {
+    background-size: contain;
+    width: 1440px;
+    height: 490px;
+    background-position: center;
+    position: relative;
+  }
+}
+
+.infoSection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-width: 708px;
+  margin: 150px auto 0 auto;
+  padding-bottom: 96px;
+
+  .brandInfoTitle {
+    font-family: var(--secondaryFont);
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .brandInfoText {
+    font-size: 16px;
+    color: var(--text-dark);
+    text-align: center;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+
+    left: -10000px;
+    right: -10000px;
+    bottom: 0;
+    border-bottom: 1px solid #9ca3af33;
+  }
+}
+
+.featureSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 96px 0;
+
+  .featureTitle {
+    font-family: var(--secondaryFont);
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+  }
+
+  .featureList {
+    margin-bottom: 30px;
+  }
+}
+
+.featureItem {
+  max-width: 370px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+
+  p {
+    font-size: 15px;
+    margin-left: 8px;
+  }
+
+  svg {
+    display: block;
+    margin-right: 5px;
+    color: #0f7a40;
+    font-size: 10px;
+  }
+}
+
+.mobileSlider {
+  display: none;
+  max-width: 1200px;
+  overflow: scroll;
+
+  @media (max-width: 1024px) {
+    display: flex;
+  }
+}

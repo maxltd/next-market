@@ -1,0 +1,374 @@
+.returnBackButton {
+  position: relative;
+  margin: 24px 0 32px;
+  padding-bottom: 32px;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.flex {
+  display: flex;
+  gap: 24px;
+
+  .left {
+    width: 32%;
+
+    .box {
+      height: fit-content;
+      margin-bottom: 24px;
+
+      .boxFlex {
+        display: flex;
+      }
+
+      :global {
+        .uix-x-button-thirdly {
+          margin-top: 24px;
+        }
+        .uix-x-button-size-m {
+          display: block;
+          margin-left: auto;
+        }
+
+        .special {
+          width: 100%;
+        }
+      }
+
+      .textarea {
+        max-width: 100%;
+        width: 100%;
+      }
+
+      .input {
+        width: 100%;
+      }
+    }
+
+    .leftText {
+      margin: 8px 0;
+      font-weight: 600;
+      position: relative;
+    }
+
+    .color {
+      color: #666;
+    }
+
+    .last {
+      margin-bottom: 48px;
+
+      &::after {
+        content: '';
+        position: absolute;
+        height: 1px;
+        left: 0;
+        bottom: -24px;
+        background: var(--elements-deviders);
+        width: 100%;
+      }
+    }
+
+    .leftFlex {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .status {
+        padding: 5px 8px;
+        border-radius: 2px;
+        white-space: nowrap;
+
+        &:nth-child(2) {
+          background: #0f7a401a;
+          color: #0f7a40;
+          border: 1px solid #0f7a40;
+        }
+
+        &:nth-child(3) {
+          background: #ddb25433;
+          color: #ddb254;
+          border: 1px solid #ddb254;
+        }
+      }
+    }
+  }
+
+  .right {
+    width: 66%;
+
+    .flexTwo {
+      margin-top: 24px;
+      display: flex;
+      gap: 6px;
+
+      .span {
+        color: #999;
+        margin-left: auto;
+      }
+    }
+
+    .item {
+      margin-bottom: 24px;
+    }
+
+    .elements {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      div {
+        max-width: 269px;
+        width: 100%;
+        text-align: center;
+      }
+
+      h6 {
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 18px;
+      }
+
+      .special {
+        position: relative;
+
+        .alert {
+          cursor: pointer;
+
+          svg {
+            position: absolute;
+            right: 30px;
+            top: 0;
+          }
+
+          &:hover {
+            .hiddenText {
+              scale: 1;
+              z-index: 1;
+            }
+          }
+        }
+
+        .hiddenText {
+          scale: 0;
+          transition:
+            scale 0.3s ease,
+            z-index 0s 0.5s;
+          z-index: -9999;
+          pointer-events: none;
+          width: 320px;
+          position: absolute;
+          top: -80px;
+          color: var(--whiteColor);
+          background: var(--blackColor);
+          padding: 10px;
+          border-radius: 4px;
+        }
+      }
+
+      .status {
+        padding: 5px 17px;
+        color: #ddb254;
+        background: #ddb25433;
+        border: 1px solid #ddb254;
+        border-radius: 2px;
+        cursor: pointer;
+      }
+
+      p {
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 21px;
+        letter-spacing: 0.39px;
+        text-align: center;
+        margin-top: 8px;
+      }
+
+      .span {
+        color: var(--text-light-gray-search);
+        font-size: 11px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 13px;
+      }
+    }
+  }
+}
+
+.select {
+  width: 266px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  display: flex;
+  height: 46px;
+
+  span {
+    display: none;
+  }
+}
+
+.btnSave {
+  width: 126px;
+}
+
+.ordersCardMobile {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  background: var(--Background-Main);
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .status {
+    padding: 5px 17px;
+    color: #ddb254;
+    background: #ddb25433;
+    border: 1px solid #ddb254;
+    border-radius: 2px;
+    cursor: pointer;
+  }
+
+  p {
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 21px;
+    letter-spacing: 0.39px;
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  .span {
+    color: var(--text-light-gray-search);
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 13px;
+  }
+}
+
+.checkboxRadio {
+  color: #666;
+}
+
+.headerChart {
+  .checkboxRadio {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .flex {
+    flex-direction: column;
+    gap: 12px;
+
+    .left,
+    .right {
+      width: 100%;
+    }
+
+    .box {
+      padding: 16px 0;
+      margin-bottom: 12px !important;
+
+      &:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    .ordersCardMobile {
+      display: flex;
+    }
+
+    .boxContent {
+      padding: 0 16px;
+    }
+    .boxHeading {
+      padding: 0 16px 12px;
+    }
+
+    .boxFlex {
+      width: 100%;
+    }
+
+    .select {
+      width: 100%;
+    }
+
+    .one {
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-start !important;
+
+      div {
+        text-align: left !important;
+      }
+
+      p {
+        margin-top: 6px !important;
+        text-align: left !important;
+      }
+
+      svg {
+        right: 20% !important;
+      }
+    }
+
+    .item {
+      padding: 16px 0;
+      margin: 0 16px;
+      margin-bottom: 12px !important;
+    }
+
+    .two {
+      display: none !important;
+    }
+
+    .chart {
+      margin: 0 16px;
+    }
+
+    .flexTwo {
+      flex-direction: column;
+      margin-top: 0 !important;
+      margin-left: 24px;
+
+      .checkboxRadio {
+        display: none;
+      }
+
+      p {
+        margin-left: 0px !important;
+      }
+    }
+
+    .headerChart {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      .checkboxRadio {
+        display: block;
+      }
+    }
+  }
+}

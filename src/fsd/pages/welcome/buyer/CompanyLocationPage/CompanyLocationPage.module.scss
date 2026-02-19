@@ -1,0 +1,31 @@
+.form_details {
+  margin: 0 10px 24px;
+  max-width: 709px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.inputWrapper {
+  flex: 0 1 100%;
+  margin-bottom: 24px;
+
+  @media (max-width: 426px) {
+    margin-bottom: 10px;
+  }
+}
+
+.btns {
+  margin: 0 10px;
+  display: flex;
+
+  @media (max-width: 426px) {
+    a,
+    button {
+      width: 50%;
+    }
+  }
+}
+
+.btn_further {
+  margin-left: 8px;
+}

@@ -1,0 +1,40 @@
+.subtitle {
+  color: #666;
+  margin-bottom: 36px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.container {
+  margin: 16px;
+  :global {
+    .uix-x-button-thirdly {
+      @media (max-width: 768px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.title {
+  color: #666;
+  font-family: var(--thirdly-font);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px;
+  margin-bottom: 36px;
+
+  @media (max-width: 426px) {
+    font-size: 18px;
+  }
+}
+
+.card {
+  max-width: 172px;
+  width: 100vw;
+}

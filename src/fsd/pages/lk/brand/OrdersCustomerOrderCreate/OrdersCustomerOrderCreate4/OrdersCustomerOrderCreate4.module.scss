@@ -1,0 +1,76 @@
+.box {
+  margin: 24px 0;
+}
+.boxHeading {
+  padding-bottom: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  position: relative;
+  padding-left: 8px;
+
+  button {
+    margin-left: auto;
+
+    svg {
+      margin-left: 50px;
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -24px;
+    right: -24px;
+    height: 1px;
+    background: var(--elements-deviders);
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    left: -8px;
+    background: #984f35;
+  }
+}
+
+.delivery {
+  color: #999;
+  cursor: pointer;
+}
+
+.itemFlex {
+  margin-top: 12px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.itemCount {
+  margin-left: auto;
+}
+
+.deliveryDate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 24px 0;
+
+  .bold {
+    font-weight: 700;
+  }
+
+  .cancel {
+    font-weight: 700;
+    color: #999;
+  }
+
+  p {
+    margin: 8px 0;
+  }
+}

@@ -1,0 +1,32 @@
+.pay {
+  width: 126px;
+  height: 34px;
+  background: var(--additional-8th);
+  color: var(--text-white);
+  font-size: 12px;
+  margin-left: 24px;
+  cursor: pointer;
+
+  svg {
+    color: var(--text-white);
+  }
+}
+
+.invoice {
+  width: 126px;
+  height: 34px;
+  border: 1px solid #42594f;
+  color: var(--additional-8th);
+  font-size: 12px;
+  margin-left: 24px;
+  cursor: pointer;
+}
+
+.download {
+  width: 91px;
+  height: 34px;
+  border: 1px solid #333333;
+  color: #333333;
+  font-size: 12px;
+  cursor: pointer;
+}

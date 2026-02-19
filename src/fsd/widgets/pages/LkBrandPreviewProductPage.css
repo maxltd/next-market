@@ -1,0 +1,47 @@
+.widget-page-lk-brand-preview-product {
+  padding: 12px 0;
+}
+
+.widget-page-lk-brand-preview-product .uix-x-alert-simple {
+  margin-bottom: 28px;
+}
+
+.widget-page-lk-brand-preview-product .uix-x-breadcrumbs-simple {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--elements-deviders);
+  margin-bottom: 24px;
+}
+
+.widget-page-lk-brand-preview-product__cols {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.widget-page-lk-brand-preview-product__col-left {
+  flex-shrink: 0;
+  flex-grow: 0;
+  width: 49.166%;
+}
+
+.widget-page-lk-brand-preview-product__col-right {
+  flex-shrink: 0;
+  flex-grow: 0;
+  width: 47.5%;
+}
+
+.widget-page-lk-brand-preview-product__col-right .uix-product-manufacturer-short-info {
+  margin-bottom: 40px;
+}
+
+.widget-page-lk-brand-preview-product__product-name {
+  color: var(--text-dark);
+  font-family: var(--secondaryFont);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.widget-page-lk-brand-preview-product__col-right .widget-product-variants-table {
+  margin-top: 40px;
+}

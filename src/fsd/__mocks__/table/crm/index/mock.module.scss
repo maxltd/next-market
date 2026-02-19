@@ -1,0 +1,21 @@
+.statusColumn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buyer {
+  .name {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 20px;
+    margin-bottom: 4px;
+  }
+
+  .email {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    color: var(--text-light-gray-signature);
+  }
+}

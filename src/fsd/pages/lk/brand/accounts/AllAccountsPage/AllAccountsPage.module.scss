@@ -1,0 +1,102 @@
+.title {
+  margin-top: 60px;
+  margin-bottom: 10px;
+}
+
+.text {
+  margin-bottom: 24px;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+
+  @media (max-width: 1150px) {
+    display: none;
+  }
+
+  thead {
+    background: #f2f2f4;
+
+    th {
+      text-align: left;
+      padding: 12px;
+    }
+  }
+
+  tbody {
+    border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+
+    td {
+      text-align: left;
+      padding: 12px;
+    }
+  }
+
+  :global {
+    .special {
+      position: relative;
+      margin-left: auto;
+      display: flex;
+
+      &::before {
+        content: '';
+        position: absolute;
+        height: 100%;
+        width: 1px;
+        right: 40px;
+        background: var(--text-dark);
+      }
+    }
+  }
+}
+
+.boxHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+.box {
+  margin-bottom: 12px;
+
+  .boxContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .step {
+      font-family: var(--thirdly-font);
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 36px;
+      letter-spacing: 0.3px;
+    }
+
+    .time {
+      color: #666;
+
+      time {
+        color: var(--blackColor);
+      }
+    }
+  }
+}
+
+.btnIcon {
+  margin-left: 40px;
+  margin-right: -10px;
+  width: 16px;
+  height: auto;
+}
+
+.mobileCard {
+  display: none;
+
+  @media (max-width: 1150px) {
+    display: block;
+  }
+}

@@ -1,0 +1,53 @@
+.columns {
+  margin-top: 24px;
+
+  .item {
+    max-width: 830px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--elements-deviders);
+
+    .subitem {
+      // background: #000;
+      margin-right: 24px;
+    }
+
+    div {
+      margin-bottom: 6px;
+    }
+
+    div:last-child {
+      margin-bottom: 0px;
+    }
+
+    h5 {
+      font-style: normal;
+      font-size: 15px;
+      line-height: 18px;
+      margin-bottom: 4px;
+    }
+
+    .text {
+      line-height: 16px;
+      font-size: 12px;
+      padding-right: 8px;
+      max-width: 725px;
+      color: #666;
+      margin-top: 4px;
+    }
+  }
+}
+
+.commonLayout {
+  background: #f2f2f4;
+}
+
+.header {
+  font-size: 24px;
+  font-family: var(--thirdly-font);
+  line-height: 30px;
+  letter-spacing: 0.24px;
+}

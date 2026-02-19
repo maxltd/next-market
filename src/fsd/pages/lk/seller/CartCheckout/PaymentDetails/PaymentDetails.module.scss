@@ -1,0 +1,49 @@
+.wrapper {
+  position: relative;
+}
+
+.button {
+  width: 100%;
+  outline: none;
+}
+
+.table {
+  margin: 24px 0;
+  border: 1px solid #F2F2F4;
+}
+
+.row {
+  position: relative;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 12px;
+  border-bottom: 1px solid #F2F2F4;
+
+  &:last-of-type {
+    border-bottom: 0;
+  }
+
+  p {
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+
+.status {
+  color: #A41517;
+}
+
+.result {
+  font-weight: 700;
+}
+
+.attention {
+  font-size: 15px;
+  line-height: 20px;
+
+  svg {
+    margin-right: 4px;
+  }
+}

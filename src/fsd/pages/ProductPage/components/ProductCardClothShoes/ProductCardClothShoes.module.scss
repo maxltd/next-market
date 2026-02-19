@@ -1,0 +1,200 @@
+.section {
+  font-family: var(--thirdly-font);
+  position: relative;
+  max-width: 708px;
+  width: 100%;
+  padding-left: 24px;
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+    padding-left: 0;
+  }
+}
+
+.wrapperBrand {
+  display: flex;
+}
+
+.productHeadingg {
+  @media (max-width: 1360px) {
+    position: absolute;
+    left: 0;
+  }
+}
+
+.productHeading {
+  @media (max-width: 1360px) {
+    display: none;
+  }
+}
+
+.brandName {
+  margin-right: 16px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #333333;
+}
+
+.btnForm {
+  margin-top: 40px;
+}
+
+.btnWrapper {
+  max-width: 463px;
+
+  :global {
+    .green-bg {
+      position: relative;
+      width: 100%;
+      background: #0f7a40cc;
+      text-align: left;
+      display: block;
+
+      span {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 24px;
+      }
+    }
+  }
+
+  &:not(last-child) {
+    margin-bottom: 12px;
+  }
+}
+
+.header {
+  margin-top: 40px;
+
+  @media (max-width: 768px) {
+    margin: 24px 0;
+  }
+}
+
+.discount {
+  color: var(--7thColor);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.retailPrice,
+.coef {
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.delivery {
+  font-size: 15px;
+  color: #0f7a40;
+  margin-bottom: 4px;
+}
+
+.wrapperToOrder {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+
+  p {
+    margin-left: 6px;
+    font-size: 15px;
+    color: #0f7a40;
+  }
+
+  svg {
+    color: #0f7a40;
+    font-size: 10px;
+  }
+}
+
+.btnFavorites__wrapper {
+  display: flex;
+  position: relative;
+  margin-top: 12px;
+  gap: 12px;
+  width: 100%;
+
+  button,
+  a {
+    @media (max-width: 375px) {
+      font-size: 10px;
+    }
+  }
+  :global {
+    .uix-x-button-secondary {
+      flex: 1;
+    }
+  }
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+
+  svg {
+    font-size: 20px;
+    color: #ddb254;
+    margin-right: 6px;
+  }
+}
+
+.dropDown {
+  margin-right: 12px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  width: 136px;
+  height: 46px;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  border: 1px solid rgba(156, 163, 175, 0.1);
+
+  svg {
+    font-size: 10px;
+  }
+}
+
+.control {
+  display: flex;
+  width: 136px;
+  height: 46px;
+  margin-right: 12px;
+  border: 1px solid #333;
+
+  span {
+    display: none;
+  }
+}
+
+.classNameisSelectedOption {
+  position: relative;
+  height: 20px;
+  padding: 0px 15px;
+  font-size: 15px;
+  margin-bottom: 10px;
+  background: none;
+}
+
+.classNameisSelectedOption::before {
+  content: '✔';
+  position: absolute;
+  color: green;
+  font-size: 15px;
+  right: 16px;
+}
+
+.btnRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  button {
+    flex: 0 1 100%;
+    width: 100%;
+  }
+}

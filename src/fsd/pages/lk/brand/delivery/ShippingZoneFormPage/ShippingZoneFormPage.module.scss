@@ -1,0 +1,138 @@
+.text {
+  margin-top: 24px;
+  font-family: var(--thirdly-font);
+  gap: 24px;
+  display: flex;
+
+  @media (max-width: 1200px) {
+    flex-wrap: wrap;
+  }
+}
+
+.item {
+  flex: 0 1 25%;
+
+  @media (max-width: 1200px) {
+    flex: 0 1 100%;
+  }
+}
+
+.title {
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.box {
+  padding: 24px;
+  flex: 0 1 75%;
+
+  background: var(--whiteColor);
+  border-radius: 8px;
+  border: 1px solid var(--elements-deviders);
+
+  @media (max-width: 1200px) {
+    flex: 0 1 100%;
+  }
+}
+
+.subhead {
+  border-bottom: 1px solid var(--elements-deviders);
+  margin: 0 -24px;
+  padding: 0 24px 20px;
+
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.columns {
+  display: flex;
+  gap: 24px;
+}
+
+.countryList {
+  flex: 0 1 30%;
+  border-right: 1px solid var(--elements-deviders);
+}
+
+.countryCheckbox {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .arrowIcon {
+    rotate: 180deg;
+    font-size: 16px;
+  }
+}
+
+.currentCountry {
+  padding: 8px;
+}
+
+.input {
+  max-width: 50%;
+  padding-right: 12px;
+
+  @media (max-width: 1200px) {
+    max-width: 100%;
+    padding-right: 0;
+  }
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+
+  gap: 24px;
+  margin-top: 24px;
+
+  @media (max-width: 1200px) {
+    flex-wrap: wrap;
+  }
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+
+  thead {
+    th {
+      padding: 10px 12px;
+      background: var(--background-thirdly);
+
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+
+  tbody {
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--elements-deviders);
+
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+    }
+  }
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+
+  justify-content: flex-end;
+
+  margin-top: 44px;
+  gap: 8px;
+}

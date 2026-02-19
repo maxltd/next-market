@@ -1,0 +1,19 @@
+.ButtonFavorite {
+  padding: 7px;
+  background: var(--whiteColor);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.iconsHeart {
+  margin-right: 8px;
+}

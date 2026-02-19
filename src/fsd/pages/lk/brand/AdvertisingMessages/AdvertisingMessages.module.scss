@@ -1,0 +1,163 @@
+.columns {
+  margin: 24px 0;
+  display: flex;
+  justify-content: space-between;
+
+  .column {
+    display: flex;
+    gap: 24px;
+
+    .left {
+      width: 33%;
+
+      p {
+        margin-top: 10px;
+      }
+    }
+
+    .right {
+      max-width: 904px;
+      width: 70%;
+    }
+  }
+}
+
+.returnBackButton {
+  margin: 43px 0 21px 0;
+}
+
+.box {
+  h5 {
+    margin-bottom: 24px;
+    line-height: 20px;
+    letter-spacing: 0.16px;
+  }
+
+  :global {
+    .uix-x-button-secondary {
+      width: 77px;
+      height: 34px;
+    }
+
+    .uix-x-button-thirdly {
+      width: 128px;
+      height: 34px;
+    }
+  }
+}
+
+.underline {
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 10px;
+}
+
+.textMessage {
+  width: fit-content;
+  margin-top: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #000;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.flexItem {
+  flex: 0 1 49%;
+
+  padding: 16px;
+  background: #f2f2f4;
+
+  .title {
+    text-align: center;
+  }
+
+  p {
+    text-align: center;
+    margin-top: 12px;
+  }
+}
+
+.textarea {
+  width: 100%;
+  min-width: 100%;
+  height: 270px;
+  margin-bottom: 14px;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+
+  button {
+    height: 34px;
+  }
+}
+
+.unactive {
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+@media (max-width: 768px) {
+  .returnBackButton {
+    margin: 24px 0 12px;
+  }
+
+  .textarea {
+    height: 118px;
+  }
+
+  .textMessage {
+    font-size: 12px;
+  }
+
+  .columns {
+    .column {
+      flex-direction: column;
+
+      .left {
+        width: 100%;
+
+        p {
+          margin-top: 8px;
+          font-size: 13px;
+        }
+      }
+
+      .right {
+        width: 100%;
+      }
+    }
+
+    :global {
+      .uix-x-button-thirdly {
+        width: 100%;
+        height: 34px;
+        margin: 0 auto;
+      }
+      .uix-x-button-secondary {
+        width: 100%;
+        height: 34px;
+        margin: 0 auto;
+      }
+    }
+  }
+
+  .box {
+    h5 {
+      margin-bottom: 16px;
+    }
+  }
+
+  .btns {
+    margin-top: 16px;
+    flex-direction: column;
+  }
+}

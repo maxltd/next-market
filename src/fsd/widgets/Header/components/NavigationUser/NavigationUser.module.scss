@@ -1,0 +1,58 @@
+.CommonHeader__authUser {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+
+  svg {
+    cursor: pointer;
+    font-size: 24px;
+  }
+
+  svg:not(:last-child),
+  a:not(:last-child) {
+    margin-right: 24px;
+  }
+
+  a svg {
+    margin-right: 0;
+  }
+
+  :global {
+    .uix-x-button-secondary {
+      margin-right: 36px;
+    }
+  }
+}
+
+.CommonHeader__auth {
+  margin-left: 36px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  :global {
+    .uix-x-button-secondary {
+      width: 199px;
+    }
+  }
+}
+
+.CommonHeader__authLink {
+  white-space: nowrap;
+  cursor: pointer;
+  font-family: var(--thirdly-font);
+  color: var(--text-dark);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.cartButton {
+  position: relative;
+  z-index: 1;
+}
+
+.cart {
+  top: 20px;
+  right: 0;
+}

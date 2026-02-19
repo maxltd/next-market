@@ -1,0 +1,57 @@
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+
+  .button {
+    position: relative;
+    height: 34px;
+
+    .btn {
+      height: 34px;
+      cursor: pointer;
+      padding: 10px 47px 10px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 16px;
+      text-transform: uppercase;
+      font-family: var(--thirdly-font);
+      border: 1px solid #333;
+    }
+
+    .icon {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 11px;
+    }
+  }
+
+  .dropdown {
+    position: absolute;
+    top: 50px;
+    width: 100%;
+    border-radius: 4px;
+    border: 1px solid var(--elements-deviders);
+    background: var(--text-white);
+    z-index: 1;
+
+    .item {
+      cursor: pointer;
+      margin: 6px 0px;
+      padding: 4px 0 4px 15px;
+
+      &:hover {
+        background: #f2f2f4;
+      }
+    }
+
+    .delete {
+      p {
+        color: #a41517;
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+.imageItem {
+  position: relative;
+
+  &:hover .box {
+    z-index: 999;
+    pointer-events: all;
+    opacity: 1;
+  }
+}
+
+.productImage {
+  cursor: pointer;
+  border: 1px solid #9ca3af99;
+  width: 64px;
+  height: 64px;
+  object-fit: fill;
+}
+
+.box {
+  z-index: -999;
+  pointer-events: none;
+  opacity: 0;
+  transition: all 0.5s 0.65s;
+  width: 450px;
+  top: 50%;
+  left: 50px;
+  transform: translateY(-50%);
+  position: absolute;
+  background: var(--text-white);
+  padding: 12px;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.1);
+}
+
+.loader {
+  stroke: blue;
+  display: block;
+  margin: 0 auto;
+}
+
+.boxWrapper {
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    background: var(--text-white);
+    rotate: 45deg;
+    left: -19px;
+    bottom: 50%;
+    width: 15px;
+    height: 15px;
+  }
+}
+
+.boxContent {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.prices {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-family: var(--thirdly-font);
+  font-weight: 400;
+
+  .count {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .price {
+    font-size: 15px;
+    line-height: 16px;
+  }
+
+  .prevPrice {
+    color: var(--text-light-gray-search);
+    font-family: var(--thirdly-font);
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 13px;
+    text-decoration-line: line-through;
+  }
+}
+
+.boxTitle {
+  font-family: var(--secondaryFont);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  line-height: 25px;
+}
+
+.brownText {
+  color: var(--7thColor);
+  margin-bottom: 12px;
+  font-family: var(--thirdly-font);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 13px;
+}
+
+.recomend {
+  font-family: var(--thirdly-font);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 13px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+
+  button {
+    width: 300px;
+    background: var(--additional-8th);
+
+    &:hover {
+      background: #42594fcc;
+    }
+  }
+}
+
+.select {
+  margin-top: 10px;
+  display: flex;
+  width: 100%;
+  height: 46px;
+  background: var(--text-white);
+  border: 1px solid #9ca3af99;
+  cursor: pointer;
+
+  span {
+    display: none;
+  }
+}
+
+.selectLabel {
+  margin-bottom: 10px;
+}
+
+.counter {
+  margin-right: 24px;
+}

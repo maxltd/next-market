@@ -1,0 +1,107 @@
+.tabBar {
+  width: 912px;
+  margin-bottom: 24px;
+}
+
+.productHeaderSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  & > div {
+    width: max-content;
+  }
+
+  :global p {
+    margin-right: 12px !important;
+  }
+
+  .countContainer {
+    display: flex;
+    align-items: center;
+    margin-right: 24px;
+  }
+
+  .inputContainer {
+    max-width: 392px;
+    width: 100%;
+  }
+
+  .sortContainer {
+    display: flex;
+
+    p {
+      white-space: nowrap;
+    }
+
+    .dropdownSimple {
+      min-width: 110px;
+
+      :global {
+        svg {
+          margin-left: 10px;
+          margin-top: 3px;
+          width: 12px;
+          height: 12px;
+        }
+      }
+    }
+  }
+
+  p {
+    color: #999999;
+    display: flex;
+
+    &:not(:last-child) {
+      margin-right: 24px;
+    }
+  }
+
+  span {
+    color: var(--blackColor);
+  }
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 24px;
+
+  .active {
+    flex: 1;
+    padding: 8px 0 14px;
+    border-bottom: 2px solid var(--blackColor);
+    color: var(--blackColor);
+  }
+
+  .link {
+    flex: 1;
+    padding: 8px 0 14px;
+    border-bottom: 2px solid var(--elements-deviders);
+
+    p {
+      color: #999;
+    }
+
+    &:hover {
+      border-bottom: 2px solid var(--blackColor);
+
+      p {
+        color: var(--blackColor);
+      }
+    }
+  }
+}
+
+.iconsWrapper {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-left: 4px;
+
+  svg {
+    margin-left: 4px;
+    font-size: 8px;
+  }
+}

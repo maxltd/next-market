@@ -1,0 +1,41 @@
+.header {
+  margin-bottom: 12px;
+  font-family: var(--secondaryFont);
+}
+
+.advantages__item {
+  max-width: 315px;
+  width: 100%;
+
+  @media (max-width: 1570px) {
+    max-width: 265px;
+  }
+}
+
+.header__wrapper {
+  display: flex;
+  align-items: center;
+
+  h4 {
+    font-family: var(--secondaryFont);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 25px;
+    max-width: 260px;
+  }
+}
+
+.description {
+  font-family: var(--thirdly-font);
+  color: #333;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.number {
+  color: #999999;
+  font-family: var(--secondaryFont);
+  font-size: 52px;
+  margin-right: 16px;
+}

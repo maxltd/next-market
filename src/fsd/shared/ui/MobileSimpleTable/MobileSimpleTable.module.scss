@@ -1,0 +1,113 @@
+.filter {
+  margin-bottom: 12px;
+  :global {
+    .uix-x-button-secondary {
+      width: 100%;
+      height: 46px;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+  }
+
+  .inputLabel {
+    max-width: 1082px;
+    width: 100%;
+  }
+
+  .input {
+    border: none;
+    height: 46px;
+
+    &::placeholder {
+      color: #e6e6e6;
+    }
+  }
+}
+
+.table {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+
+  background: var(--background-main);
+  gap: 12px;
+  padding: 12px;
+}
+
+.tableBodyItem {
+  font-size: 13px;
+  font-family: var(--thirdly-font);
+}
+
+.tableText {
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  .headerTable {
+    font-weight: 500;
+    font-family: var(--thirdly-font);
+  }
+}
+
+.setPaginationCountButton {
+  margin-top: 12px;
+}
+
+.tableFooter {
+  position: relative;
+  width: fit-content;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  border-radius: 0 0 8px 8px;
+}
+
+.pagination {
+  height: 36px;
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 12px;
+
+  .active {
+    padding: 11px 15.5px;
+  }
+
+  .page {
+    padding: 12px 15.5px;
+    border: 1px solid var(--background-thirdly);
+    cursor: pointer;
+    color: var(--text-light-gray-search);
+
+    &:nth-last-child(2) {
+      border-right: 2px solid var(--background-thirdly);
+    }
+
+    &:hover {
+      background: var(--background-thirdly);
+    }
+  }
+
+  .icon2 {
+    rotate: 180deg;
+  }
+
+  svg {
+    padding: 6px 4px;
+    font-size: 36px;
+    cursor: pointer;
+    color: var(--text-light-gray-signature);
+  }
+}

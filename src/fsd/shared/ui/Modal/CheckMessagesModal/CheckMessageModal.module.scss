@@ -1,0 +1,108 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: -99;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s,
+    z-index 0s 0.3s;
+}
+
+.modalVisible {
+  z-index: 99;
+  opacity: 1;
+  pointer-events: all;
+  transition: opacity 0.3s;
+}
+
+.modal {
+  padding: 24px 24px 36px;
+  width: 800px;
+  position: fixed;
+  background: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+}
+
+.heading {
+  text-align: center;
+  line-height: 30px;
+  letter-spacing: 0.24px;
+}
+
+.text {
+  color: #333;
+  margin: 24px 0;
+}
+
+.icon {
+  cursor: pointer;
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  font-size: 15px;
+}
+
+.image {
+  border-radius: 50%;
+}
+
+.dialog {
+  margin-top: 24px;
+  display: flex;
+  gap: 10px;
+}
+
+.message {
+  padding: 12px;
+  background: #f2f2f4;
+
+  p {
+    max-width: 678px;
+  }
+}
+
+.underline {
+  margin-top: 10px;
+  width: fit-content;
+  border-bottom: 1px solid var(--text-dark);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .modal {
+    padding: 16px;
+    width: 358px;
+    height: 304px;
+  }
+
+  .heading {
+    font-size: 18px;
+    text-align: start;
+  }
+
+  .text {
+    font-size: 12px;
+    margin: 24px 0 12px;
+  }
+
+  .dialog {
+    margin-top: 12px;
+    .image {
+      display: none;
+    }
+
+    .message {
+      p {
+        font-size: 11px;
+      }
+    }
+  }
+}

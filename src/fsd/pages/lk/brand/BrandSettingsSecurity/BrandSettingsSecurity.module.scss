@@ -1,0 +1,167 @@
+.columns {
+  margin-bottom: 24px;
+
+  .column {
+    margin-top: 48px;
+    display: flex;
+    gap: 24px;
+    @media (max-width: 800px) {
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 24px;
+    }
+  }
+
+  .left {
+    width: 30%;
+    @media (max-width: 800px) {
+      width: 100%;
+    }
+  }
+
+  .right {
+    width: 70%;
+    position: relative;
+    &::after {
+      content: '';
+      position: absolute;
+      height: 1px;
+      left: -1000px;
+      right: -1000px;
+      bottom: -24px;
+      background: var(--elements-deviders);
+    }
+    @media (max-width: 800px) {
+      width: 100%;
+      &::after {
+        display: none;
+      }
+    }
+  }
+}
+
+.leftItem {
+  .title {
+    margin-bottom: 10px;
+    @media (max-width: 800px) {
+      margin-bottom: 6px;
+    }
+  }
+}
+
+.inputLongWrapper {
+  width: 100%;
+
+  input {
+    width: 100%;
+  }
+}
+
+.boxItem {
+  button {
+    margin-left: auto;
+    display: block;
+    @media (max-width: 800px) {
+      margin-left: unset;
+    }
+  }
+}
+
+.inputFlex {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  gap: 24px;
+  @media (max-width: 1044px) {
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+}
+
+.inputMediumWrapper {
+  width: 50%;
+  @media (max-width: 1044px) {
+    width: 100%;
+  }
+
+  input {
+    width: 100%;
+  }
+}
+
+.btn {
+  display: block;
+  margin-left: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 100%;
+
+  thead {
+    @media (max-width: 935px) {
+      display: none;
+    }
+    th {
+      background: #f2f2f4;
+      text-align: left;
+      padding: 10px 12px;
+    }
+  }
+
+  tbody {
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--elements-deviders);
+      button {
+        height: 34px;
+      }
+      @media (max-width: 935px) {
+        border-bottom: none;
+        padding: 0;
+        button {
+          width: 81px;
+        }
+      }
+    }
+  }
+}
+
+.trDesktop {
+  @media (max-width: 935px) {
+    display: none;
+  }
+}
+
+.trMobile {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 16px;
+  border-bottom: 1px solid var(--elements-deviders);
+  td:nth-child(1) {
+    align-self: center;
+    & p {
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 18px;
+    }
+  }
+  td:nth-child(n + 3) {
+    width: 100%;
+    font-size: 13px;
+  }
+  td:nth-child(3) {
+    margin-top: 8px;
+    margin-bottom: 6px;
+  }
+  td:nth-child(4) {
+    margin-bottom: 12px;
+  }
+  @media (min-width: 935px) {
+    display: none;
+  }
+}

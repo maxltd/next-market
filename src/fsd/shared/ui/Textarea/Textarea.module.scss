@@ -1,0 +1,20 @@
+.main {
+  width: 500px;
+  height: 140px;
+  padding: 13px 16px;
+  line-height: 15px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+}
+
+.wrapper {
+  display: flex;
+}
+
+.label {
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 12px;
+  display: block;
+  margin-bottom: 10px;
+}

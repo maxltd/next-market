@@ -1,0 +1,152 @@
+.headingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 43px 0 23px;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+
+    :global {
+      .uix-x-button-thirdly {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.returnBackButton {
+  margin: 0;
+}
+
+.textBlock {
+  width: 100%;
+  max-width: 1368px;
+  padding: 24px;
+  background: var(--background-main);
+
+  p {
+    font-family: var(--thirdly-font);
+    color: #000;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    margin-bottom: 20px;
+
+    @media (max-width: 768px) {
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 13px;
+    }
+  }
+
+  p:last-child {
+    margin-bottom: 0px;
+  }
+}
+
+.headingTable {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--text-white);
+  margin-top: 24px;
+  border-radius: 8px 8px 0 0;
+  border: 1px solid var(--elements-deviders);
+  border-bottom: 0px solid;
+
+  .inputWrapper {
+    width: 100%;
+  }
+
+  .inputSearch {
+    width: 100%;
+  }
+}
+
+.btnEdit {
+  margin-left: 24px;
+  height: 34px;
+  border: 1px solid #333;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sort {
+  max-width: 250px;
+  width: 100%;
+
+  p {
+    height: 42px;
+  }
+}
+
+.bodyItemSimpleTable {
+  padding: 12px !important;
+  font-size: 15px;
+  font-family: var(--thirdly-font);
+  line-height: 20px;
+}
+
+.tableHead {
+  @media (max-width: 1200px) {
+    display: none;
+  }
+}
+
+.mobileCards {
+  display: none;
+
+  @media (max-width: 1200px) {
+    display: block;
+  }
+}
+
+.headingSimpleTable {
+  th {
+    padding: 25.5px 12px !important;
+  }
+
+  th:nth-child(1n) {
+    width: 1.25%;
+  }
+  th:nth-child(2n) {
+    width: 19.65%;
+  }
+  th:nth-child(3n) {
+    width: 7.5%;
+  }
+  th:nth-child(4n) {
+    width: 24.04%;
+  }
+  th:nth-child(5n) {
+    width: 24.04%;
+  }
+  th:nth-child(6n) {
+    width: 21.69%;
+  }
+}
+
+.filterMobile {
+  @media (max-width: 1200px) {
+    display: block;
+  }
+}
+
+.mobileFooter {
+  display: none;
+
+  @media (max-width: 1200px) {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+  }
+}

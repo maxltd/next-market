@@ -1,0 +1,42 @@
+.invites {
+  display: flex;
+  margin-top: 36px;
+  margin-bottom: 24px;
+  align-items: center;
+
+  .inviteLink {
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 21px;
+    letter-spacing: 0.39px;
+    text-transform: uppercase;
+    font-family: var(--thirdly-font);
+    color: #666;
+    padding: 8px 24px 14px;
+    background: var(--text-white);
+    border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+    border-left: 1px solid rgba(156, 163, 175, 0.2);
+
+    &:hover {
+      padding: 8px 24px 13px;
+      color: #0f7a40;
+      border-bottom: 2px solid #0f7a40;
+    }
+  }
+
+  .active {
+    color: #0f7a40;
+    border-bottom: 2px solid #0f7a40;
+    padding: 8px 24px 13px;
+  }
+}
+.title {
+  font-family: var(--thirdly-font);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.16px;
+  margin-bottom: 24px;
+}

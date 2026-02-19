@@ -1,0 +1,160 @@
+.section {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 24px;
+
+  @media (max-width: 1024px) {
+    flex-wrap: wrap;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.header {
+  max-width: 324px;
+  width: 100%;
+
+  @media (max-width: 1500px) {
+    max-width: 280px;
+  }
+
+  @media (max-width: 1024px) {
+    margin-bottom: 12px;
+  }
+}
+
+.text {
+  margin-top: 8px;
+}
+
+.table {
+  width: 1020px;
+  border-radius: 8px;
+  background: var(--background-main);
+
+  @media (max-width: 1200px) {
+    width: 100%;
+  }
+}
+
+.header__table {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+
+  @media (max-width: 500px) {
+    flex-wrap: wrap;
+
+    :global {
+      .uix-x-button-secondary {
+        height: 34px;
+        margin-top: 12px;
+      }
+    }
+  }
+
+  h6 {
+    font-size: 15px;
+  }
+}
+
+.table__content {
+  padding: 24px;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.mobileTable {
+  display: none;
+  padding: 24px;
+
+  .check {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+    margin: 12px 0 8px;
+  }
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.header_table__content {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  background: #f2f2f4;
+
+  p {
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .bankAccount {
+    max-width: 264px;
+    width: 100%;
+    margin-right: 24px;
+  }
+}
+
+.description,
+.mobileDescription {
+  margin-top: 24px;
+  color: #999;
+  text-align: center;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.mobileDescription {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.description {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+
+  p {
+    max-width: 264px;
+    width: 100%;
+  }
+
+  .account {
+    margin-right: 24px;
+    max-width: 264px;
+    min-width: 264px;
+  }
+
+  .owner {
+    min-width: 100%;
+  }
+}

@@ -1,0 +1,127 @@
+.container {
+  width: 100%;
+}
+
+.CommonHeader__inner {
+  position: relative;
+  margin: 0 auto;
+  max-width: var(--containerMaxlWidthXxl);
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 9px;
+  padding-top: 15px;
+
+  @media (max-width: 1440px) {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  @media (max-width: 1360px) {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+
+  @media (max-width: 1280px) {
+    padding-left: 64px;
+    padding-right: 64px;
+  }
+
+  @media (max-width: 1024px) {
+    padding-left: 42px;
+    padding-right: 42px;
+  }
+}
+
+.CommonHeader__topRow {
+  display: flex;
+  align-items: center;
+}
+
+.CommonHeader__logo {
+  color: var(--darkColor);
+  margin-right: 36px;
+
+  svg {
+    font-size: 36px;
+    display: block;
+  }
+}
+
+.CommonHeader__nav {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 20px 0;
+
+  .CommonHeader__navLink {
+    position: relative;
+    display: block;
+    margin-right: 30px;
+    font-size: 14px;
+    line-height: 20px;
+    font-family: var(--thirdly-font);
+    color: var(--graySlaceColor);
+    text-shadow:
+      0 0 0.15px #333,
+      0 0 0.15px #333;
+    cursor: pointer;
+
+    &:last-child {
+      margin-right: 0;
+    }
+
+    svg {
+      margin-left: 4px;
+      color: #333;
+      font-size: 9px;
+    }
+  }
+}
+
+.menuOnHover {
+  width: 100%;
+  position: absolute;
+  z-index: -9999;
+  opacity: 0;
+  transition: all 0.8s;
+}
+
+.nav_link__wrapper {
+  &:hover {
+    .menuOnHover {
+      position: absolute;
+      top: 40px;
+      width: 100%;
+      z-index: 9999;
+      opacity: 1;
+      padding-top: 22px;
+      transition: all 0.8s;
+    }
+  }
+}
+
+.div {
+  padding-top: 40px;
+  background: none;
+  background-color: transparent;
+}
+
+.input {
+  width: 57.4%;
+}
+
+@media (max-width: 1360px) {
+  .input {
+    width: 35%;
+  }
+}
+
+@media (max-width: 1160px) {
+  .input {
+    width: 30%;
+  }
+
+  .CommonHeader__logo {
+    margin-right: 20px;
+  }
+}

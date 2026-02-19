@@ -1,0 +1,20 @@
+.root {
+  --switch-thumb-size: 20px;
+  --switch-track-label-padding: calc(0rem*var(--mantine-scale));
+}
+
+.track {
+  width: 40px;
+  height: 10px;
+  border: 0;
+  border-radius: 20px;
+  background: #666666;
+  overflow: visible;
+  cursor: pointer;
+}
+
+.thumb {
+  background: #FFFFFF;
+  box-shadow: 0 2px 8px 0 #00000033;
+  cursor: pointer;
+}

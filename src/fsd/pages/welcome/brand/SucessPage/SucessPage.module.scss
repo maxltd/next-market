@@ -1,0 +1,88 @@
+.section {
+  margin: 96px 16px 0px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+
+  @media (max-width: 768px) {
+    margin-top: 24px;
+  }
+
+  .iicon {
+    margin: 0 auto 36px auto;
+    padding: 12px;
+    border: 1px solid var(--greenColor);
+    display: block;
+    border-radius: 50px;
+    width: 49px;
+    height: 49px;
+
+    @media (max-width: 768px) {
+      margin-bottom: 12px;
+    }
+  }
+
+  .icon {
+    color: transparent;
+    width: 24px;
+    height: 24px;
+  }
+
+  .wrapper {
+    margin: 0 auto;
+  }
+
+  h6 {
+    margin-bottom: 30px;
+    font-size: 15px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .header {
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 36px;
+    text-align: center;
+    font-family: var(--secondaryFont);
+  }
+
+  .text {
+    font-weight: 100;
+    font-size: 13px;
+    margin-bottom: 23px;
+    text-align: center;
+  }
+
+  .content_wrapper {
+    max-width: 780px;
+    // width: 100vw;
+
+    .thetext {
+      margin-bottom: 12px;
+      font-size: 15px;
+      color: #000;
+
+      &:nth-last-child(2) {
+        margin-bottom: 48px;
+      }
+    }
+
+    .title {
+      color: var(--greenColor);
+      margin-bottom: 12px;
+    }
+  }
+
+  .btn_catalog {
+    width: 236px;
+    height: 35px;
+    background-color: #333333;
+    color: #ffffffa8;
+    font-weight: 100;
+    margin-top: 82px;
+  }
+}

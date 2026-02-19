@@ -1,0 +1,42 @@
+.row {
+  display: flex;
+  align-items: center;
+  background: var(--background-main);
+  justify-content: space-between;
+
+  padding: 7px 17px;
+  margin: 10px 0;
+
+  p {
+    text-transform: uppercase;
+  }
+}
+
+.iconActive {
+  rotate: 180deg;
+}
+
+.btnsCategory {
+  flex-wrap: wrap;
+
+  button {
+    flex: 0 1 100%;
+  }
+}
+
+.btns,
+.btnsCategory {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+
+  button {
+    width: 50%;
+  }
+}
+
+.textfield {
+  margin: 8px 0;
+  background: var(--background-main);
+}

@@ -1,0 +1,14 @@
+.row {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  button {
+    width: 50%;
+  }
+}
+
+.icon {
+  font-size: 16px;
+}

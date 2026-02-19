@@ -1,0 +1,191 @@
+@import '../../../../uix/themes/themono/theme.css';
+
+@import '../../../../uix/assets/styles/common.css';
+@import '../../../../uix/components/alerts/AlertSimple.css';
+@import '../../../../uix/components/breadcrumbs/BreadcrumbsSimple.css';
+@import '../../../../uix/components/buttons/Button.css';
+@import '../../../../uix/components/inputs/SimpleFileField.css';
+@import '../../../../uix/components/inputs/SmartTextField.css';
+@import '../../../../uix/components/controls/RadioButton.css';
+@import '../../../../uix/components/controls/FormGalleryGrid.css';
+@import '../../../../uix/components/controls/DropdownPlate.css';
+@import '../../../../uix/components/controls/DropdownSimple.css';
+@import '../../../../uix/components/controls/Slider.css';
+@import '../../../../uix/components/modals/ModalBasic.css';
+@import '../../../../uix/components/testimonials/TestimonialStep.css';
+@import '../../../../uix/components/ratings/StarRatingRow.css';
+@import '../../../../uix/widgets/cards/CardEmptyState.css';
+@import '../../../../uix/widgets/gallery/GallerySimple.css';
+@import '../../../../uix/widgets/nav/StackNav.css';
+@import '../../../../uix/features/catalog/cards/ProductCardWholesale.css';
+@import '../../../../uix/features/catalog/grids/ProductsWholesaleGrid.css';
+
+@import '../../../widgets/common/Tooltip.css';
+@import '../../../widgets/products/ProductManufacturerShortInfo.css';
+@import '../../../widgets/products/ProductVariantsTable.css';
+@import '../../../widgets/pages/LkBrandPreviewProductPage.css';
+
+html,
+body {
+  font-size: 15px;
+}
+
+html {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+body.lock {
+  overflow: hidden;
+  height: auto;
+}
+
+main {
+  font-family: var(--primaryFont);
+}
+
+input::-webkit-credentials-auto-fill-button {
+  visibility: hidden;
+  position: absolute;
+  right: 0;
+}
+
+.select {
+  font-family: var(--fontPrimary) !important;
+  color: var(--grayPrimary);
+  font-size: 1rem;
+
+  @media (max-width: 768px) {
+    font-size: 0.77rem;
+  }
+}
+
+.custom__control {
+  height: 46px !important;
+  border-radius: 0px !important;
+  max-width: 490px !important;
+  width: 100vw !important;
+  background: inherit !important;
+}
+
+.custom__control--is-focused {
+  border-color: #666 !important;
+  box-shadow: none !important;
+}
+
+.custom__indicators {
+  transform: translate(180deg) !important;
+}
+.custom__indicator-separator {
+  transform: translate(180deg) !important;
+}
+
+.custom__indicator-separator {
+  width: 0px !important;
+}
+
+.custom__menu {
+  border: 1px solid #fcfcfc !important;
+  border-radius: 0px !important;
+}
+
+.custom__option--is-focused {
+  background: inherit !important;
+  cursor: pointer !important;
+}
+
+.custom__option--is-selected {
+  background: #9ca3af !important;
+}
+
+.horizontal-slider {
+  width: 230px;
+  height: 50px;
+}
+
+.horizontal-slider-1 {
+  width: 100%;
+  height: 50px;
+}
+
+.example-track,
+.example-thumb {
+  top: 20px;
+  height: 10px;
+  background: green;
+}
+
+.example-track.example-track-0 {
+  background: var(--secondaryColor);
+  height: 2px;
+}
+
+.example-track.example-track-1 {
+  background: var(--blackColor);
+  height: 2px;
+}
+
+.example-track .example-track-2 {
+  background: var(--text-dark);
+}
+
+.example-track,
+.example-thumb {
+  background: inherit;
+}
+
+.horizontal-slider,
+.horizontal-slider-1 .example-thumb {
+  top: 15px;
+  width: 12px;
+  height: 12px;
+  line-height: 38px;
+
+  border-radius: 50%;
+  text-align: center;
+  background: var(--text-dark);
+  color: initial;
+  cursor: pointer;
+  border: 5px solid black;
+  box-sizing: border-box;
+}
+
+.single-example-track,
+.single-example-thumb {
+  top: 20px;
+  height: 10px;
+}
+
+.single-example-track.single-example-track-0 {
+  height: 2px;
+  background: #000;
+  opacity: 0.6;
+}
+
+.single-example-track.single-example-track-1 {
+  height: 2px;
+  background: #000;
+  opacity: 0.6;
+}
+
+.single-example-track,
+.single-example-thumb {
+  background: inherit;
+}
+
+.single-point-slider .single-example-thumb {
+  top: 15px;
+  width: 12px;
+  height: 12px;
+  line-height: 38px;
+
+  border-radius: 50%;
+  text-align: center;
+  background: var(--text-dark);
+  color: initial;
+  cursor: pointer;
+  border: 5px solid black;
+  box-sizing: border-box;
+}
+
+@import '../../../../uix/themes/themono/uix.css';

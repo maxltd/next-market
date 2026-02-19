@@ -1,0 +1,18 @@
+.upper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .title {
+    font-family: var(--thirdly-font);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: 0.24px;
+  }
+}
+
+.columns {
+  margin-top: 24px;
+  display: flex;
+}

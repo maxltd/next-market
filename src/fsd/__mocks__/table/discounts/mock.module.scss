@@ -1,0 +1,20 @@
+.status {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  button {
+    white-space: nowrap;
+    line-height: 16px;
+    letter-spacing: 0.06px;
+    font-size: 12px;
+    width: 162px;
+    height: 34px;
+    display: block;
+    margin-left: auto;
+  }
+}
+
+.statusBar {
+  width: 90px;
+}

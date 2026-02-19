@@ -1,0 +1,43 @@
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+
+    .btns {
+      flex: 0 1 100%;
+
+      button {
+        width: 50%;
+        margin-bottom: 12px;
+      }
+    }
+  }
+}
+
+.btns {
+  display: flex;
+  gap: 12px;
+}
+
+.table {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding: 24px 0;
+  background: var(--text-white);
+  height: 70vh;
+  position: relative;
+
+  .title {
+    text-align: center;
+  }
+
+  .box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}

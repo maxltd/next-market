@@ -1,0 +1,10 @@
+.row {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.textfield {
+  background: var(--background-main);
+}

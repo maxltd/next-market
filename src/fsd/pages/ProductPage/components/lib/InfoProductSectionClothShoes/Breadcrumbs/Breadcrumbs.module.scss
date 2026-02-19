@@ -1,0 +1,42 @@
+.navigation {
+  padding-bottom: 15px;
+  margin-bottom: 21px;
+  display: flex;
+  align-items: center;
+  font-family: var(--thirdly-font);
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+
+  white-space: nowrap;
+
+  overflow-x: scroll;
+
+  p {
+    color: #666666;
+    margin-left: 6px;
+  }
+}
+
+.linkWrapper {
+  display: flex;
+  align-items: center;
+  margin-right: 8px;
+
+  a:last-child {
+    margin-left: 0px;
+  }
+
+  a {
+    font-size: 14px;
+    display: block;
+  }
+
+  a::first-letter {
+    text-transform: capitalize;
+  }
+
+  svg {
+    color: #333333;
+    font-size: 9px;
+    margin-left: 8px;
+  }
+}

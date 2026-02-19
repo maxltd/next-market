@@ -1,0 +1,33 @@
+.invoiceData {
+  display: flex;
+  padding: 13px 12px;
+  align-items: center;
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+}
+
+.invoice {
+  width: 206px;
+  margin-right: 24px;
+}
+
+.date {
+  width: 98px;
+  margin: 0 35px;
+}
+
+.orderNumber {
+  width: 257px;
+  text-decoration: underline;
+  margin-right: 24px;
+}
+
+.totalPrice {
+  width: 140px;
+  margin-right: 24px;
+}
+
+.status {
+  max-width: 114px;
+  width: 100%;
+  text-align: center;
+}

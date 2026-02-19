@@ -1,0 +1,85 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+
+  svg {
+    width: 16px;
+    height: auto;
+    rotate: 180deg;
+  }
+}
+
+.title {
+  color: var(--text-dark);
+  font-family: var(--thirdly-font);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.titleLast {
+  color: var(--text-light-gray-signature, #666);
+}
+
+.empty {
+  padding-bottom: 96px;
+}
+
+.mainTitle {
+  margin-top: 48px;
+  font-family: var(--secondaryFont);
+  font-size: 52px;
+  font-weight: 500;
+  line-height: 60px;
+  letter-spacing: 0.52px;
+}
+
+.box {
+  margin-top: 24px;
+  padding: 24px;
+  background: var(--text-white);
+}
+
+.inputWrapper {
+  margin-bottom: 24px;
+  width: 100%;
+
+  input {
+    width: 100%;
+  }
+}
+
+.textarea {
+  max-width: 100%;
+  min-width: 100%;
+  max-height: 200px;
+  min-height: 78px;
+}
+
+.radios {
+  display: flex;
+  gap: 24px;
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+
+.select {
+  margin-top: 10px;
+  display: flex;
+  max-width: 100%;
+  width: 100vw;
+  height: 45px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+
+  svg {
+    color: var(--text-dark);
+  }
+
+  span {
+    display: none;
+  }
+}

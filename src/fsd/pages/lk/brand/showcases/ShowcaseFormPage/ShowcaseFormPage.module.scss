@@ -1,0 +1,474 @@
+.section {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--thirdly-font);
+  padding: 32px 0;
+  border-top: 1px solid var(--elements-deviders);
+  border-bottom: 1px solid var(--elements-deviders);
+
+  &:global {
+    & > div {
+      @media (max-width: 1200px) {
+        flex: 0 1 100%;
+      }
+    }
+  }
+
+  @media (max-width: 1200px) {
+    flex-wrap: wrap;
+  }
+}
+
+.showcase_basics__section {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--thirdly-font);
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--elements-deviders);
+
+  @media (max-width: 1200px) {
+    flex-wrap: wrap;
+
+    div {
+      flex: 0 1 100%;
+    }
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+
+    :global {
+      .uix-x-button-secondary {
+        flex: 0 1 100%;
+        margin-bottom: 12px;
+      }
+    }
+  }
+}
+
+.text {
+  width: 324px;
+  margin-top: 10px;
+  font-size: 15px;
+
+  @media (max-width: 1200px) {
+    width: 100%;
+  }
+
+  .subtext {
+    margin-top: 10px;
+
+    li {
+      margin-left: 10px;
+      position: relative;
+
+      &::after {
+        content: '';
+        position: absolute;
+        background: #000;
+        width: 2px;
+        height: 2px;
+        border-radius: 50%;
+        left: -10px;
+        top: 8px;
+      }
+    }
+  }
+}
+
+.text_photoCarousel {
+  color: #666;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--elements-deviders);
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.text_sellersInvitation {
+  color: #666;
+  margin-top: 8px;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.nameOfShop_row {
+  margin-left: 24px;
+  max-width: 1020px;
+  width: 100%;
+  background: var(--background-main);
+  border-radius: 8px;
+
+  @media (max-width: 1200px) {
+    margin-top: 12px;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+
+.nameOfShop_row__wrapper_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+
+    h5 {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+  }
+}
+
+.nameOfShop_row__content {
+  padding: 20px 24px;
+
+  :global {
+    .uix-x-smart-text-field,
+    .uix-x-smart-textarea-field,
+    .uix-x-smart-textarea-field-sm {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: flex-end;
+
+  @media (max-width: 768px) {
+    justify-content: flex-start;
+  }
+}
+
+.buttonRowBorder {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid var(--elements-deviders);
+  padding-top: 24px;
+
+  @media (max-width: 768px) {
+    justify-content: flex-start;
+  }
+}
+
+.yourMedia_row {
+  margin-left: 24px;
+  padding: 24px;
+  max-width: 1020px;
+  width: calc(100% - 348px);
+  background: var(--background-main);
+  border-radius: 8px;
+
+  @media (max-width: 1200px) {
+    margin-top: 12px;
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  :global {
+    .uix-x-button-secondary {
+      display: flex;
+      margin-left: auto;
+      margin-bottom: 24px;
+    }
+
+    .uix-x-simple-file-field {
+      margin-bottom: 24px;
+
+      .uix-x-button-secondary {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+.form__wrapper {
+  margin-bottom: 14px;
+}
+
+.form {
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  width: 100%;
+
+  .input {
+    position: relative;
+    max-width: 853px;
+    width: 100%;
+  }
+
+  :global {
+    .uix-x-button-thirdly {
+      svg {
+        cursor: pointer;
+        position: absolute;
+        font-size: 15px;
+        margin-right: 10px;
+        left: 5px;
+      }
+    }
+  }
+}
+
+.documentation_row {
+  margin-left: 24px;
+  max-width: 1020px;
+  width: 100%;
+  background: var(--background-main);
+  border-radius: 8px;
+
+  @media (max-width: 1200px) {
+    margin-top: 12px;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+
+.documentation_row__wrapper_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+
+    h5 {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+  }
+}
+
+.documentation_row__content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  padding: 24px;
+}
+
+.card_documentation {
+  background:
+    linear-gradient(0deg, #c5dad0 0%, #c5dad0 100%),
+    lightgray 50% / cover no-repeat;
+  border-radius: 8px;
+  max-width: 225px;
+  width: 100%;
+  max-height: 225px;
+  height: 100%;
+
+  @media (max-width: 1800px) {
+    max-width: 190px;
+    max-height: 190px;
+  }
+  @media (max-width: 1500px) {
+    max-width: 140px;
+    max-height: 150px;
+  }
+}
+
+.photoCarousel_row {
+  margin-left: 24px;
+  padding: 24px;
+  max-width: 1020px;
+  width: calc(100% - 348px);
+  background: var(--background-main);
+  border-radius: 8px;
+
+  @media (max-width: 1200px) {
+    margin-top: 12px;
+    max-width: 100%;
+    margin-left: 0;
+  }
+
+  :global {
+    .uix-x-form-gallery-grid {
+      margin-bottom: 24px;
+    }
+  }
+}
+
+.emailRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  margin: 24px 0 12px 0;
+
+  :global {
+    .disabled--input {
+      background: var(--background-thirdly);
+      color: #e6e6e6;
+    }
+  }
+}
+
+.sellersInvitation_row {
+  margin-left: 24px;
+  padding: 24px;
+  max-width: 1020px;
+  width: 100%;
+  background: var(--background-main);
+  border-radius: 8px;
+
+  :global {
+    .uix-x-button-secondary {
+      margin-top: 12px;
+    }
+  }
+
+  @media (max-width: 1500px) {
+    // max-width: 700px;
+  }
+
+  @media (max-width: 1200px) {
+    margin-top: 12px;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+
+.hotDeals_row {
+  margin-left: 24px;
+  padding: 24px;
+  max-width: 1020px;
+  width: 100%;
+  background: var(--background-main);
+  border-radius: 8px;
+
+  @media (max-width: 1500px) {
+    // max-width: 700px;
+  }
+
+  @media (max-width: 1200px) {
+    margin-top: 12px;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+
+.checkbox__wrapper {
+  margin-top: 24px;
+
+  :global {
+    .uix-x-radio-button:not(:last-child) {
+      margin-bottom: 12px;
+    }
+  }
+}
+
+.btn__form {
+  display: flex;
+  justify-content: flex-end;
+  padding: 24px 0 56px;
+
+  :global {
+    .uix-x-button-secondary {
+      margin-right: 8px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    :global {
+      button {
+        margin-right: 0px;
+        width: 50%;
+      }
+    }
+  }
+}
+
+.certificateModal {
+  :global {
+    .uix-x-simple-file-field,
+    .uix-x-smart-text-field,
+    .uix-x-dropdown-simple {
+      margin-bottom: 24px;
+    }
+
+    .uix-modal-basic__modal {
+      @media (max-width: 1024px) {
+        overflow: scroll;
+        height: 90vh;
+        width: 90vw;
+      }
+    }
+  }
+}
+
+.certificateModal__buttons {
+  display: flex;
+  margin-top: 24px;
+  justify-content: flex-end;
+
+  :global {
+    .uix-x-button-thirdly {
+      margin-left: 8px;
+    }
+  }
+}
+
+.certificatesInner {
+  padding: 24px;
+}
+
+.emptyCertificates {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+
+  div {
+    border-radius: 8px;
+    width: calc((100% - 24px * 3) / 4);
+    padding-bottom: calc((100% - 24px * 3) / 4);
+    background: url('/assets/images/crop.png') 50% 50% no-repeat;
+    background-size: cover;
+    flex-shrink: 0;
+    flex-grow: 0;
+
+    @media (max-width: 1440px) {
+      width: calc((100% - 16px * 3) / 4);
+      padding-bottom: calc((100% - 16px * 3) / 4);
+    }
+
+    @media (max-width: 1200px) {
+      width: calc((100% - 12px * 3) / 4);
+      padding-bottom: calc((100% - 12px * 3) / 4);
+    }
+
+    @media (max-width: 500px) {
+      width: calc((100% - 6px * 3) / 4);
+      padding-bottom: calc((100% - 6px * 3) / 4);
+    }
+  }
+}
+
+.defaultImageMob {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .defaultImage {
+    display: none;
+  }
+
+  .defaultImageMob {
+    display: block;
+  }
+}

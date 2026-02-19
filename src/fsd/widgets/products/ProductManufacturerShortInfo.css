@@ -1,0 +1,29 @@
+.uix-product-manufacturer-short-info__inner {
+  display: flex;
+  color: var(--text-dark);
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+}
+
+.uix-product-manufacturer-short-info__manufacturer-link {
+  line-height: 20px;
+  text-decoration: underline;
+}
+
+.uix-product-manufacturer-short-info__price-min-value {
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0.39px;
+  margin-left: 16px;
+}
+
+.uix-product-manufacturer-short-info__price-min-label {
+  line-height: 20px;
+  margin-left: 8px;
+}
+
+.uix-product-manufacturer-short-info .uix-star-rating-row {
+  margin-top: 8px;
+}

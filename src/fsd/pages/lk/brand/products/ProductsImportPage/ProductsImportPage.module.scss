@@ -1,0 +1,235 @@
+.back {
+  margin: 40px 0 50px 0;
+
+  h3 {
+    margin-top: 4px;
+  }
+
+  .text {
+    cursor: pointer;
+
+    svg {
+      transform: rotate(90deg);
+      width: 16px;
+      height: auto;
+    }
+  }
+
+  .title {
+    font-family: var(--thirdly-font);
+  }
+}
+
+.subtitle {
+  font-weight: 600;
+}
+
+.btnWrapper {
+  margin-top: 18px;
+
+  @media (max-width: 768px) {
+    :global {
+      .uix-x-button-secondary {
+        width: 100%;
+        margin: 5px 0;
+      }
+    }
+  }
+
+  svg {
+    min-width: 16px;
+    height: auto;
+    margin-right: 6px;
+  }
+
+  :global {
+    .uix-x-button-secondary {
+      margin-right: 8px;
+    }
+  }
+}
+
+.links {
+  margin-bottom: 28px;
+  display: flex;
+  position: relative;
+
+  .link {
+    padding: 8px 24px 14px 24px;
+    border-bottom: 1px solid var(--elements-deviders);
+
+    &:hover {
+      border-bottom: 2px solid #000;
+    }
+
+    h6 {
+      font-size: 15px;
+    }
+  }
+
+  .active {
+    padding: 8px 24px 14px 24px;
+    border-bottom: 2px solid #000;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.item {
+  .subitem {
+    border-radius: 8px;
+    padding: 24px;
+    background: var(--text-white);
+  }
+
+  .title {
+    margin-bottom: 24px;
+  }
+
+  .titleBottom {
+    margin-bottom: 24px;
+    margin-top: 16px;
+  }
+}
+
+.ul {
+  .theitem {
+    position: relative;
+    font-family: var(--thirdly-font);
+    margin: 4px 0 4px 10px;
+
+    strong {
+      font-weight: 700;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      border-radius: 50%;
+      background: var(--text-dark);
+      left: -7px;
+      top: 9px;
+    }
+  }
+
+  .last {
+    font-family: var(--thirdly-font);
+    margin-top: 12px;
+  }
+
+  :global {
+    .special {
+      margin-right: 8px;
+
+      svg {
+        width: 16px;
+        height: 16px;
+        margin-right: 6px;
+      }
+    }
+  }
+}
+
+.rows {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 24px;
+  gap: 24px;
+
+  @media (max-width: 900px) {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+
+  .row {
+    padding: 24px;
+    max-width: 670px;
+    width: 100%;
+    background: var(--text-white);
+    border-radius: 8px;
+
+    @media (max-width: 900px) {
+      min-height: 200px;
+      margin-bottom: 24px;
+      max-width: 100%;
+    }
+
+    h6 {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .text {
+      margin-top: 8px;
+      margin-bottom: 14px;
+    }
+
+    .form {
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+      width: 100%;
+
+      .fileFieldMob {
+        display: none;
+      }
+
+      @media (max-width: 768px) {
+        .fileField {
+          display: none;
+        }
+
+        .fileFieldMob {
+          display: block;
+        }
+      }
+
+      .input {
+        position: relative;
+        max-width: 486px;
+        width: 100%;
+      }
+    }
+
+    :global {
+      .button-add {
+        position: absolute;
+        bottom: 24px;
+
+        @media (max-width: 900px) {
+          position: static;
+          margin-top: 20%;
+        }
+      }
+
+      .button-special {
+        margin-top: 24px;
+      }
+
+      @media (max-width: 768px) {
+        .button-special {
+          width: 100%;
+        }
+
+        .button-add {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+
+.disabled {
+  color: #999;
+}

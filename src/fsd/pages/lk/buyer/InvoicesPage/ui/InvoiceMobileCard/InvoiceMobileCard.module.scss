@@ -1,0 +1,30 @@
+.card {
+  margin: 10px 0;
+  padding: 12px;
+
+  border: 1px solid var(--elements-deviders);
+
+  :global {
+    .uix-x-button-secondary {
+      width: 100%;
+      height: 34px;
+    }
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.item {
+  flex: 0 1 50%;
+  gap: 8px;
+  margin: 6px 0;
+
+  h6 {
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+}

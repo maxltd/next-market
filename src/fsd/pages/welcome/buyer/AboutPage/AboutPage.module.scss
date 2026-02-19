@@ -1,0 +1,71 @@
+.form_AboutMe {
+  margin-bottom: 48px;
+  margin-left: 10px;
+  margin-right: 10px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.inputWrapper {
+  flex: 0 1 48%;
+  margin-top: 24px;
+
+  input {
+    width: 100%;
+  }
+
+  @media (max-width: 426px) {
+    flex: 0 1 100%;
+  }
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+  margin: 0 10px;
+
+  @media (max-width: 426px) {
+    a,
+    button {
+      width: 50%;
+    }
+  }
+}
+
+.btnStyle {
+  height: 46px;
+  bottom: 10px;
+  border-radius: 0px !important;
+}
+
+.phoneInputStyles {
+  background-color: transparent !important;
+  min-height: 46px;
+  color: #9ca3af;
+  width: 100% !important;
+  border-radius: 0px !important;
+
+  @media (max-width: 940px) {
+    width: 100% !important;
+  }
+
+  @media (max-width: 940px) {
+    min-width: 100% !important;
+  }
+}
+
+.phoneConteiner {
+  @media (max-width: 900px) {
+  }
+}
+
+.phonetext {
+  color: #000;
+  margin-bottom: 10px;
+  white-space: nowrap;
+  font-family: var(--thirdly-font);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 12px;
+}

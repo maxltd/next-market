@@ -1,0 +1,89 @@
+.productCard {
+  padding: 10px;
+  width: 269px;
+  position: relative;
+
+  &:hover .fastbuy {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+.buttonFavorite {
+  position: absolute;
+  right: 28px;
+  top: 28px;
+}
+
+.fastbuy {
+  text-transform: uppercase;
+  transition: 0.3s ease;
+  pointer-events: none;
+  width: 270px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  padding: 17px 0;
+  color: var(--whiteColor);
+  background: var(--elements-mustard, #ddb254);
+  opacity: 0;
+}
+
+.title {
+  margin-top: 12px;
+  font-weight: 300;
+  font-size: 13px;
+  line-height: 21px;
+}
+
+.badgeText {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0.39px;
+}
+
+.msrp {
+  display: flex;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 13px;
+  white-space: nowrap;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+  }
+}
+
+.recomend {
+  margin-top: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 13px;
+}
+
+.product {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.price {
+  font-family: var(--thirdly-font);
+  margin-top: 12px;
+  margin-bottom: 7.5px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.16px;
+}
+
+.image {
+  object-fit: contain;
+  width: 100%;
+}

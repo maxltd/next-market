@@ -1,0 +1,43 @@
+.card_wrapper {
+  margin-left: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+  gap: 12px;
+
+  @media (max-width: 768px) {
+    margin-right: 20px;
+    margin-bottom: 24px;
+  }
+}
+
+.categoriesCard {
+  cursor: pointer;
+  width: 122px;
+  height: 163px;
+
+  &_img {
+    width: 122px;
+    height: 115px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom: 10px;
+  }
+
+  &_text {
+    text-align: center;
+  }
+}
+
+.btns {
+  display: flex;
+  gap: 8px;
+  margin: 0 10px;
+
+  @media (max-width: 426px) {
+    a,
+    button {
+      width: 50%;
+    }
+  }
+}

@@ -1,0 +1,47 @@
+.root[data-checked] {
+  .input {
+    border-color: var(--service-green);
+  }
+}
+
+.root[data-size='sm'] {
+  .body {
+    --checkbox-size: 14px;
+    --_offset-left: 7px;
+  }
+
+  .input {
+    border-width: 1.5px;
+    border-radius: 2px;
+  }
+}
+
+.input {
+  border: 2px solid #333;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.input[data-indeterminate] {
+  background: transparent;
+  border-color: #999;
+  cursor: not-allowed;
+}
+
+.label {
+  color: #000;
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.body {
+  align-items: center;
+  --checkbox-size: 20px;
+  --_offset-left: 10px;
+}
+
+.labelWrapper {
+  user-select: none;
+  --_label-cursor: pointer;
+}

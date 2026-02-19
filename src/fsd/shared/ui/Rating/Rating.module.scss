@@ -1,0 +1,17 @@
+.rating {
+  display: flex;
+  align-items: center;
+
+  p {
+    margin-left: 6px;
+    font-weight: 600;
+    font-family: var(--thirdly-font);
+  }
+
+  :global {
+    .mantine-Rating-starSymbol[data-filled] {
+      fill: #DDB254;
+      stroke: #DDB254;
+    }
+  }
+}

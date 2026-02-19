@@ -1,0 +1,197 @@
+.section {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  color: var(--whiteColor);
+  display: flex;
+  align-items: center;
+  background: #3375f6;
+  padding: 12px;
+
+  svg {
+    margin-right: 4px;
+  }
+
+  p {
+    color: var(--whiteColor);
+  }
+}
+
+.brandInfo {
+  height: 270px;
+  padding: 24px;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.brandImage {
+  background-size: cover;
+  min-height: 112px;
+  min-width: 112px;
+  border-radius: 50%;
+  margin-right: 24px;
+}
+
+.brandDetails {
+  display: flex;
+  align-items: center;
+  color: var(--text-white);
+}
+
+.brandDetails h3 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.brandRating {
+  display: flex;
+  align-items: center;
+}
+
+.brandRating p {
+  margin-left: 8px;
+}
+
+.subscribeButton {
+  width: 149px;
+  height: 46px;
+  background: var(--blackColor);
+  color: var(--text-white);
+}
+
+.chatButton {
+  margin-left: 8px;
+  width: 126px;
+  height: 46px;
+  background: var(--text-white);
+  color: var(--blackColor);
+}
+
+.titleMobile,
+.textMobile {
+  display: none;
+
+  @media (max-width: 500px) {
+    display: block;
+  }
+}
+
+.brandText {
+  .title {
+    color: var(--whiteColor);
+    font-family: var(--secondaryFont);
+
+    @media (max-width: 500px) {
+      display: none;
+    }
+  }
+
+  .text {
+    color: var(--whiteColor);
+
+    @media (max-width: 500px) {
+      display: none;
+    }
+  }
+
+  .brandRating {
+    color: var(--whiteColor);
+
+    svg {
+      font-size: 28px;
+    }
+  }
+}
+
+.deliverySection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 44px;
+  padding-bottom: 34px;
+  border-bottom: 1px solid #9ca3af;
+
+  @media (max-width: 1100px) {
+    flex-wrap: wrap;
+  }
+
+  .items {
+    display: flex;
+
+    @media (max-width: 600px) {
+      flex-wrap: wrap;
+      margin: 12px 0;
+
+      font-size: 12px;
+    }
+  }
+
+  .item {
+    display: flex;
+    align-items: center;
+    margin-right: 24px;
+
+    @media (max-width: 600px) {
+      margin: 6px 0;
+    }
+
+    svg {
+      margin-right: 12px;
+
+      min-width: 16px;
+    }
+  }
+
+  .links {
+    display: flex;
+
+    @media (max-width: 1100px) {
+      margin-top: 12px;
+    }
+
+    .catalog,
+    .brand {
+      display: block;
+      text-align: center;
+      padding: 12px 0;
+      text-transform: uppercase;
+      font-family: var(--thirdly-font);
+      background: var(--text-dark);
+      background: inherit;
+      width: 240px;
+      border: 1px solid #9ca3af;
+
+      @media (max-width: 900px) {
+        width: 130px;
+      }
+
+      &:hover {
+        border: 1px solid var(--blackColor);
+      }
+    }
+
+    .catalog {
+      margin-right: 8px;
+    }
+
+    .active {
+      border: 1px solid var(--blackColor);
+    }
+  }
+}
+
+.brandButtons {
+  button {
+    margin-right: 8px;
+
+    &:nth-last-child(1) {
+      margin-right: 0;
+    }
+  }
+}

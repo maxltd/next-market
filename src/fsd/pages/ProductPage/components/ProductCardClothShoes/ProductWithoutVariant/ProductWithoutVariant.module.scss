@@ -1,0 +1,19 @@
+.wrapper {
+  font-family: var(--thirdly-font);
+
+  p {
+    font-weight: 600;
+  }
+}
+
+.price {
+  margin: 4px 0 12px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.sale {
+  margin-bottom: 12px;
+  color: var(--additional-7th);
+}

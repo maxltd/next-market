@@ -1,0 +1,43 @@
+.wrapper {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.item {
+  margin: 30px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--elements-deviders);
+
+  h6 {
+    font-family: var(--thirdly-font);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  gap: 12px;
+
+  .showcase {
+    h6 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    p {
+      font-size: 12px;
+      color: var(--text-light-gray-signature);
+    }
+  }
+
+  p {
+    margin-left: auto;
+  }
+}

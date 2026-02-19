@@ -1,0 +1,28 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 30px;
+
+  .item {
+    cursor: pointer;
+    background: var(--fourlyColor);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 12px;
+    border-radius: 4px;
+    max-width: 460px;
+    width: 100vw;
+
+    .arrow {
+      display: flex;
+      margin-left: auto;
+      align-items: baseline;
+      padding: 5px 10px;
+      background: var(--text-white);
+      border-radius: 4px;
+    }
+  }
+}

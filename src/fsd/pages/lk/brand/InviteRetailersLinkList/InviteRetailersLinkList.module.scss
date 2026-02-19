@@ -1,0 +1,178 @@
+.box {
+  margin-top: 24px;
+}
+
+.returnBackButton {
+  margin: 40px 0 21px 0;
+}
+
+.boxContent {
+  display: flex;
+  justify-content: space-between;
+}
+
+.textContent {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: #666;
+  margin-bottom: 12px;
+
+  white-space: nowrap;
+
+  svg {
+    cursor: pointer;
+  }
+
+  p {
+    font-weight: 600;
+    color: #666;
+  }
+}
+
+.table {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.paginationContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  position: relative;
+  border-bottom: 1px solid var(--elements-deviders);
+  border-right: 1px solid var(--elements-deviders);
+  border-left: 1px solid var(--elements-deviders);
+  border-radius: 0 0 8px 8px;
+
+  & > *:first-child {
+    margin: 0 auto;
+  }
+
+  & > *:last-child {
+    align-self: flex-end;
+    position: absolute;
+    right: 15px;
+  }
+}
+
+.step {
+  font-weight: 600;
+  font-family: var(--thirdltFont);
+  font-size: 30px;
+}
+
+.headingTable {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--text-white);
+  margin-top: 24px;
+  border-radius: 8px 8px 0 0;
+  border: 1px solid var(--elements-deviders);
+  border-bottom: 0px solid;
+
+  & > * {
+    width: min-content;
+    min-width: 200px;
+  }
+
+  .inputWrapper {
+    width: 100%;
+  }
+
+
+  .inputSearch {
+    width: 100%;
+  }
+}
+
+.boxItem {
+  max-width: 200px;
+  width: 100%;
+}
+
+.boxWrapper {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 24px;
+}
+
+.headingSimpleTable {
+  th:nth-child(1n) {
+    width: 71.54%;
+  }
+
+  th:nth-child(2n) {
+    width: 19.65%;
+  }
+
+  th:nth-child(3n) {
+    width: 10.69%;
+  }
+}
+
+.mobileTable {
+  display: none;
+}
+
+@media (max-width: 1460px) {
+  .commonBrandLayout {
+    max-width: 1000px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 1320px) {
+  .boxContent {
+    flex-direction: column;
+  }
+
+  .boxWrapper {
+    justify-content: space-between;
+    text-align: left;
+    gap: 8px;
+  }
+
+  .boxItem {
+    flex: 0 1 50%;
+
+    .textContent {
+      margin-bottom: 4px;
+
+      p {
+        font-size: 12px;
+
+        @media (max-width: 390px) {
+          font-size: 9px;
+        }
+      }
+    }
+
+    .step {
+      font-size: 18px;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .table {
+    display: none;
+  }
+
+  .returnBackButton {
+    margin: 24px 0 12px;
+  }
+
+  .mobileTable {
+    margin-top: 12px;
+    display: block;
+  }
+
+  .classNameBoxContent {
+    padding: 0 16px !important;
+  }
+}

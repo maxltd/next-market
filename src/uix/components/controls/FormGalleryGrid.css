@@ -1,0 +1,53 @@
+.uix-form-gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.uix-form-gallery-grid__file {
+  width: var(--file-width, auto);
+  padding-bottom: var(--file-padding-bottom, 0);
+  border-radius: var(--file-border-radius, 0);
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--file-background);
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+
+.uix-form-gallery-grid.uix--disabled .uix-form-gallery-grid__file {
+  opacity: var(--file-opacity-disabled, 1);
+  filter: var(--file-filter-disabled, initial);
+  pointer-events: none;
+}
+
+.uix-form-gallery-grid__file-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--file-overlay-background, transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uix-form-gallery-grid.uix--disabled .uix-form-gallery-grid__file-overlay {
+  display: none;
+}
+
+.uix-form-gallery-grid__file:hover .uix-form-gallery-grid__file-overlay {
+  opacity: 1;
+}
+
+.uix-form-gallery-grid__file-icon {
+  font-size: var(--file-icon-font-size, inherit);
+  color: var(--file-icon-color, inherit);
+  cursor: pointer;
+}

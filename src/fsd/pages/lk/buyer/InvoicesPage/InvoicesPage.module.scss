@@ -1,0 +1,42 @@
+.contentTitle {
+  padding-top: 16px;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.content {
+  margin-bottom: 24px;
+}
+
+.footer {
+  display: flex;
+  padding: 36px 12px;
+
+  border: 1px solid var(--elements-deviders);
+  border-top: 0px solid #000;
+
+  div:nth-child(1) {
+    margin: 0 auto;
+  }
+}
+
+.desktopContent {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.mobileContent {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.mobileFooter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}

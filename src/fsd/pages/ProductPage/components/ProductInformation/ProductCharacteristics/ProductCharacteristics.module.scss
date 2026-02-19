@@ -1,0 +1,28 @@
+.wrapper {
+  border-top: 1px solid rgba(156, 163, 175, 0.2);
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+
+  max-width: 736px;
+}
+
+.header__product {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  margin: 12px 0;
+
+  svg {
+    font-size: 25px;
+    color: #666666;
+  }
+}
+
+.arrowIcon {
+  rotate: 180deg;
+}
+
+.selectWrapper {
+  max-width: 320px;
+}

@@ -1,0 +1,130 @@
+.columns {
+  margin-bottom: 24px;
+  display: flex;
+
+  gap: 24px;
+
+  .left {
+    width: 71.5%;
+
+    @media (max-width: 1460px) {
+      width: 100%;
+    }
+  }
+
+  :global {
+    .uix-x-button-thirdly {
+      margin-top: 16px;
+      width: 77px;
+    }
+  }
+}
+
+.returnBackButton {
+  margin: 24px 0 21px 0;
+}
+
+.dialog {
+  border-radius: 8px;
+  background: var(--text-white);
+  padding: 24px;
+
+  .divider {
+    margin-top: 24px;
+    margin-bottom: 28px;
+    height: 1px;
+    width: 100%;
+    background: var(--elements-deviders);
+
+    h5 {
+      font-size: 15px;
+      line-height: 20px;
+    }
+  }
+
+  .selectLabel {
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 12px;
+    letter-spacing: -0.1px;
+  }
+
+  .radio {
+    margin: 12px 0 24px;
+  }
+
+  .newRadio {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+  }
+
+  .wrapper {
+    margin-bottom: 24px;
+
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+
+    input {
+      width: 100%;
+      height: 46px;
+      border: 1px solid rgba(156, 163, 175, 0.6);
+    }
+
+    input::placeholder {
+      color: #9ca3af;
+    }
+
+    button {
+      display: block;
+      width: 141px;
+      margin-top: -10px;
+      height: 46px;
+    }
+  }
+}
+
+.selectTwo {
+  display: flex;
+  height: 46px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+
+  span {
+    display: none;
+  }
+}
+
+@media (max-width: 1460px) {
+  .columns {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .left {
+    width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .columns {
+    gap: 0;
+  }
+
+  .returnBackButton {
+    margin: 24px 0 12px;
+  }
+
+  .wrapper {
+    margin-bottom: 16px !important;
+  }
+  .radio {
+    margin: 12px 0 16px !important;
+  }
+
+  .divider {
+    margin: 16px 0 !important;
+  }
+}

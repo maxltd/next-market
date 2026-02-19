@@ -1,0 +1,50 @@
+.tableMobile {
+  display: none;
+  font-family: var(--thirdly-font);
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.item {
+  border: 1px solid var(--elements-deviders);
+  padding: 12px;
+}
+
+.rowMobile {
+  display: flex;
+  align-items: center;
+
+  gap: 6px;
+  margin: 12px 0;
+
+  h4 {
+    font-weight: 500;
+  }
+
+  svg {
+    margin-left: auto;
+    font-size: 24px;
+  }
+}
+
+.sum {
+  margin-left: auto;
+}
+
+.counter {
+  @media (max-width: 768px) {
+    .classNameMinusIcon {
+      margin-right: 100%;
+    }
+
+    .classNamePlusI9con {
+      margin-left: 93%;
+    }
+
+    * {
+      width: 100%;
+    }
+  }
+}

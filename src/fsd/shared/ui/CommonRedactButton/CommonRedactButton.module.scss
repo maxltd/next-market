@@ -1,0 +1,38 @@
+.caretIcon {
+  display: block;
+  border-left: 1px solid #000;
+  height: 100%;
+  width: 20px;
+  margin-right: -10px;
+  margin-left: 10px;
+  padding-left: 5px;
+  position: relative;
+
+  &:hover {
+    border-left: 1px solid var(--text-light-gray-search);
+  }
+}
+
+.dropdown {
+  width: 179px;
+  position: absolute;
+  z-index: 10;
+  margin-top: 3px;
+  border-radius: 4px;
+  border: 1px solid var(--elements-deviders, rgba(156, 163, 175, 0.2));
+  background: var(--background-main, #fcfcfc);
+}
+
+.item {
+  padding: 4px 0px 4px 16px;
+  margin: 6px 0;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--background-thirdly, #f2f2f4);
+  }
+}
+
+.delete {
+  color: var(--service-red, #a41517);
+}

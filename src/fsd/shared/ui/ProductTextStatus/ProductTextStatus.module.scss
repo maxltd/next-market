@@ -1,0 +1,29 @@
+.text {
+  font-family: var(--thirdly-font);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 13px;
+  padding: 6px 0;
+  text-align: center;
+  max-width: 114px;
+}
+
+.error {
+  background: #a4151733;
+  color: #a41517;
+}
+
+.not {
+  color: var(--7thColor);
+  background: #984f3533;
+}
+
+.publish {
+  background: #0f7a4033;
+  color: #0f7a40;
+}
+
+.loading {
+  color: var(--additional-8th);
+  background: #42594f33;
+}

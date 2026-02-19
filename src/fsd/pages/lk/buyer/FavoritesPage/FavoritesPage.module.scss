@@ -1,0 +1,81 @@
+.row {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+  }
+
+  .item {
+    flex: 2 1 20%;
+
+    @media (max-width: 768px) {
+      flex: 0 1 100%;
+
+      div {
+        max-width: 100%;
+      }
+    }
+  }
+
+  .inputWrapper {
+    flex: 0 1 50%;
+    position: relative;
+
+    input {
+      background: var(--background-fourthly);
+      padding: 12px;
+      border-radius: 4px;
+      border-bottom: 1px solid rgba(156, 163, 175, 0.6);
+      position: relative;
+      width: 100%;
+    }
+
+    svg {
+      position: absolute;
+      right: 12px;
+      top: 18px;
+      color: #9ca3af;
+      font-size: 16px;
+    }
+
+    @media (max-width: 768px) {
+      flex: 0 1 100%;
+      position: relative;
+    }
+  }
+}
+
+.text {
+  color: var(--text-dark);
+  margin: 24px 0;
+}
+
+.input {
+  max-width: 502px;
+  background: var(--text-dark);
+
+  svg {
+    right: 0;
+  }
+}
+
+.btn {
+  white-space: nowrap;
+  font-size: 12px;
+  width: 169px;
+  height: 34px;
+}
+
+.items {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  @media (max-width: 768px) {
+    justify-content: center;
+  }
+}

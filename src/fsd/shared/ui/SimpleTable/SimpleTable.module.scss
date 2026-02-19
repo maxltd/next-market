@@ -1,0 +1,132 @@
+.productRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  border: 1px solid var(--elements-deviders);
+
+  thead {
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+
+  .tableText {
+    padding: 27px 12px;
+    background: var(--background-thirdly);
+    font-family: var(--thirdly-font);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 14px;
+  }
+
+  .tableBodyGray {
+    background: var(--background-fourthly) !important;
+
+    td {
+      padding: 12px;
+    }
+
+    :global {
+      .uix-x-button-secondary {
+        height: 34px;
+      }
+    }
+  }
+
+  .tableBody {
+    background: #fff;
+    font-family: var(--thirdly-font);
+    border-bottom: 1px solid var(--elements-deviders);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 12px;
+
+    @media (max-width: 1400px) {
+      width: 10px;
+    }
+  }
+
+  .tableBodyItem {
+    padding: 10px 12px;
+
+    @media (max-width: 1400px) {
+      width: 10px;
+    }
+
+    svg {
+      cursor: pointer;
+    }
+  }
+}
+
+.pagination {
+  height: 36px;
+  margin: 0 auto;
+  background: var(--text-white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--elements-deviders);
+  border-radius: 4px;
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 12px;
+
+  .active {
+    padding: 11px 15.5px;
+    background: var(--background-thirdly);
+    border: 1px solid var(--background-thirdly);
+  }
+
+  .page {
+    padding: 12px 15.5px;
+    border: 1px solid var(--background-thirdly);
+    cursor: pointer;
+    color: var(--text-light-gray-search);
+
+    &:nth-last-child(2) {
+      border-right: 2px solid var(--background-thirdly);
+    }
+
+    &:hover {
+      background: var(--background-thirdly);
+    }
+  }
+
+  .icon2 {
+    rotate: 180deg;
+  }
+
+  svg {
+    padding: 6px 4px;
+    font-size: 36px;
+    cursor: pointer;
+    color: var(--text-light-gray-signature);
+  }
+}
+
+.setPaginationCountButton {
+  position: absolute;
+  right: 12px;
+}
+
+.tableFooter {
+  padding: 34px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+
+  border-left: 1px solid var(--elements-deviders);
+  border-right: 1px solid var(--elements-deviders);
+  border-bottom: 1px solid var(--elements-deviders);
+
+  div:nth-child(1) {
+    margin: 0 auto;
+  }
+}

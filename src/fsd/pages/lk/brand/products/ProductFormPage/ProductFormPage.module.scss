@@ -1,0 +1,88 @@
+.header {
+  margin-top: 24px;
+  position: relative;
+  font-family: var(--thirdly-font);
+  padding-bottom: 26px;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+    border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+  }
+}
+
+.header__wrapper {
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.returnBackButton {
+  margin: 0;
+  margin-right: 13px;
+}
+
+.headerMetaInfo {
+  display: flex;
+  align-items: center;
+}
+
+.openInShowcaseLink {
+  color: #333;
+  font-family: var(--thirdly-font);
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+
+  svg {
+    font-size: 16px;
+    margin-right: 10px;
+  }
+}
+
+.favorites {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+
+  svg {
+    margin-right: 8px;
+  }
+
+  p {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: -0.15px;
+  }
+}
+
+.form {
+  padding-top: 32px;
+  padding-bottom: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 768px) {
+    button {
+      width: 29%;
+    }
+  }
+
+  :global {
+    .uix-x-button-thirdly {
+      margin-left: auto;
+
+      @media (max-width: 768px) {
+        width: 68%;
+      }
+    }
+  }
+}

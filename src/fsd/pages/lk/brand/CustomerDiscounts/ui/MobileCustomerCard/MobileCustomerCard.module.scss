@@ -1,0 +1,32 @@
+.card {
+  margin: 12px 0;
+  border: 1px solid var(--elements-deviders);
+  padding: 12px;
+  background: var(--background-main);
+
+  font-family: var(--thirdly-font);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0;
+
+  .status {
+    text-align: center;
+  }
+
+  h6 {
+    font-weight: 500;
+    font-size: 15px;
+
+    max-width: 150px;
+  }
+
+  p {
+    max-width: 150px;
+    font-size: 13px;
+    text-align: right;
+  }
+}

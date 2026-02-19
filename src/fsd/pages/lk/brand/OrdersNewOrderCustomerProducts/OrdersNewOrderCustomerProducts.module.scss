@@ -1,0 +1,246 @@
+.section {
+  position: relative;
+  font-family: var(--thirdly-font);
+  padding-bottom: 12px;
+  margin-bottom: 32px;
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.returnBackButton {
+  position: relative;
+  padding-bottom: 24px;
+
+  margin: 40px 0 24px 0;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.widget {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1368px;
+  width: 100%;
+  padding: 32px 32px 32px 40px;
+  background: var(--additional-8th);
+
+  p {
+    color: rgba(255, 255, 255, 0.686);
+    font-weight: 400;
+  }
+
+  h5,
+  h4 {
+    color: var(--text-white);
+  }
+
+  .text {
+    margin-top: 12px;
+    max-width: 788px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+.widget__conditions {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.686);
+  border-bottom: 1px solid white;
+}
+
+.image {
+  width: 282px;
+  height: 282px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url('/assets/images/ordersNewOrderCustomerDetails.png');
+  background-position: center;
+  border-radius: 50%;
+}
+
+.customerDetails {
+  margin-bottom: 24px;
+  background: var(--background-main);
+  border-radius: 8px;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  max-width: 672px;
+  width: 100%;
+}
+
+.header__customerDetails {
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+}
+
+.customerDetails__content {
+  padding: 24px;
+
+  .text {
+    color: #000;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    margin-bottom: 24px;
+  }
+
+  .btn {
+    width: 126px;
+    height: 46px;
+  }
+}
+
+.description {
+  margin: 24px 0;
+  color: #666;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.products {
+  background: var(--background-main);
+  border-radius: 8px;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  max-width: 672px;
+
+  margin-bottom: 12px;
+  width: 100%;
+
+  .header {
+    padding: 12px 24px;
+    font-size: 15px;
+
+    border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+  }
+}
+
+.product__content {
+  padding: 24px;
+
+  .input__wrapper {
+    position: relative;
+
+    svg {
+      cursor: pointer;
+      position: absolute;
+      right: 10px;
+      top: 60%;
+    }
+  }
+
+  .label {
+    color: #666666;
+  }
+
+  .input {
+    max-width: 624px;
+    height: 34px;
+    width: 100%;
+  }
+}
+
+.item {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .wrapper {
+    display: flex;
+  }
+
+  .content {
+    margin-left: 12px;
+  }
+
+  :global {
+    .uix-x-button-primary {
+      @media (max-width: 768px) {
+        display: none;
+      }
+    }
+    .uix-x-button-secondary {
+      display: none;
+
+      @media (max-width: 768px) {
+        display: block;
+      }
+    }
+  }
+}
+
+.dynamic_table {
+  margin-top: 32px;
+  margin-bottom: 24px;
+  background: var(--background-main);
+  border-radius: 8px;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+  max-width: 672px;
+  width: 100%;
+
+  .header {
+    padding: 16px 24px;
+    border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+  }
+
+  .content {
+    display: flex;
+    padding: 24px;
+
+    @media (max-width: 810px) {
+      flex-wrap: wrap;
+
+      .icon__wrapper {
+        flex: 0 1 100%;
+      }
+
+      .link {
+        margin-top: 12px;
+      }
+    }
+
+    .icon__wrapper {
+      display: flex;
+      align-items: flex-end;
+
+      svg {
+        margin-right: 6px;
+        font-size: 20px;
+        color: #0f7a40;
+      }
+    }
+
+    p {
+      color: #666666;
+    }
+
+    .link {
+      margin-left: 4px;
+      color: var(--text-dark);
+      border-bottom: 1px solid black;
+    }
+  }
+}

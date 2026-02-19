@@ -1,0 +1,76 @@
+.section {
+  border-left: 1px solid #ebebeb;
+}
+
+.subcategoriesForm_content {
+  margin-top: 32px;
+  border-top: 1px solid #ebebeb;
+}
+
+.subcategoriesForm {
+  display: flex;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  .subcategory {
+    font-weight: 600;
+    background: var(--thirdlyColor);
+    padding: 13px 15px;
+    border-radius: 9999px;
+    font-size: 14px;
+  }
+
+  .subcategory::first-letter {
+    text-transform: capitalize;
+  }
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: space-between;
+
+  .card {
+    width: 320px;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 24px;
+  }
+}
+
+.sectionTitle {
+  font-family: var(--secondaryFont);
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  padding-top: 36px;
+}
+
+.brandInfoSection {
+  margin-bottom: 94px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  background: #f7f7f7;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+    text-align: center;
+
+    button {
+      margin: 12px auto;
+    }
+  }
+
+  button {
+    display: block;
+    margin-left: auto;
+  }
+
+  p {
+    font-size: 16px;
+    color: #666;
+  }
+}

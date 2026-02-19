@@ -1,0 +1,51 @@
+.card {
+  font-family: var(--thirldy-font);
+  padding: 10px;
+  background: var(--background-fourthly);
+}
+
+.img {
+}
+
+.images {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+}
+
+.imgs {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  svg {
+    color: #ddb254;
+    font-size: 24px;
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  .icon {
+    color: #ddb254;
+  }
+
+  span {
+    font-size: 11px;
+    line-height: 13px;
+  }
+
+  svg {
+    color: #9ca3af;
+  }
+}

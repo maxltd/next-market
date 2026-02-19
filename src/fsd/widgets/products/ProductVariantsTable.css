@@ -1,0 +1,78 @@
+.widget-product-variants-table {
+  color: var(--text-dark);
+  font-family: var(--thirdly-font);
+}
+
+.widget-product-variants-table__table {
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.widget-product-variants-table__head {
+  background: var(--background-thirdly);
+}
+
+.widget-product-variants-table__head th {
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 14px;
+  text-align: left;
+}
+
+.widget-product-variants-table__head .widget-product-variants-table__head-col-unit-price {
+  width: 120px;
+  text-align: right;
+}
+
+.widget-product-variants-table__head-col-retail-price {
+  width: 120px;
+}
+
+.widget-product-variants-table__head-col-retail-price-inner {
+  display: flex;
+  align-items: center;
+}
+
+.widget-product-variants-table__head-col-retail-price-inner .widget-common-tooltip {
+  margin-left: 8px;
+}
+
+.widget-product-variants-table__head-col-warehouse {
+  width: fit-content;
+}
+
+.widget-product-variants-table__body tr {
+  border-bottom: 1px solid rgba(156, 163, 175, 0.2);
+}
+
+.widget-product-variants-table__body td {
+  vertical-align: middle;
+  padding: 8px 12px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.widget-product-variants-table__body .widget-product-variants-table__body-col-variant {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.widget-product-variants-table__body .widget-product-variants-table__body-col-unit-price {
+  text-align: right;
+}
+
+.widget-product-variants-table__body-col-warehouse svg {
+  display: block;
+  margin: 0 auto;
+  color: #0f7a40;
+  font-size: 16px;
+}
+
+.widget-product-variants-table__body-row.empty-warehouse
+  .widget-product-variants-table__body-col-warehouse
+  svg {
+  color: #a41517;
+}

@@ -1,0 +1,14 @@
+.uix-star-rating-row {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #ddb254;
+}
+
+.uix-star-rating-row__label {
+  margin-left: 6px;
+  color: var(--text-dark);
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-weight: 600;
+}

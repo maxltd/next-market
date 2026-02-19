@@ -1,0 +1,13 @@
+.wrapper {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 72px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+.disabled {
+  cursor: not-allowed;
+}

@@ -1,0 +1,59 @@
+.columns {
+  display: flex;
+  gap: 24px;
+
+  .left {
+    max-width: 904px;
+    width: 72%;
+  }
+}
+
+.box {
+  padding: 18px 0 24px;
+}
+
+.header {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 0 24px 18px;
+}
+
+.returnBackButton {
+  margin: 24px 0 21px 0;
+}
+
+.formFlex {
+  margin-top: 24px;
+  display: flex;
+  align-items: flex-end;
+
+  .inputWrapper {
+    width: 100%;
+  }
+
+  input {
+    width: 100%;
+    height: 46px;
+  }
+
+  input::placeholder {
+    color: var(--text-dark);
+  }
+
+  button {
+    background: var(--additional-8th);
+    color: var(--whiteColor);
+    height: 46px;
+  }
+}
+
+@media (max-width: 1460px) {
+  .columns {
+    flex-wrap: wrap;
+    width: 100%;
+
+    .left {
+      width: 100%;
+    }
+  }
+}

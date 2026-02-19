@@ -1,0 +1,152 @@
+.right {
+  width: 35%;
+  max-width: 904px;
+}
+
+.discount {
+  max-width: 440px;
+  width: 100%;
+  margin-top: 36px;
+  border: 1.5px dashed #0f7a40;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  padding: 24px;
+  background: var(--text-white);
+
+  span {
+    border-bottom: 1px solid #000;
+    cursor: pointer;
+  }
+
+  h6 {
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  p {
+    margin-bottom: 10px;
+  }
+
+  p:last-child {
+    margin-bottom: 0px;
+  }
+}
+
+.discountIcon {
+  color: #0f7a40;
+  width: 48px;
+  height: auto;
+}
+
+.sale {
+  max-width: 440px;
+  width: 100%;
+  border-radius: 10px;
+  position: relative;
+  background: var(--additional-8th);
+  padding: 24px 24px 27px;
+  margin-top: 24px;
+  color: var(--text-white);
+
+  .header {
+    color: var(--text-white);
+    margin-bottom: 24px;
+    line-height: 30px;
+    letter-spacing: 0.24px;
+  }
+
+  h5 {
+    color: var(--text-white);
+  }
+
+  .title {
+    line-height: 20px;
+    letter-spacing: 0.16px;
+    color: var(--text-white);
+  }
+
+  .text {
+    color: var(--text-white, #fff);
+    margin: 10px 0;
+  }
+
+  .last {
+    width: fit-content;
+    cursor: pointer;
+    border-bottom: 1px solid #fff;
+    color: var(--text-white, #fff);
+    margin-top: 24px;
+    margin-bottom: 47px;
+  }
+
+  .salePrice {
+    font-size: 52px;
+    line-height: 60px;
+    font-weight: 500;
+    letter-spacing: 0.52px;
+    width: 171px;
+    color: var(--text-white);
+    padding: 27px 35px;
+    background: #60776d;
+    border-radius: 10px;
+
+    @media (max-width: 425px) {
+      width: fit-content;
+      padding: 24px;
+      font-size: 32px;
+    }
+  }
+
+  .img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    @media (max-width: 1100px) {
+      width: 170px;
+      height: 120px;
+    }
+  }
+}
+
+@media (max-width: 1460px) {
+  .right {
+    width: 100%;
+    gap: 24px;
+    display: flex;
+  }
+
+  .discount {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .discount {
+    margin-top: 0;
+    p {
+      font-size: 13px;
+    }
+  }
+
+  .sale {
+    margin-top: 0;
+    h3 {
+      font-size: 18px;
+    }
+    h5 {
+      font-size: 15px;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+}
+
+@media (max-width: 1100px) {
+  .right {
+    flex-direction: column;
+    align-items: center;
+  }
+}

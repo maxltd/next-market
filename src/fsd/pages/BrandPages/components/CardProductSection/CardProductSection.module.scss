@@ -1,0 +1,34 @@
+.section {
+  margin-top: 24px;
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+
+  @media (max-width: 600px) {
+    gap: 0;
+    justify-content: center;
+
+    & > a {
+      width: 165px;
+
+      @media (max-width: 375px) {
+        width: 145px;
+      }
+
+      & > div {
+        & > img {
+          max-height: 160px;
+        }
+      }
+    }
+  }
+}
+
+.LoadMoreBtn {
+  justify-content: center;
+  display: flex;
+  margin-top: 60px;
+}

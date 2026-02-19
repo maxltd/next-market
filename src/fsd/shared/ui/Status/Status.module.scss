@@ -1,0 +1,237 @@
+.status {
+  width: 114px;
+  font-size: 11px;
+  padding: 6px 0;
+  text-align: center;
+  border-radius: 2px;
+  font-family: var(--thirdly-font);
+  font-weight: 500;
+
+  &::first-letter {
+    text-transform: uppercase;
+  }
+}
+
+.published {
+  background: rgba(15, 122, 64, 0.2);
+  color: var(--service-green);
+}
+.reserve {
+  border: 1px solid var(--service-red);
+  color: var(--service-red);
+}
+.notPublished {
+  color: var(--additional-7th);
+  background: rgba(152, 79, 53, 0.2);
+}
+.error {
+  color: var(--service-red);
+  background: rgba(164, 21, 23, 0.2);
+}
+
+.notPublished1 {
+  background: rgba(152, 79, 53, 0.2);
+  color: var(--additional-7th);
+  font-weight: 700;
+}
+.inProgress1 {
+  font-weight: 700;
+  background: rgba(66, 89, 79, 0.2);
+  color: var(--additional-8th);
+}
+.reserveTwo {
+  color: var(--elements-mustard);
+  background: rgba(221, 178, 84, 0.2);
+  font-weight: 700;
+}
+.published2 {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+  font-weight: 700;
+}
+.error {
+  color: var(--service-red);
+  background: rgba(164, 21, 23, 0.2);
+  font-weight: 700;
+}
+
+.main1 {
+  color: var(--text-white);
+  background: var(--text-dark);
+}
+.optional {
+  color: var(--text-light-gray-signature);
+  background: rgba(156, 163, 175, 0.3);
+}
+
+.published3 {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+}
+
+.notPublished2 {
+  color: var(--text-dark);
+  background: rgba(156, 163, 175, 0.3);
+}
+
+.marketplace {
+  color: var(--text-white);
+  background: rgba(15, 122, 64, 0.6);
+}
+.createByBrand {
+  color: var(--text-white);
+  background: #42594f;
+}
+
+.verification {
+  color: var(--elements-mustard);
+  border: 1px solid var(--elements-mustard);
+}
+.main {
+  background: var(--text-dark);
+  color: var(--text-white);
+}
+.optional1 {
+  color: var(--text-light-gray-signature);
+  background: rgba(156, 163, 175, 0.3);
+}
+
+.invoice {
+  width: 138px;
+  color: var(--service-green);
+  border: 1px solid var(--service-green);
+}
+
+.awaitPayment {
+  color: var(--additional-7th);
+  background: rgba(152, 79, 53, 0.2);
+}
+.inProgress {
+  color: var(--elements-mustard);
+  background: rgba(221, 178, 84, 0.2);
+}
+.paid {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+}
+.return {
+  color: var(--service-red);
+  border: 1px solid #a41517;
+}
+
+.active {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+}
+.stop {
+  color: var(--additional-7th);
+  background: rgba(152, 79, 53, 0.2);
+}
+.nonActive {
+  color: var(--text-light-gray-signature);
+  background: rgba(156, 163, 175, 0.3);
+}
+
+.approved {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+}
+.needApprove {
+  color: var(--elements-mustard);
+  background: rgba(221, 178, 84, 0.2);
+}
+.reject {
+  color: var(--service-red);
+  background: rgba(164, 21, 23, 0.2);
+}
+
+.fiveProcent {
+  color: var(--service-green);
+  border: 1px solid var(--service-green);
+  background: rgba(15, 122, 64, 0.1);
+}
+
+.tenPercent {
+  color: var(--service-green);
+  border: 1px solid var(--service-green);
+  background: rgba(15, 122, 64, 0.1);
+}
+
+.twentyPercent {
+  color: var(--service-green);
+  border: 1px solid var(--service-green);
+  background: rgba(15, 122, 64, 0.1);
+}
+
+.approved {
+  color: var(--service-green);
+  border: 1px solid var(--service-green);
+  background: rgba(15, 122, 64, 0.1);
+}
+
+.reject {
+  color: var(--service-red);
+  border: 1px solid var(--service-red);
+  background: rgba(164, 21, 23, 0.2);
+}
+
+.awaiting {
+  background: rgba(156, 163, 175, 0.3);
+  color: var(--text-light-gray-signature);
+}
+
+.registered {
+  background: rgba(15, 122, 64, 0.2);
+  color: var(--service-green);
+}
+
+.nonRegistered {
+  background: rgba(221, 178, 84, 0.2);
+  color: var(--elements-mustard);
+}
+
+.accepted {
+  background: rgba(15, 122, 64, 0.2);
+  color: var(--service-green);
+}
+
+.return1 {
+  border: 1px solid #a41517;
+  color: var(--service-red);
+}
+
+.decline {
+  background: rgba(164, 21, 23, 0.2);
+  color: var(--service-red);
+}
+
+.awaitPayment1 {
+  color: var(--additional-7th);
+  background: rgba(152, 79, 53, 0.2);
+}
+
+.paid {
+  color: var(--elements-mustard);
+  background: rgba(221, 178, 84, 0.2);
+}
+
+.onAssembly {
+  color: var(--elements-mustard);
+  border: 1px solid var(--elements-mustard);
+}
+
+.delivering {
+  color: var(--additional-8th);
+  background: rgba(66, 89, 79, 0.2);
+}
+
+.delivered {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+}
+
+.awaitAgreement {
+  width: 165px;
+  color: var(--text-light-gray-signature);
+  background: rgba(156, 163, 175, 0.3);
+}

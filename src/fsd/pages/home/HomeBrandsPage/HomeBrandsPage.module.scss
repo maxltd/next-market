@@ -1,0 +1,146 @@
+.title {
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 60px;
+}
+
+.mainTitle {
+  text-align: center;
+  margin-top: 106px;
+  margin-bottom: 24px;
+  position: relative;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f2f2f4;
+
+  .link {
+    position: absolute;
+    right: 0;
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 174px;
+}
+
+.profit {
+  margin-bottom: 96px;
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+
+  @media (max-width: 1200px) {
+    overflow-x: scroll;
+    justify-content: initial;
+  }
+
+  & > section {
+    @media (max-width: 1200px) {
+      min-width: 270px;
+      max-width: 270px;
+      width: 100%;
+    }
+  }
+}
+
+.banner {
+  text-align: left;
+  background: var(--6thColor);
+  color: var(--whiteColor);
+  padding: 110px 24px;
+  max-width: 340px;
+
+  @media (max-width: 900px) {
+    width: 270px;
+    min-width: 270px;
+    padding: 90px 0;
+  }
+
+  .title {
+    text-align: left;
+    font-size: 32px;
+    color: var(--whiteColor);
+    font-family: var(--secondaryFont);
+
+    @media (max-width: 900px) {
+      text-align: center;
+    }
+  }
+
+  .link {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+
+    @media (max-width: 900px) {
+      justify-content: center;
+    }
+
+    svg {
+      display: block;
+      margin-left: 6px;
+    }
+  }
+}
+
+.profit2 {
+  display: flex;
+  align-content: center;
+  margin-bottom: 24px;
+  gap: 24px;
+
+  @media (max-width: 900px) {
+    overflow-x: scroll;
+  }
+}
+
+.item2 {
+  @media (max-width: 900px) {
+    min-width: 270px;
+    max-width: 270px;
+  }
+}
+
+.bannerWide {
+  background: #aad2e5 url('/assets/images/tg-big-3d-logo.png') calc(100% - 138px) 50% no-repeat;
+  background-size: 388px auto;
+  margin-top: 96px;
+  padding: 47px 24px;
+}
+
+.bannerWideHeading {
+  color: var(--text-dark, #000);
+  font-family: var(--secondaryFont);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 30px;
+  margin-bottom: 24px;
+}
+
+.bannerWideDesc {
+  color: var(--text-dark, #000);
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  margin-bottom: 36px;
+  max-width: 470px;
+}
+
+.productRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cardProduct {
+  height: 475px;
+  max-width: 342px;
+
+  .cardImg {
+    max-height: 332px;
+    max-width: 332px;
+  }
+}

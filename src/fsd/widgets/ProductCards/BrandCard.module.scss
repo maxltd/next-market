@@ -1,0 +1,104 @@
+.brandСard {
+  padding: 20px;
+  width: 100%;
+  max-width: 342px;
+  position: relative;
+  font-family: var(--thirdly-font);
+  background: var(--background-fourthly);
+
+  @media (max-width: 768px) {
+    //max-width: 100%;
+  }
+
+  a {
+    display: block;
+  }
+}
+
+.linkGlobalOuter {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 9;
+}
+
+.imageOuter {
+  width: 100%;
+  position: relative;
+  padding-bottom: 100%;
+  overflow: hidden;
+
+  img {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  padding-bottom: 13px;
+  font-size: 13px;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+    margin-right: 6px;
+  }
+
+  p {
+    font-size: 12px;
+  }
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  padding-bottom: 17.5px;
+
+  .value {
+    font-weight: 600;
+    padding-left: 8px;
+    font-size: 15px;
+  }
+
+  svg {
+    color: #ddb254;
+    font-size: 24px;
+  }
+}
+
+.title {
+  width: fit-content;
+  display: block;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 600;
+  padding-bottom: 5px;
+  padding-top: 12px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.onlyTitle .title {
+  padding-bottom: 0;
+  margin: 10px auto 0;
+}
+
+.blured {
+  opacity: 0.5;
+  filter: blur(12.5px);
+  pointer-events: none;
+}
+
+.bluredLight {
+  filter: blur(12.5px);
+  pointer-events: none;
+}

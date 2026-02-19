@@ -1,0 +1,71 @@
+.box {
+  padding: 24px 0;
+  background: var(--text-white);
+  border-radius: 8px;
+  border: 1px solid var(--elements-deviders);
+
+  .boxHeading {
+    padding: 0 24px 20px;
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.row {
+  padding: 0 24px 12px;
+  margin: 12px 0;
+  border-bottom: 1px solid var(--elements-deviders);
+  display: flex;
+  align-items: center;
+
+  .item {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 6px;
+  }
+}
+
+.secondRow {
+  display: flex;
+  justify-content: flex-end;
+
+  .text {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 27px;
+    margin-right: 24px;
+  }
+
+  .btns {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-right: 24px;
+  }
+
+  .cancel {
+    background: transparent;
+    margin-right: 4px;
+  }
+}
+
+.selectTwo {
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  width: 360px;
+  margin-right: 8px;
+  display: flex;
+
+  span {
+    display: none;
+  }
+}
+
+.select {
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  width: 90px;
+  display: flex;
+
+  span {
+    display: none;
+  }
+}

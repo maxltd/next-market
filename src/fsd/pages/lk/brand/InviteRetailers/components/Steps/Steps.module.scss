@@ -1,0 +1,61 @@
+.steps {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+
+  .stepActive,
+  .stepActivePrev {
+    .spanActivePrev {
+      text-align: center;
+      padding: 2px;
+    }
+
+    .spanActive,
+    .spanActivePrev {
+      background: #0f7a40;
+    }
+  }
+
+  .step {
+    flex: 1;
+    font-size: 12px;
+    font-family: var(--thirdly-font);
+    border-radius: 8px;
+    padding: 12px;
+    background: var(--text-white);
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    span {
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: var(--blackColor);
+      border-radius: 50%;
+      color: var(--whiteColor);
+      width: 20px;
+      text-align: center;
+      height: 20px;
+    }
+  }
+
+  .stepActive {
+    border: 1px solid #0f7a40;
+    padding: 11px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .step {
+    display: block !important;
+
+    span {
+      margin-bottom: 6px;
+    }
+  }
+}

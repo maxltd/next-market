@@ -1,0 +1,311 @@
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+
+    button {
+      flex: 0 1 100%;
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    height: 1px;
+    left: -1000px;
+    right: -10000px;
+    background: var(--elements-deviders);
+  }
+}
+
+.columns {
+  margin-top: 24px;
+
+  .column {
+    margin-top: 24px;
+    padding-bottom: 24px;
+    display: flex;
+    position: relative;
+    gap: 24px;
+
+    @media (max-width: 1024px) {
+      flex-wrap: wrap;
+    }
+
+    .left {
+      width: 30%;
+
+      @media (max-width: 1024px) {
+        width: 100%;
+      }
+
+      .title {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+    }
+
+    .right {
+      width: 70%;
+
+      :global {
+        .uix-x-smart-textarea-field {
+          margin: 12px 0;
+        }
+      }
+
+      @media (max-width: 1024px) {
+        width: 100%;
+      }
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      height: 1px;
+      left: -1000px;
+      right: -10000px;
+      background: var(--elements-deviders);
+    }
+  }
+}
+
+.inputField {
+  margin-bottom: 24px;
+}
+
+.input {
+  width: 100%;
+}
+
+.textarea {
+  max-width: 100%;
+  min-width: 100%;
+  min-height: 100px;
+  max-height: 250px;
+  width: 100%;
+}
+
+.boxHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding-bottom: 12px;
+
+  .title {
+    font-weight: 600;
+    font-size: 15px;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    height: 1px;
+    left: -24px;
+    right: -24px;
+    background: var(--elements-deviders);
+  }
+}
+
+.boxContent {
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 0;
+
+  p {
+    color: #333;
+  }
+
+  button {
+    margin-top: 36px;
+
+    @media (max-width: 768px) {
+      height: 36px;
+      width: 240px;
+    }
+  }
+}
+
+.btn {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: flex-end;
+
+  @media (max-width: 768px) {
+    button {
+      width: 100%;
+    }
+  }
+}
+
+.subtext {
+  font-size: 12px;
+  color: #666;
+}
+
+.fileFieldMob {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.boxMobileContent {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.imagesFlex {
+  margin: 24px 0;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  position: relative;
+
+  @media (max-width: 768px) {
+    justify-content: center;
+    background: var(--background-main);
+    padding: 12px;
+  }
+
+  @media (max-width: 426px) {
+    gap: 8px;
+  }
+
+  .image {
+    flex: 0 1 20%;
+    position: relative;
+    object-fit: cover;
+
+    @media (max-width: 768px) {
+      flex: 1 1 25%;
+      width: 140px;
+      height: 140px;
+    }
+
+    @media (max-width: 426px) {
+      width: 76px;
+      height: 76px;
+    }
+  }
+}
+
+.imageBox {
+  flex: 0 1 20%;
+  position: relative;
+  cursor: pointer;
+  border-radius: 8px;
+
+  .trashIcon {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -999;
+  }
+
+  &:hover .trashIcon {
+    z-index: 101;
+  }
+
+  &::after {
+    border-radius: 8px;
+    opacity: 0;
+    content: '';
+    position: absolute;
+    background:
+      linear-gradient(0deg, rgba(153, 153, 153, 0.3) 0%, rgba(153, 153, 153, 0.3) 100%),
+      lightgray 50% / cover no-repeat;
+
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    transition: 0.3s ease all;
+  }
+
+  &:hover::after {
+    opacity: 0.7;
+  }
+}
+
+.table {
+  margin-top: 24px;
+  width: 100%;
+  border-collapse: collapse;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+
+  thead {
+    th {
+      font-weight: 600;
+      text-align: left;
+      background: #f2f2f4;
+      padding: 12px;
+    }
+  }
+
+  tbody {
+    td {
+      text-align: left;
+      background: transparent !important;
+      padding: 12px;
+    }
+  }
+}
+
+.boxFlex {
+  display: flex;
+  align-items: center;
+}
+
+.closeIcon {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  cursor: pointer;
+}
+
+.titleMain {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  .title {
+    font-size: 13px;
+  }
+
+  .subtitle {
+    font-size: 11px;
+    color: #999;
+  }
+}
+
+.dropdown {
+  margin: 12px 0;
+}
+
+.label {
+  margin-top: 24px;
+}

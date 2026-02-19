@@ -1,0 +1,30 @@
+.wrapper {
+  width: 170px;
+  position: relative;
+
+  :global {
+    .uix-x-button-secondary {
+      width: 170px;
+      height: 34px;
+    }
+  }
+}
+
+.options {
+  border: 1px solid var(--elements-deviders);
+  margin-top: 4px;
+  border-radius: 4px;
+  width: 170px;
+  position: absolute;
+  background: var(--background-main);
+
+  div {
+    cursor: pointer;
+    margin: 6px 0px;
+    padding: 4px 0 4px 15px;
+
+    &:hover {
+      background: #f2f2f4;
+    }
+  }
+}

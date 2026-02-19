@@ -1,0 +1,73 @@
+.wrapper {
+  display: none;
+
+  .item {
+    padding: 12px;
+    border: 1px solid #9ca3af33;
+    margin: 6px 0;
+    background: var(--background-main);
+    font-family: var(--thirdly-font);
+
+    :global {
+      .special {
+        margin-top: 12px;
+        width: 100%;
+      }
+    }
+
+    h6 {
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 18px;
+      margin: 12px 0 6px;
+    }
+
+    p {
+      font-size: 13px;
+      font-weight: 400;
+    }
+  }
+
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .checkbox {
+      margin-left: auto;
+      min-width: 24px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    display: block;
+  }
+}
+
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  justify-content: center;
+  color: var(--text-light-gray-signature);
+
+  margin: 12px 0;
+
+  .svgRotate {
+    rotate: 180deg;
+  }
+
+  svg {
+    cursor: pointer;
+    width: 32px;
+    height: auto;
+  }
+}
+
+.paginationDropdown {
+  text-align: center;
+}
+
+.image {
+  object-fit: cover;
+}

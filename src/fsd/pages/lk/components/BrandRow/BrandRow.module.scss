@@ -1,0 +1,45 @@
+.row {
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow-x: auto;
+  white-space: nowrap;
+  max-width: 100%;
+
+  &::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: transparent;
+  }
+
+  .item,
+  .active {
+    font-family: var(--thirdly-font);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    padding: 8px 24px 14px;
+
+    &:hover {
+      border-bottom: 1px solid #000;
+    }
+    @media (max-width: 800px) {
+      padding: 8px 12px 14px 12px;
+    }
+  }
+
+  .item {
+    color: #999;
+
+    &:hover {
+      color: #000;
+    }
+  }
+
+  .active {
+    border-bottom: 1px solid #000;
+  }
+}

@@ -1,0 +1,109 @@
+.tableProduct {
+  width: 100%;
+  margin-top: 40px;
+  margin-bottom: 40px;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.count {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 94px;
+  user-select: none;
+
+  svg {
+    cursor: pointer;
+  }
+}
+
+.input {
+  width: 42px;
+  height: 37px;
+  padding: 0;
+  border: 1px solid #f2f2f4;
+  text-align: center;
+}
+
+.inputFormField {
+  width: 42px;
+  height: 37px;
+  margin: 0 6px;
+}
+
+.checkmarkIcon {
+  color: #0f7a40;
+}
+
+.circleXField {
+  color: #a41517;
+  font-size: 16px;
+}
+
+.headerRowClassName th {
+  &:nth-child(1) {
+    width: 26%;
+  }
+
+  &:nth-child(3) {
+    width: 18%;
+  }
+}
+
+.bodyFirstCell {
+  p {
+    font-weight: 600;
+  }
+}
+
+.bodyCell {
+  p {
+    @media (max-width: 425px) {
+      font-size: 12px;
+    }
+  }
+}
+
+.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  @media (max-width: 425px) {
+    font-size: 12px;
+  }
+}
+
+.retail_row {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.tableMobile {
+  display: none;
+  padding-left: 0;
+  font-size: 10px;
+
+  @media (max-width: 768px) {
+    display: block;
+  }
+}
+
+.headerRowClassName {
+  th {
+    @media (max-width: 425px) {
+      padding: 10px;
+    }
+  }
+}

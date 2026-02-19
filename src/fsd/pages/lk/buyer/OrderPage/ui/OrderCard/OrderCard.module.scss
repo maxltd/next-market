@@ -1,0 +1,92 @@
+.order {
+  margin-top: 24px;
+  border: 1px solid var(--elements-deviders);
+  font-family: var(--thirdly-font);
+
+  .orderHeader {
+    background: var(--thirdlyColor);
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+
+    .pay {
+      margin-left: auto;
+      border-radius: 2px;
+      color: var(--7thColor);
+      background: #984f3533;
+      padding: 5px 8px;
+    }
+
+    a {
+      margin-left: 12px;
+      text-decoration: underline;
+    }
+
+    img {
+      border-radius: 50%;
+    }
+  }
+
+  .orderBody {
+    padding: 12px 24px;
+
+    .content {
+      margin-top: 20px;
+      width: fit-content;
+      cursor: pointer;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .text {
+        margin-right: 24px;
+      }
+
+      span {
+        margin-left: 8px;
+        font-weight: 700;
+      }
+    }
+  }
+
+  .content {
+    display: flex;
+    align-items: center;
+
+    .container {
+      border-bottom: 1px solid #000;
+      display: flex;
+      align-items: center;
+
+      svg {
+        margin-left: 8px;
+      }
+    }
+
+    .img {
+      object-fit: contain;
+      width: 64px;
+      height: 64px;
+    }
+  }
+}
+
+.container {
+  margin-left: 12px;
+}
+
+.status {
+  margin-left: auto;
+}
+
+.title {
+  font-weight: 600;
+  margin: 0 8px;
+}
+
+.title2 {
+  font-weight: 500;
+}

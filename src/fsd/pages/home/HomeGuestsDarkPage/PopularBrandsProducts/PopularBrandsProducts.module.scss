@@ -1,0 +1,67 @@
+.section {
+  margin-top: 106px;
+  font-weight: 600;
+  font-size: 1.6rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+
+  &Container {
+    position: relative;
+    width: 1444px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+  }
+
+  &Heading {
+    text-align: center;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    font-family: var(--secondaryFont);
+  }
+}
+
+.cardContainer {
+  margin-top: 23px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.RightArrowIcon {
+  position: absolute;
+  height: auto;
+}
+
+.slider {
+  max-width: 1440px;
+  width: 100%;
+}
+
+@media (max-width: 1440px) {
+  .cardWrapper {
+    max-width: 312px;
+  }
+}
+
+@media (max-width: 1360px) {
+  .cardWrapper {
+    max-width: 293px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .cardWrapper {
+    max-width: 270px;
+  }
+}
+
+@media (max-width: 1030px) {
+  .cardWrapper {
+    max-width: 300px;
+  }
+}

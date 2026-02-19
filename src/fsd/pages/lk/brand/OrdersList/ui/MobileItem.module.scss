@@ -1,0 +1,50 @@
+.tableMobile {
+  display: none;
+
+  @media (max-width: 1200px) {
+    display: block;
+  }
+
+  :global {
+    .special {
+      margin-top: 6px;
+      width: 100%;
+    }
+  }
+}
+
+.product {
+  background: var(--background-main);
+  padding: 12px;
+  margin: 12px 0;
+  font-family: var(--thirdly-font);
+
+  h6,
+  p {
+    margin: 6px 0;
+  }
+
+  h6 {
+    font-weight: 500;
+  }
+}
+
+.productRow,
+.productrow {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.end {
+  margin-left: 35%;
+
+  @media (max-width: 390px) {
+    margin-left: 0;
+  }
+}
+
+.productCheckbox {
+  margin-left: auto;
+}

@@ -1,0 +1,95 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -99;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s,
+    z-index 0s 0.3s;
+}
+
+.modalVisiable {
+  z-index: 9999;
+  opacity: 1;
+  pointer-events: all;
+  transition: opacity 0.3s;
+}
+
+.container {
+  width: 586px;
+  padding: 24px;
+  position: fixed;
+  background: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  font-family: var(--thirdly-font);
+
+  @media (max-width: 768px) {
+    width: 90vw;
+    height: 90vh;
+    overflow: scroll !important;
+  }
+}
+
+.header__wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+
+  svg {
+    cursor: pointer;
+    position: absolute;
+    color: #9ca3af;
+    font-size: 10px;
+    top: 10px;
+    right: 0;
+  }
+}
+
+.text {
+  color: #666;
+
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  max-width: 100%;
+  min-width: 100%;
+}
+
+.btn__wrapper {
+  text-align: end;
+  margin-top: 24px;
+  margin-bottom: 12px;
+
+  :global {
+    .uix-x-button-secondary {
+      margin-right: 8px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    display: flex;
+
+    button {
+      width: 50%;
+    }
+  }
+}

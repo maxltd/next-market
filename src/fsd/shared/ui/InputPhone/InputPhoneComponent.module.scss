@@ -1,0 +1,56 @@
+.input {
+  height: 46px;
+  background: transparent;
+  font-size: 15px;
+  line-height: 20px;
+  border: 1px solid #9ca3af99;
+  border-radius: 0;
+  font-weight: 400;
+  font-family: var(--thirdly-font);
+  transition: border-color 0.3s;
+
+  &:focus,
+  &:hover {
+    border-color: #333;
+    background: #fcfcfc;
+  }
+}
+
+.label {
+  color: #000;
+  font-family: var(--thirdly-font);
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 12px;
+  font-style: normal;
+}
+
+.root[data-error] {
+  .input {
+    border-color: #a41517;
+    background: #fcfcfc;
+  }
+
+  div > svg {
+    color: #a41517;
+  }
+}
+
+.wrapper[data-with-right-section] {
+  svg {
+    max-width: 16px;
+    height: 16px;
+    color: var(--service-green);
+  }
+}
+
+.input[data-disabled='true'] {
+  border: 1px solid #e6e6e699;
+  background: transparent;
+}
+
+.required {
+  color: #000;
+  font-family: var(--thirdly-font);
+}

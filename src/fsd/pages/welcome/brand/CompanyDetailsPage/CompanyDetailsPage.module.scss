@@ -1,0 +1,39 @@
+.container {
+  max-width: 708px;
+  margin: 0 auto;
+  padding: 0 12px;
+
+  @media (max-width: 768px) {
+    .buttons {
+      display: flex;
+      align-items: center;
+
+      button,
+      a {
+        flex: 0 1 50%;
+      }
+    }
+  }
+
+  :global {
+    .uix-x-button-secondary {
+      margin-right: 8px;
+    }
+  }
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative;
+
+  :global {
+    .uix-dropdown-simple,
+    .uix-smart-text-field {
+      flex: 0 1 100%;
+      margin-bottom: 24px;
+    }
+  }
+}

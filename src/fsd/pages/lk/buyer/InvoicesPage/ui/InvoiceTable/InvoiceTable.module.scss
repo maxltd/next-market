@@ -1,0 +1,36 @@
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid var(--elements-deviders);
+  font-family: var(--thirdly-font);
+  text-align: left;
+
+  thead {
+    border-bottom: 1px solid var(--elements-deviders);
+
+    th {
+      padding: 18px;
+      background: var(--background-thirdly);
+    }
+  }
+
+  tbody {
+    .orderNumber {
+      text-decoration: underline;
+    }
+
+    .price {
+      margin-right: 24px;
+    }
+
+    td {
+      padding: 18px;
+    }
+
+    :global {
+      .uix-x-button-secondary {
+        height: 34px;
+      }
+    }
+  }
+}

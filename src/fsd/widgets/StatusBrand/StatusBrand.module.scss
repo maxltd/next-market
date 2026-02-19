@@ -1,0 +1,29 @@
+.state {
+  width: 114px;
+  font-family: var(--thirdly-font);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 13px;
+  padding: 6px 0;
+  text-align: center;
+}
+
+.notPublished {
+  color: var(--additional-7th);
+  background: rgba(152, 79, 53, 0.2);
+}
+
+.inProgress {
+  color: var(--additional-8th);
+  background: rgba(66, 89, 79, 0.2);
+}
+
+.published {
+  color: var(--service-green);
+  background: rgba(15, 122, 64, 0.2);
+}
+
+.error {
+  color: var(--service-red);
+  background: rgba(164, 21, 23, 0.2);
+}

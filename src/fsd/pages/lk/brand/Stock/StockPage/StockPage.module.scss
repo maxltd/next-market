@@ -1,0 +1,96 @@
+.returnBackButton {
+  margin: 43px 0 21px;
+}
+
+.sortItem {
+  white-space: nowrap;
+}
+
+.article {
+  font-family: var(--thirdly-font);
+  font-weight: 500;
+}
+
+.box {
+  margin-top: 24px;
+  display: flex;
+  background: var(--text-white);
+  align-items: center;
+  padding: 12px;
+  gap: 12px;
+
+  @media (max-width: 1600px) {
+    flex-wrap: wrap;
+  }
+
+  .sort {
+    width: 100px;
+  }
+
+  .inputWrapper {
+    max-width: 400px;
+    width: 100%;
+
+    @media (max-width: 1600px) {
+      flex: 0 1 100%;
+      width: 100%;
+      min-width: 100%;
+    }
+
+    input {
+      width: 100%;
+    }
+  }
+}
+
+.classNameBodyItem {
+  padding: 10px 12px !important;
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.headingSimpleTable {
+  th:nth-child(1n) {
+    width: 1.26%;
+  }
+  th:nth-child(2n) {
+    width: 23.47%;
+  }
+  th:nth-child(3n) {
+    width: 13.47%;
+  }
+  th:nth-child(4n) {
+    width: 14.04%;
+  }
+  th:nth-child(5n) {
+    width: 11.64%;
+  }
+  th:nth-child(6n) {
+    width: 10.42%;
+  }
+  th:nth-child(7n) {
+    width: 21.47%;
+  }
+}
+
+.mobileTable {
+  margin-top: 12px;
+  display: none;
+}
+
+@media (max-width: 1300px) {
+  .returnBackButton {
+    margin: 24px 0 12px;
+  }
+
+  .table {
+    display: none;
+  }
+
+  .mobileTable {
+    display: block;
+  }
+}

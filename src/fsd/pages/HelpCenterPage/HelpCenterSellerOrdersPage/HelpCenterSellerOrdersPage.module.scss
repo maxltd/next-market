@@ -1,0 +1,82 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+
+  svg {
+    width: 16px;
+    height: auto;
+    rotate: 180deg;
+  }
+}
+
+.title {
+  color: var(--text-dark);
+  font-family: var(--thirdly-font);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.titleLast {
+  color: var(--text-light-gray-signature, #666);
+}
+
+.blogContent {
+  background: var(--text-white);
+  z-index: 2;
+}
+
+.empty {
+  padding-bottom: 96px;
+}
+
+.inputWrapper {
+  width: 100%;
+  position: relative;
+  background: var(--text-white);
+  z-index: 2;
+}
+
+.inputIcon {
+  left: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  position: absolute;
+  width: 24px;
+  height: auto;
+}
+
+.input {
+  width: 100%;
+  background: transparent;
+  font-size: 20px;
+  padding: 36px 36px 36px 72px;
+}
+
+.mainTitle {
+  margin-top: 48px;
+  font-family: var(--secondaryFont);
+  font-size: 52px;
+  font-weight: 500;
+  line-height: 60px;
+  letter-spacing: 0.52px;
+}
+
+.box {
+  margin-top: 24px;
+  padding: 24px;
+  background: var(--text-white);
+}
+
+.boxItem {
+  font-family: var(--thirdly-font);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--elements-deviders);
+}

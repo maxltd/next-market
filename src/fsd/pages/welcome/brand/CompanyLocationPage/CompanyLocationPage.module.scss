@@ -1,0 +1,30 @@
+.btns {
+  display: flex;
+  gap: 7px;
+  padding: 0 12px;
+
+  @media (max-width: 768px) {
+    button,
+    a {
+      flex: 0 1 50%;
+    }
+  }
+}
+
+.container {
+  max-width: 708px;
+  margin: 0px auto;
+  padding: 0 12px;
+}
+
+.columns {
+  display: flex;
+  flex-wrap: wrap;
+
+  :global {
+    .uix-smart-text-field {
+      margin: 12px 0;
+      flex: 0 1 100%;
+    }
+  }
+}

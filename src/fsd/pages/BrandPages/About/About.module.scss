@@ -1,0 +1,43 @@
+.wrapper {
+  max-width: 1224px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.brand {
+  text-align: center;
+  margin: 24px auto 0 auto;
+  max-width: 700px;
+  width: 100vw;
+
+  .text {
+    margin-top: 24px;
+    margin-bottom: 96px;
+  }
+}
+
+.sales {
+  display: flex;
+  margin-bottom: 44px;
+  justify-content: center;
+}
+
+.mobileGallery {
+  display: none;
+  overflow-x: scroll;
+
+  padding-right: 80px;
+
+  @media (max-width: 1400px) {
+    display: flex;
+  }
+}
+
+.gallery {
+  @media (max-width: 1400px) {
+    display: none;
+  }
+}

@@ -1,0 +1,30 @@
+.column {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+
+  @media (max-width: 1480px) {
+    overflow-x: scroll;
+    justify-content: initial;
+  }
+
+  .item {
+    max-width: 342px;
+    width: 100vw;
+    text-align: center;
+    cursor: pointer;
+
+    img {
+      display: block;
+      object-fit: cover;
+      width: 342px;
+      height: 100vh;
+      max-height: 280px;
+    }
+
+    .subtitle {
+      text-decoration: underline;
+      padding: 12px 0;
+    }
+  }
+}

@@ -1,0 +1,168 @@
+.section {
+  font-family: var(--thirdly-font);
+  position: relative;
+}
+
+.wrapperBrand {
+  display: flex;
+
+  p:not(last-child) {
+    margin-right: 16px;
+    cursor: pointer;
+  }
+}
+
+.active {
+  border-bottom: 1px solid black;
+}
+
+.btnForm {
+  margin-top: 40px;
+}
+
+.btnWrapper {
+  display: flex;
+
+  &:not(last-child) {
+    margin-bottom: 12px;
+  }
+}
+
+.header {
+  margin-top: 44px;
+}
+
+.priceProduct {
+  color: #333;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.discount {
+  color: var(--7thColor);
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.retailPrice,
+.coef {
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 21px;
+}
+
+.delivery {
+  font-size: 15px;
+  color: #0f7a40;
+  margin-bottom: 4px;
+}
+
+.wrapperToOrder {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+
+  p {
+    margin-left: 6px;
+    font-size: 15px;
+    color: #0f7a40;
+  }
+
+  svg {
+    color: #0f7a40;
+    font-size: 10px;
+  }
+}
+
+.btnBasket {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(15, 122, 64, 0.8);
+  color: var(--text-white);
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  width: 315px;
+  height: 46px;
+
+  &:hover {
+    background: rgba(15, 122, 64, 0.8);
+    border: none;
+  }
+}
+
+.btnFavorites__wrapper {
+  position: relative;
+  margin-right: 12px;
+}
+
+.iconsHeart {
+  cursor: pointer;
+  color: var(--text-white);
+  position: absolute;
+  top: 35%;
+  left: 25px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  margin-top: 12px;
+
+  svg {
+    font-size: 20px;
+    color: #ddb254;
+    margin-right: 6px;
+  }
+}
+
+.dropDown {
+  margin-right: 12px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  width: 136px;
+  height: 46px;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  border: 1px solid rgba(156, 163, 175, 0.1);
+
+  svg {
+    font-size: 10px;
+  }
+}
+
+.control {
+  display: flex;
+  width: 136px;
+  height: 46px;
+  margin-right: 12px;
+  border: 1px solid #333;
+
+  span {
+    display: none;
+  }
+}
+
+.classNameisSelectedOption {
+  position: relative;
+  height: 20px;
+  padding: 0px 15px;
+  font-size: 15px;
+  margin-bottom: 10px;
+  background: none;
+}
+
+.classNameisSelectedOption::before {
+  content: '✔';
+  position: absolute;
+  color: green;
+  font-size: 15px;
+  right: 16px;
+}

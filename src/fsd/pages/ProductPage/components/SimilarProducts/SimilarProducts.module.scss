@@ -1,0 +1,50 @@
+.section {
+  width: 100%;
+  margin-bottom: 106px;
+}
+
+.wrapper {
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.sales {
+  padding-top: 24px;
+  display: flex;
+  border-top: 1px solid #f2f2f4;
+
+  @media (max-width: 1560px) {
+    display: none;
+  }
+}
+
+.card {
+  flex: 0 1 20%;
+}
+
+.desktop {
+  display: none;
+
+  @media (max-width: 1560px) {
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (max-width: 1360px) {
+    display: none;
+  }
+}
+
+.mobile {
+  display: none;
+
+  @media (max-width: 1360px) {
+    display: flex;
+    justify-content: space-evenly;
+  }
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 10px;
+}

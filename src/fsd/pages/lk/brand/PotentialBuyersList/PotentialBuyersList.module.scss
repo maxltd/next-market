@@ -1,0 +1,137 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  margin: 43px 0 21px;
+}
+
+.returnBackButton {
+  margin: 0;
+}
+
+.aboutPotentialBuyers {
+  max-width: 1368px;
+  width: 100%;
+  margin: 24px 0 44px;
+  padding: 24px;
+  background: var(--background-main);
+  font-family: var(--thirdly-font);
+
+  .text {
+    line-height: 20px;
+    color: #000;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+
+    span {
+      font-weight: 600;
+    }
+  }
+}
+
+.table {
+  max-width: 1368px;
+  width: 100%;
+  padding-top: 12px;
+  background: var(--text-white);
+  border: 1px solid var(--elements-deviders);
+  border-radius: 12px;
+
+  .head {
+    width: 100%;
+    padding: 0 12px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+
+    .item {
+      position: relative;
+      margin-right: 12px;
+
+      .sort {
+        max-width: 250px;
+        width: 100vw;
+        margin-left: 12px;
+
+        p {
+          height: 42px;
+        }
+      }
+    }
+
+    .item:last-child {
+      margin-right: 0px;
+    }
+
+    .inputLabel {
+      max-width: 1082px;
+      width: 100%;
+    }
+  }
+}
+
+.selectWrapper {
+  position: absolute;
+  top: 36px;
+  right: 12px;
+}
+
+.bodyItemSimpleTable {
+  font-size: 15px;
+  font-family: var(--thirdly-font);
+}
+
+.headingSimpleTable {
+  th:nth-child(1n) {
+    width: 34.8%;
+  }
+  th:nth-child(2n) {
+    width: 34.8%;
+  }
+  th:nth-child(3n) {
+    width: 28.5597%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    margin-bottom: 12px;
+    margin-top: 24px;
+  }
+
+  .textBlock {
+    padding: 12px;
+    background: transparent;
+  }
+
+  .aboutPotentialBuyers {
+    padding: 12px;
+    background: transparent;
+    margin: 12px 0;
+    .text {
+      line-height: 20px;
+      color: #000;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 400;
+
+      span {
+        font-weight: 600;
+      }
+    }
+  }
+
+  .table {
+    display: none;
+  }
+}
+
+.mobileTable {
+  display: none;
+
+  @media (max-width: 1024px) {
+    display: block;
+  }
+}

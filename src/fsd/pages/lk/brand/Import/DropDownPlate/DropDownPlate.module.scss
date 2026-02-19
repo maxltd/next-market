@@ -1,0 +1,40 @@
+.dropDown_plate {
+  margin-top: 20px;
+  padding: 16px;
+  top: 40px;
+  width: 336px;
+  height: 110px;
+  border-radius: 4px;
+  background: #f2f2f4;
+  position: absolute;
+
+  font-family: var(--thirdly-font);
+}
+
+.input_wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+
+  label {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    svg {
+      cursor: pointer;
+      position: absolute;
+      right: 9px;
+    }
+  }
+}
+
+.input_plate {
+  width: 148px;
+  height: 34px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  background: var(--background-main);
+  color: var(--text-dark);
+  font-size: 15px;
+  padding: 7px 12px;
+}

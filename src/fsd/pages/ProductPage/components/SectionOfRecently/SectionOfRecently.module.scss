@@ -1,0 +1,64 @@
+.wrapper {
+  margin-bottom: 86px;
+  position: relative;
+}
+
+.title {
+  text-align: center;
+  font-family: var(--secondaryFont);
+  font-size: 24px;
+  margin-bottom: 34px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.subtitle {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.icon {
+  width: 16px;
+  height: auto;
+  rotate: 180deg;
+  margin-left: 6px;
+}
+
+.sales {
+  padding-top: 24px;
+  display: flex;
+  border-top: 1px solid #f2f2f4;
+
+  @media (max-width: 1560px) {
+    display: none;
+  }
+}
+
+.card {
+  flex: 0 1 20%;
+}
+
+.desktop {
+  display: none;
+
+  @media (max-width: 1560px) {
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (max-width: 1360px) {
+    display: none;
+  }
+}
+
+.mobile {
+  display: none;
+
+  @media (max-width: 1360px) {
+    display: flex;
+    justify-content: space-evenly;
+  }
+}

@@ -1,0 +1,64 @@
+.container {
+  width: 100%;
+  border: 1px solid #3333332e;
+
+  :global {
+    .CommonHeader__inner {
+      position: relative;
+      margin: 0 auto;
+      max-width: var(--containerMaxlWidthXxl);
+      padding: var(--containerXPaddingsXxl);
+      padding-top: 0.7333rem;
+    }
+
+    .CommonHeader__top-row {
+      display: flex;
+      align-items: center;
+    }
+
+    .CommonHeader__logo {
+      font-size: 41px;
+      color: var(--darkColor);
+      margin-right: 1.8666rem;
+
+      svg {
+        display: block;
+      }
+    }
+
+    .CommonHeader__span {
+      text-decoration: underline;
+      cursor: pointer;
+      display: none;
+
+      font-family: var(--thirdly-font);
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 16px;
+    }
+
+    .CommonHeader__auth {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+
+      @media (max-width: 768px) {
+        button {
+          background: #000;
+          display: none;
+        }
+        .CommonHeader__span {
+          display: block;
+        }
+      }
+    }
+
+    .button {
+      font-family: var(--thirdly-font);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 16px;
+      letter-spacing: 0.065px;
+    }
+  }
+}

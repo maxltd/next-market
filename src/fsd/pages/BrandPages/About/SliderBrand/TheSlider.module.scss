@@ -1,0 +1,68 @@
+.wrapper {
+  position: relative;
+  z-index: 1;
+  padding: 60px 0;
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: var(--background-thirdly);
+    z-index: -1;
+    top: 0;
+    height: 100%;
+    left: -10000px;
+    right: -10000px;
+  }
+}
+
+.slider {
+  position: relative;
+  max-width: 1440px;
+  width: 100%;
+
+  div {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.image {
+  width: 708px;
+  height: 475px;
+  object-fit: cover;
+}
+
+.swiperSlide {
+  text-align: center;
+}
+
+.arrowRight {
+  z-index: 99999;
+  position: absolute;
+  top: 50%;
+  right: -70px;
+  min-width: 46px;
+  min-height: 46px;
+  cursor: pointer;
+}
+
+.image {
+  object-fit: cover;
+  width: 480px;
+  max-height: 580px;
+  height: auto;
+}
+
+.arrowLeft {
+  z-index: 99999;
+  position: absolute;
+  top: 50%;
+  left: -30px;
+  min-width: 46px;
+  min-height: 46px;
+  cursor: pointer;
+
+  svg {
+    transform: rotate(180deg);
+  }
+}

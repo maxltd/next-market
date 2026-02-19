@@ -1,0 +1,37 @@
+.root {
+  background: transparent;
+  padding: 0;
+  gap: 8px;
+  border-radius: 0;
+}
+
+.control:before {
+  display: none;
+}
+
+.label {
+  width: 70px;
+  height: 46px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  border-radius: 0;
+  color: v #000;
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.065px;
+  text-transform: uppercase;
+}
+
+.indicator {
+  box-shadow: none;
+  border: 1px solid var(--Text-Dark, #000);
+  border-radius: 0;
+  width: 70px;
+  height: 46px;
+}

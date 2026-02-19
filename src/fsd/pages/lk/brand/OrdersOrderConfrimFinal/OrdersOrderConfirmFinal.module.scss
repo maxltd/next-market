@@ -1,0 +1,19 @@
+.box {
+  margin-top: 24px;
+
+  :global {
+    .btn {
+      width: 100%;
+      margin: 24px 0;
+    }
+  }
+}
+
+.text {
+  color: #999;
+}
+
+.underline {
+  margin-left: 4px;
+  text-decoration: underline;
+}

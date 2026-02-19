@@ -1,0 +1,17 @@
+.header__product {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  margin: 12px 0;
+
+  svg {
+    font-size: 25px;
+    color: #666666;
+  }
+}
+
+.arrowIcon {
+  rotate: 180deg;
+}

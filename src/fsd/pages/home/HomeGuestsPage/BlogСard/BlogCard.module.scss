@@ -1,0 +1,48 @@
+.blog_card {
+  padding: 6px 8px;
+  width: 336px;
+
+  h6 {
+    font-size: 13px;
+  }
+
+  .image {
+    cursor: pointer;
+    width: 100%;
+    max-width: 336px;
+  }
+
+  &__title {
+    padding-bottom: 5px;
+    padding-top: 12px;
+    font-weight: 300;
+    font-size: 13px;
+    line-height: 21px;
+  }
+
+  &__msrp {
+    font-size: 12px;
+    padding-top: 28px;
+  }
+
+  &__badge {
+    display: flex;
+    align-items: center;
+    padding-top: 8px;
+  }
+
+  &__badge_text {
+    padding-left: 8px;
+    color: #ddb254;
+    font-size: 12px;
+    max-width: 200px;
+  }
+}
+
+.article {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0.39px;
+  text-transform: uppercase;
+}

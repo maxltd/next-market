@@ -1,0 +1,41 @@
+.step {
+  display: flex;
+  flex-flow: column;
+}
+
+.stepBody {
+  margin: 16px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 14px;
+  color: #333333;
+}
+
+.stepIcon {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000;
+  border: none;
+  background: #9CA3AF1A;
+
+  &[data-progress] {
+    border: 2px solid #000000;
+  }
+
+  &[data-completed] {
+    background: #0F7A401A;
+  }
+}
+
+.separator {
+  margin-bottom: 30px;
+  border-top: 2px solid #DFE0E3;
+
+  &[data-active] {
+    border-top: 2px solid #DFE0E3;
+  }
+}
+
+.content {
+  padding-top: 36px;
+}

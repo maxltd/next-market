@@ -1,0 +1,45 @@
+.icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 10px;
+}
+
+.wrapper {
+  position: relative;
+  margin-left: 6px;
+  display: block;
+}
+
+.menu {
+  position: absolute;
+
+  background: white;
+}
+
+.menu {
+  position: absolute;
+  top: 40px;
+  max-width: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  border: 1px solid var(--elements-deviders);
+  background: var(--text-white);
+  z-index: 1;
+
+  .item {
+    cursor: pointer;
+    margin: 6px 0px;
+    padding: 4px 0 4px 15px;
+
+    &:hover {
+      background: #f2f2f4;
+    }
+  }
+
+  .delete {
+    p {
+      color: #a41517;
+    }
+  }
+}

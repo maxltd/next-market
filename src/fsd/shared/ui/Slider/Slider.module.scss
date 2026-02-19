@@ -1,0 +1,37 @@
+.slider {
+  background: var(--thirdlyColor);
+  width: 260px;
+  padding: 15px;
+  position: relative;
+
+  .icon {
+    position: absolute;
+    right: 10px;
+  }
+
+  .iconActive {
+    transform: rotate(180deg);
+    position: absolute;
+    right: 10px;
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    :global {
+      .uix-x-button-thirdly {
+        // background: var(--text-dark);
+        max-width: 100px;
+      }
+    }
+
+    .input {
+      background: var(--text-white);
+      width: 100px;
+    }
+  }
+}
+
+.wrapper {
+  display: none;
+}

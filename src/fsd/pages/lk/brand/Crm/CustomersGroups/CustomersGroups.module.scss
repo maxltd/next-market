@@ -1,0 +1,120 @@
+.header {
+  margin: 43px 0 21px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: fit-content;
+}
+
+.returnBackButton {
+  margin: 0;
+}
+
+.links {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  position: relative;
+
+  .active {
+    padding: 8px 24px 14px 24px;
+    border-bottom: 2px solid #000;
+
+    h6 {
+      color: #000000;
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+    border-bottom: 1px solid var(--elements-deviders);
+  }
+}
+
+.table {
+  margin-top: 24px;
+  max-width: 1368px;
+  width: 100%;
+  padding-top: 12px;
+  background: var(--text-white);
+  border: 1px solid var(--elements-deviders);
+  border-radius: 12px;
+
+  .head {
+    width: 100%;
+    padding: 0 12px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+
+    .item {
+      position: relative;
+      margin-right: 12px;
+
+      .sort {
+        max-width: 195px;
+        width: 100vw;
+      }
+    }
+
+    .item:last-child {
+      margin-right: 0px;
+    }
+
+    .input {
+      max-width: 930px;
+      width: 100%;
+    }
+  }
+}
+
+.classNameBodyItem {
+  padding: 20px 12px !important;
+}
+
+.headingSimpleTable {
+  th:nth-child(1n) {
+    width: 1.8868%;
+  }
+  th:nth-child(2n) {
+    width: 23.5849%;
+  }
+  th:nth-child(3n) {
+    width: 55.4088%;
+  }
+  th:nth-child(4n) {
+    width: 19.685%;
+  }
+}
+
+.mobileTable {
+  margin-top: 12px;
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .table {
+    display: none;
+  }
+
+  .mobileTable {
+    display: block;
+  }
+
+  .header {
+    margin: 24px 0 12px;
+    gap: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+
+    button {
+      height: 34px;
+      width: 100%;
+    }
+  }
+}

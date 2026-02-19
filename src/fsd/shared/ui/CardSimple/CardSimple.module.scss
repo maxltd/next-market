@@ -1,0 +1,18 @@
+.outer {
+  border: 1px solid rgba(156, 163, 175, 0.2);
+}
+
+.heading {
+  color: #000;
+  font-family: var(--thirdly-font);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.16px;
+  padding: 18px 24px;
+  background: #f2f2f4;
+}
+
+.inner {
+  padding: 24px;
+}

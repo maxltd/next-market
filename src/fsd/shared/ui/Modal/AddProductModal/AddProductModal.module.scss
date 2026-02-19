@@ -1,0 +1,178 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: -99;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s,
+    z-index 0s 0.3s;
+}
+
+.text {
+  font-weight: 500;
+  display: inline-block;
+  font-family: var(--thirdly-font);
+}
+
+.modalVisible {
+  z-index: 99;
+  opacity: 1;
+  pointer-events: all;
+  transition: opacity 0.3s;
+}
+
+.modal {
+  font-family: var(--thirdly-font);
+  padding: 24px;
+  width: 586px;
+  position: fixed;
+  background: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+
+  @media (max-width: 768px) {
+    width: 90vw;
+    height: 90vh;
+  }
+}
+
+.header {
+  line-height: 30px;
+  letter-spacing: 0.24px;
+  font-family: var(--thirdly-font);
+}
+
+.wrapper {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+  }
+
+  input {
+    height: 34px;
+    border-radius: 0%;
+    background: transparent;
+    border: 1px solid rgba(156, 163, 175, 0.6);
+  }
+
+  button {
+    width: 160px;
+
+    svg {
+      margin-left: 20px;
+    }
+  }
+}
+
+.table {
+  font-family: var(--thirdly-font);
+  margin-top: 24px;
+  width: 100%;
+  border-collapse: collapse;
+
+  thead {
+    th {
+      text-align: left;
+      background: #f2f2f4;
+      padding: 12px;
+    }
+  }
+
+  tbody {
+    td {
+      text-align: left;
+      background: transparent !important;
+      padding: 12px;
+    }
+  }
+}
+
+.boxFlex {
+  display: flex;
+  align-items: center;
+}
+
+.closeIcon {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  cursor: pointer;
+}
+
+.titleMain {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  .title {
+    font-size: 13px;
+  }
+
+  .subtitle {
+    font-size: 11px;
+    color: #999;
+  }
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+
+  @media (max-width: 768px) {
+    button {
+      width: 50%;
+    }
+  }
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #f2f2f4;
+  border-radius: 8px;
+  margin-bottom: 24px;
+
+  .right {
+    transform: rotate(180deg);
+  }
+
+  svg {
+    width: 24px;
+    height: auto;
+    cursor: pointer;
+    color: #666;
+    margin: 0 10px;
+  }
+
+  p {
+    background: #f2f2f4;
+    padding: 18px;
+  }
+}

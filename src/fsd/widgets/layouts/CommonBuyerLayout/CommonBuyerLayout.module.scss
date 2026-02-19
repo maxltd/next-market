@@ -1,0 +1,132 @@
+.main {
+  min-height: 100vh;
+}
+
+.wrapper {
+  background: var(--background-main);
+  min-height: calc(100vh - 112px - 109px);
+}
+
+.container {
+  max-width: var(--containerMaxlWidthXxl);
+  padding: 24px var(--containerXPaddingsXxl) 96px;
+  width: 100%;
+  margin: 0 auto;
+
+  @media (max-width: 1440px) {
+    padding: 24px 60px 96px;
+  }
+
+  @media (max-width: 1360px) {
+    padding: 24px 56px 96px;
+  }
+
+  @media (max-width: 1280px) {
+    padding: 24px 64px 96px;
+  }
+
+  @media (max-width: 1024px) {
+    padding: 24px 42px 96px;
+  }
+
+  @media (max-width: 1024px) {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  @media (max-width: 768px) {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.layout {
+  max-width: 1440px;
+  width: 100%;
+  background: var(--background-main);
+  box-shadow: 0px 4px 50px 0px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  font-family: var(--thirdly-font);
+  min-height: calc(100vh - 341px);
+
+  @media (max-width: 768px) {
+    padding: 16px;
+  }
+
+  .item {
+    width: 100%;
+  }
+
+  .columns {
+    display: flex;
+
+    nav {
+      padding: 0 24px;
+    }
+
+    .column {
+      max-width: 342px;
+      width: 100vw;
+      border-right: 1px solid rgba(156, 163, 175, 0.2);
+      margin-right: 24px;
+
+      @media (max-width: 1280px) {
+        max-width: 240px;
+      }
+
+      @media (max-width: 1024px) {
+        display: none;
+      }
+
+      .item {
+        margin-right: 24px;
+        padding: 20px 12px;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid var(--elements-deviders);
+        position: relative;
+
+        .newMessage {
+          width: 28px;
+          height: 24px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          font-family: var(--thirdly-font);
+          color: var(--whiteColor);
+          border-radius: 2px;
+          margin-left: auto;
+          background: #ddb254;
+        }
+
+        svg {
+          display: block;
+          font-size: 16px;
+          min-width: 16px;
+          margin-right: 8px;
+          color: #666666;
+        }
+
+        span {
+          color: var(--text-light-gray-signature);
+          line-height: 14px;
+        }
+      }
+
+      span {
+        font-size: 14px;
+        line-height: 14px;
+        transition: 0.5s ease;
+
+        &:hover {
+          color: var(--lightGraySearchColor);
+        }
+      }
+
+      .itemActive span {
+        color: var(--text-dark);
+      }
+    }
+  }
+}

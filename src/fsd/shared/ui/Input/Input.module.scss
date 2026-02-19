@@ -1,0 +1,101 @@
+.formField {
+  width: 100%;
+  position: relative;
+
+  .row {
+    display: flex;
+    align-items: center;
+    height: 0;
+
+    .rowSvgValidation {
+      position: relative;
+      margin-left: auto;
+      margin-right: 10px;
+      bottom: 24px;
+      color: #0f7a40;
+      width: 24px;
+      height: 24px;
+    }
+
+    .errorIcon {
+      position: absolute;
+      right: 12px;
+      top: 16%;
+      font-size: 24px;
+      color: #a41517;
+    }
+  }
+
+  .value {
+    font-family: var(--thirdly-font);
+    position: relative;
+    top: -34px;
+    margin-right: 12px;
+    color: #666666;
+  }
+}
+
+.label {
+  color: var(--blackColor);
+  font-family: var(--thirdly-font);
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.optionalText {
+  position: absolute;
+  right: 12px;
+  bottom: 24px;
+  color: #666666;
+}
+
+.wrapper {
+  position: relative;
+  height: auto;
+}
+
+.input {
+  height: 46px;
+  padding: 13px 16px;
+  border: 1px solid #bab8b3;
+
+  &::placeholder {
+    font-family: var(--thirdly-font);
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+  }
+
+  &::-webkit-contacts-auto-fill-button {
+    visibility: hidden;
+    display: none !important;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+  }
+}
+
+.formFieldError {
+  .input {
+    border-color: #a41517;
+  }
+}
+
+.disabled {
+  border-color: rgba(156, 163, 175, 0.6);
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+.errorText {
+  color: #a41517;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}

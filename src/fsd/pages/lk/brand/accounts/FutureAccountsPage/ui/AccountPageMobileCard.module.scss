@@ -1,0 +1,28 @@
+.card {
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid var(--elements-deviders);
+  font-family: var(--thirdly-font);
+
+  button {
+    height: 34px;
+    width: 100%;
+    margin-top: 12px;
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.item {
+  flex: 0 1 50%;
+  gap: 12px;
+
+  h3 {
+    font-weight: 500;
+    margin: 4px 0;
+  }
+}

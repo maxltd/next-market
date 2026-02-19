@@ -1,0 +1,51 @@
+.wrapper {
+  font-family: var(--thirdly-font);
+}
+
+.links {
+  display: flex;
+  position: relative;
+  margin-bottom: 28px;
+
+  @media (max-width: 768px) {
+    overflow-x: scroll;
+  }
+
+  .link {
+    padding: 8px 24px 14px 24px;
+    border-bottom: 1px solid var(--elements-deviders);
+
+    &:hover {
+      border-bottom: 2px solid #000;
+    }
+
+    h6 {
+      font-size: 15px;
+      text-transform: none;
+    }
+  }
+
+  .active {
+    padding: 8px 24px 14px 24px;
+    border-bottom: 2px solid #000;
+  }
+
+  .disabled {
+    color: #999;
+    font-weight: 500;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -10000px;
+    right: -10000px;
+    height: 2px;
+    border-bottom: 1px solid var(--elements-deviders);
+
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+}

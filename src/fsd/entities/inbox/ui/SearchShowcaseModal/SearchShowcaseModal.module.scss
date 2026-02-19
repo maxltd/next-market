@@ -1,0 +1,94 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: -99;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s,
+    z-index 0s 0.3s;
+}
+
+.modalVisible {
+  z-index: 99;
+  opacity: 1;
+  pointer-events: all;
+  transition: opacity 0.3s;
+}
+
+.modal {
+  padding: 24px;
+  width: 586px;
+  position: fixed;
+  background: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+}
+
+.button {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 24px;
+}
+
+.header {
+  line-height: 30px;
+  letter-spacing: 0.24px;
+  font-family: var(--thirdly-font);
+}
+
+.wrapper {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.icons {
+  cursor: pointer;
+  color: #666666;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.labelInput {
+  position: relative;
+}
+
+.input {
+  width: 538px;
+  height: 46px;
+  margin: 0;
+
+  label {
+    margin-bottom: 0;
+  }
+}
+
+.ArrowFilter {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+}
+
+.select {
+  display: flex;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  height: 46px;
+
+  span {
+    display: none;
+  }
+}
+
+.label {
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 12px;
+}

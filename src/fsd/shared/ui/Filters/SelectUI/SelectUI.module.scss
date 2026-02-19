@@ -1,0 +1,83 @@
+.control {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border: 1px solid #9ca3af99;
+  background: var(--background-main);
+
+  span {
+    display: none;
+  }
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  padding: 4px 0;
+  border: 1px solid #9ca3af99;
+  background: var(--background-main);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  line-height: 28px;
+  padding: 0 15px;
+  font-size: 15px;
+  margin-bottom: 4px;
+  cursor: pointer;
+
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    background: #f2f2f4;
+  }
+}
+
+.selectedOption {
+  background: #f2f2f4;
+}
+
+.checkIcon {
+  margin-left: 20px;
+  color: #0F7A40;
+}
+
+.text {
+  margin-bottom: 8px;
+  font-family: var(--thirdly-font);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 12px;
+}
+
+.svgOpen {
+  margin-right: 6px;
+  transform: rotate(180deg);
+}
+
+.svgClose {
+  margin-right: 6px;
+}
+
+.svg {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.errorText {
+  color: #a41517;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}

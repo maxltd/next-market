@@ -1,0 +1,22 @@
+.wrapper {
+  position: relative;
+  border: 1px solid #9CA3AF33;
+  border-radius: 8px;
+  background: #FCFCFC;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 24px;
+
+  p {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+}
+
+.form {
+  border-top: 1px solid #9CA3AF33
+}

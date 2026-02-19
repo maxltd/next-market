@@ -1,0 +1,185 @@
+.title {
+  margin-bottom: 24px;
+}
+
+.error {
+  background: #ffb9ba;
+  text-align: center;
+  padding: 25px 0;
+  margin-top: 24px;
+}
+
+.cardOuter {
+  max-width: 1050px;
+  margin-bottom: 24px;
+}
+
+.cardInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 24px;
+
+  @media (max-width: 1100px) {
+    gap: 12px;
+  }
+}
+
+.container {
+  max-width: 1050px;
+  width: 100%;
+  border: 1px solid var(--elements-deviders);
+  padding-bottom: 4px;
+  font-family: var(--thirdly-font);
+
+  .text {
+    margin-top: 24px;
+    margin-left: -24px;
+    margin-right: -24px;
+    width: 100%;
+    padding: 18px 24px;
+    background: var(--thirdlyColor);
+
+    &:nth-child(1) {
+      margin-left: 0;
+      margin-right: 0;
+      margin-top: 0;
+    }
+  }
+
+  .formContainer {
+    padding: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+
+    @media (max-width: 1100px) {
+      gap: 12px;
+    }
+
+    :global {
+      .uix-dropdown-simple,
+      .uix-smart-text-field {
+        flex: 0 1 48%;
+
+        @media (max-width: 700px) {
+          flex: 0 1 100%;
+        }
+      }
+
+      .uix-x-button-thirdly {
+        @media (max-width: 700px) {
+          width: 100%;
+        }
+      }
+    }
+
+    .phoneButton {
+      height: 46px;
+      bottom: 10px;
+      border-radius: 0px !important;
+    }
+
+    .phoneInput {
+      background-color: transparent !important;
+      min-height: 46px;
+      color: #9ca3af;
+      width: 100% !important;
+      border-radius: 0px !important;
+    }
+
+    .phonetext {
+      font-family: var(--thirdly-font);
+      margin-bottom: 6.5px;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 12px;
+    }
+  }
+}
+
+.row {
+  flex: 0 1 48%;
+  position: relative;
+
+  @media (max-width: 700px) {
+    flex: 0 1 100%;
+  }
+
+  :global {
+    .uix-smart-text-field {
+      padding-bottom: 36px;
+    }
+  }
+}
+
+.helpText {
+  font-family: var(--thirdly-font);
+  color: #666;
+  font-size: 12px;
+  line-height: 16px;
+  position: absolute;
+  bottom: -8px;
+  max-width: 470px;
+}
+
+.fullfilled {
+  min-width: 100%;
+  padding-right: 12px;
+
+  @media (max-width: 700px) {
+    padding-right: 0;
+  }
+}
+
+.filled {
+  min-width: 100%;
+
+  :global {
+    .uix-dropdown-simple,
+    .uix-smart-text-field {
+      width: 48%;
+
+      @media (max-width: 700px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 100%;
+}
+
+.ruble {
+  width: 70px;
+  height: 40px;
+  border: 1px solid rgba(156, 163, 175, 0.6);
+  text-align: center;
+  line-height: 40px;
+  letter-spacing: 0.065px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.ruble.active {
+  border: 1px solid var(--darkColor);
+}
+
+.input,
+.blankPart {
+  width: calc((100% - 24px) / 2);
+  flex-shrink: 0;
+  flex-grow: 0;
+}
+
+.checkbox {
+  margin-top: 28px;
+  width: calc((100% - 24px) / 2);
+  flex-shrink: 0;
+  flex-grow: 0;
+}

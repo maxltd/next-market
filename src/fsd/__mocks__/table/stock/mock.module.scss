@@ -1,0 +1,51 @@
+.statusColumn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.product {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  .name {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 12px;
+    margin-bottom: 4px;
+  }
+
+  .description {
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 13px;
+    color: var(--text-light-gray-signature);
+  }
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  div {
+    display: block;
+    margin-left: auto;
+  }
+}
+
+.count {
+  margin-left: 12px;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    height: 8px;
+    width: 8px;
+    background: var(--greenColor);
+    top: 5px;
+    left: -12px;
+  }
+}

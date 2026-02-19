@@ -1,0 +1,124 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -99;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.3s,
+    z-index 0s 0.3s;
+}
+
+.modalVisiable {
+  z-index: 9999;
+  opacity: 1;
+  pointer-events: all;
+  transition: opacity 0.3s;
+}
+
+.container {
+  padding: 24px;
+  width: 800px;
+  position: fixed;
+  background: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  overflow: scroll;
+
+  @media (max-width: 1024px) {
+    height: 80vh;
+    width: 90vw;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+
+  h3 {
+    font-family: var(--thirdly-font);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: 0.24px;
+  }
+
+  svg {
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    color: #666666;
+  }
+}
+
+.form {
+  font-family: var(--thirdly-font);
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--text-dark);
+
+  .btns {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .row {
+    display: flex;
+    flex: 0 0 50%;
+    gap: 24px;
+    flex-wrap: wrap;
+
+    .inputWrapper {
+      width: 48%;
+      position: relative;
+
+      @media (max-width: 800px) {
+        flex: 0 1 45%;
+      }
+      .input {
+        border: 1px solid rgba(156, 163, 175, 0.6);
+        width: 100%;
+        height: 46px;
+        margin: 10px 0;
+        padding-left: 16px;
+        -moz-appearance: textfield;
+        appearance: textfield;
+
+        &:global {
+          &::-webkit-outer-spin-button,
+          &::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+          }
+        }
+      }
+
+      .heading {
+        font-size: 13px;
+      }
+
+      .subtext {
+        color: var(--text-light-gray-signature);
+      }
+
+      .insideText {
+        position: absolute;
+        top: 50%;
+        right: 12px;
+        color: var(--text-light-gray-signature);
+        transform: translateY(-50%);
+      }
+    }
+  }
+}

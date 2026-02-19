@@ -1,0 +1,143 @@
+.main {
+  height: 100vh;
+  background: var(--background-main);
+  overflow: auto;
+  overflow-x: hidden;
+}
+
+.wrapper {
+  background: var(--thirdlyColor);
+}
+
+.content {
+  width: 100%;
+}
+
+.container {
+  background-color: var(--thirdlyColor);
+  display: flex;
+  flex-grow: 1;
+  min-height: 100vh;
+
+  .column {
+    z-index: 1;
+    background: var(--text-white);
+    border: 1px solid var(--elements-deviders);
+    border-top: none;
+    width: 250px;
+    flex-shrink: 0;
+
+    @media (max-width: 1280px) {
+      width: 180px;
+    }
+
+    @media (max-width: 768px) {
+      display: none;
+      width: 0;
+    }
+
+    .navbarLock {
+      opacity: 0.2;
+      pointer-events: none;
+    }
+
+    .navbar,
+    .navbarLock {
+      width: 100%;
+
+      .title {
+        text-transform: uppercase;
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 16px;
+        letter-spacing: 0.06px;
+        font-family: var(--thirdly-font);
+        margin: 24px 0 4px 24px;
+      }
+    }
+  }
+
+  .item {
+    margin: 0 auto;
+    max-width: 1368px;
+    width: calc(100% - 250px - 80px);
+
+    @media (max-width: 768px) {
+      padding: 0 16px;
+      padding-bottom: 12px;
+      width: 100%;
+    }
+
+    .subitem {
+      max-width: 1368px;
+      width: 100vw;
+
+      @media (max-width: 1800px) {
+        max-width: 1170px;
+      }
+
+      @media (max-width: 1500px) {
+        margin-left: 24px;
+        margin-right: 24px;
+        max-width: 942px;
+      }
+    }
+
+    .title {
+      margin-top: 24px;
+      margin-bottom: 24px;
+      font-family: var(--thirdly-font);
+    }
+  }
+}
+
+.navitem {
+  color: #666;
+  font-family: var(--thirdly-font);
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  font-weight: 500;
+  margin-left: 24px;
+  font-size: 14px;
+  line-height: 14px;
+  font-style: normal;
+
+  &:first-child {
+    margin-top: 20px;
+  }
+
+  &.active {
+    color: #333333;
+
+    svg {
+      color: #333333;
+    }
+  }
+
+  span {
+    font-size: 14px;
+    line-height: 14px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  svg {
+    min-width: 16px;
+    height: auto;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+}
+
+.end {
+  margin: 24px;
+  border-top: 1px solid var(--elements-deviders);
+  font-family: var(--thirdly-font);
+
+  .navitem {
+    margin-top: 24px;
+    margin-left: 0;
+  }
+}

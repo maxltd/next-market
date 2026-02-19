@@ -1,0 +1,45 @@
+.wrapper {
+  width: 100%;
+
+  .input {
+    width: 100%;
+    height: 46px;
+    padding-left: 78px;
+    line-height: 46px;
+    border: 1px solid #9ca3af99;
+    border-radius: 0;
+    transition: border-color 0.3s;
+
+    &:focus,
+    &:hover {
+      border-color: #333;
+      background: #fcfcfc;
+    }
+  }
+
+  .button {
+    width: 68px;
+    background: transparent;
+    border: none;
+    border-right: 1px solid #9ca3af99;
+    transition: border-color 0.3s;
+
+    :global {
+      .selected-flag {
+        display: flex;
+        justify-content: center;
+        width: 66px;
+        padding: 0 8px 0 0;
+      }
+
+      .flag {
+        transform: scale(1.3);
+      }
+    }
+  }
+
+  .input:hover + .button,
+  .input:focus + .button {
+    border-right-color: #333;
+  }
+}

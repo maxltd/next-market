@@ -1,0 +1,72 @@
+.container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 0 12px;
+
+  .btns {
+    display: flex;
+    gap: 7px;
+
+    @media (max-width: 768px) {
+      button,
+      a {
+        flex: 0 1 50%;
+      }
+    }
+  }
+
+  .form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    gap: 12px;
+
+    .phoneInputContainer {
+      flex: 0 1 49%;
+
+      @media (max-width: 768px) {
+        flex: 0 1 100%;
+      }
+    }
+
+    .phoneButton {
+      height: 46px;
+      bottom: 10px;
+      border-radius: 0px !important;
+    }
+
+    .phoneInput {
+      background-color: transparent !important;
+      min-height: 46px;
+      color: #9ca3af;
+      width: 100% !important;
+      border-radius: 0px !important;
+    }
+
+    :global {
+      .uix-smart-text-field {
+        flex: 0 1 49%;
+
+        @media (max-width: 768px) {
+          flex: 0 1 100%;
+        }
+      }
+    }
+
+    .formFieldInput {
+      width: auto;
+    }
+  }
+}
+
+.phonetext {
+  color: #000;
+  margin-bottom: 10px;
+  white-space: nowrap;
+  font-family: var(--thirdly-font);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 12px;
+}

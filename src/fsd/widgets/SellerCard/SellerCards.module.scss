@@ -1,0 +1,95 @@
+.businessCardActive {
+  opacity: 0.5;
+}
+
+.businessCard {
+  cursor: pointer;
+  margin-bottom: 24px;
+  max-width: 172px;
+  width: 100%;
+  height: auto;
+  position: relative;
+  transition: 0.5s ease;
+
+  @media (max-width: 900px) {
+    max-width: 48%;
+  }
+
+  @media (max-width: 426px) {
+    max-width: 100%;
+    margin-bottom: 0px;
+    background: var(--background-thirdly);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+  }
+
+  .businessCard_text {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    text-align: center;
+
+    @media (max-width: 426px) {
+      text-align: left;
+    }
+  }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    top: 6px;
+    right: 6px;
+
+    @media (max-width: 426px) {
+      font-size: 24px;
+      top: 20px;
+      right: 12px;
+      color: var(--service-green);
+    }
+  }
+
+  .img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+  }
+
+  .imgSvg {
+    margin: 0 auto;
+    display: block;
+    border-radius: 50%;
+  }
+
+  &:hover {
+    opacity: 0.5;
+  }
+}
+
+.iconOuter {
+  width: 120px;
+  height: 120px;
+  background: var(--background-thirdly);
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: var(--text-light-gray-signature);
+
+  @media (max-width: 900px) {
+    width: 100%;
+    border-radius: 0px;
+  }
+
+  @media (max-width: 426px) {
+    height: 64px;
+    margin: 0;
+    display: block;
+    padding: 16px 12px;
+    width: 64px;
+  }
+}

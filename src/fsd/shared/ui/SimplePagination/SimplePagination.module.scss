@@ -1,0 +1,27 @@
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  justify-content: center;
+  color: var(--text-light-gray-signature);
+
+  margin: 12px 0;
+
+  .svgRotate {
+    rotate: 180deg;
+  }
+
+  svg {
+    cursor: pointer;
+    width: 32px;
+    height: auto;
+  }
+}
+
+.paginationDropdown {
+  text-align: center;
+}
+
+.image {
+  object-fit: cover;
+}

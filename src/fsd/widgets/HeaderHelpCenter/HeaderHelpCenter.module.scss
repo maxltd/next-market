@@ -1,0 +1,87 @@
+.container {
+  width: 100%;
+}
+
+.CommonHeader__inner {
+  position: relative;
+  margin: 0 auto;
+  max-width: var(--containerMaxlWidthXxl);
+  padding: var(--containerXPaddingsXxl);
+  padding-top: 0.7333rem;
+}
+
+.CommonHeader__topRow {
+  display: flex;
+  align-items: center;
+}
+
+.CommonHeader__logo {
+  font-size: 41px;
+  color: var(--darkColor);
+  margin-right: 96px;
+
+  svg {
+    display: block;
+  }
+}
+
+.CommonHeader__auth {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.CommonHeader__authUser {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+
+  svg {
+    cursor: pointer;
+    font-size: 24px;
+  }
+
+  svg:not(:last-child),
+  a:not(:last-child) {
+    margin-right: 24px;
+  }
+
+  a svg {
+    margin-right: 0;
+  }
+
+  :global {
+    .uix-x-button-secondary {
+      margin-right: 36px;
+    }
+  }
+}
+
+.thelink {
+  margin-left: 24px;
+}
+
+@media (max-width: 1560px) {
+  .CommonHeader__inner {
+    max-width: 1132px;
+  }
+
+  .input {
+    width: 35%;
+  }
+}
+
+@media (max-width: 1160px) {
+  .CommonHeader__inner {
+    max-width: 940px;
+  }
+
+  .input {
+    width: 30%;
+  }
+
+  .CommonHeader__logo {
+    margin-right: 20px;
+  }
+}

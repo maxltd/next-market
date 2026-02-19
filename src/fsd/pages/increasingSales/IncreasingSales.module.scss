@@ -1,0 +1,396 @@
+.header {
+  padding: 72px 0;
+  text-align: center;
+  position: relative;
+  background: #42594f;
+  height: 528px;
+  margin: 0 auto;
+  z-index: 10;
+  margin-bottom: 96px;
+
+  .registrationText {
+    color: var(--text-white);
+  }
+
+  .subHeader {
+    font-family: var(--thirdly-font);
+    font-size: 16px;
+    color: #ffffffb8;
+    margin-bottom: 12px;
+  }
+
+  h2 {
+    display: block;
+    margin: 0 auto;
+    font-size: 48px;
+    color: var(--text-white);
+    font-family: var(--secondaryFont);
+    max-width: 708px;
+    font-weight: 500;
+    line-height: 132%;
+    letter-spacing: 0.48px;
+  }
+
+  h4 {
+    font-size: 20px;
+    letter-spacing: 0.2px;
+    line-height: 140%;
+    font-weight: 400;
+    font-family: var(--thirdly-font);
+    margin-top: 36px;
+    color: #ffffffb8;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    background-color: #42594f;
+    bottom: 0;
+    top: 0;
+    left: -10000px;
+    right: -10000px;
+    z-index: -1;
+  }
+}
+
+.link {
+  font-family: var(--thirdly-font);
+  font-size: 16px;
+  color: var(--text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  .sublink {
+    cursor: pointer;
+    border-bottom: 1px solid var(--text-white);
+  }
+}
+
+.formFieldClassName {
+  width: 324px;
+}
+.classNameForm {
+  margin-bottom: 36px;
+  margin-top: 60px;
+}
+
+.wholesaleClients {
+  max-width: 1197px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  margin: 0 auto 96px;
+}
+
+.card {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  img {
+    max-width: 587px;
+    max-height: 418px;
+    width: 100%;
+  }
+}
+
+.headerCard {
+  max-width: 462px;
+  width: 100%;
+
+  h2 {
+    font-size: 42px;
+    letter-spacing: 0.42px;
+    line-height: 132%;
+    font-weight: 500;
+    color: var(--text-dark);
+    font-family: var(--secondaryFont);
+  }
+
+  .description {
+    font-family: var(--thirdly-font);
+    margin-top: 16px;
+    color: var(--text-dark);
+
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+  }
+}
+
+.noRestrictions {
+  margin-bottom: 96px;
+
+  h2 {
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    font-size: 34px;
+    color: var(--text-dark);
+    margin-bottom: 36px;
+    font-weight: 500;
+    line-height: 132%;
+    letter-spacing: 0.34px;
+
+    @media (max-width: 1024px) {
+      font-size: 24px;
+    }
+  }
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 48px;
+
+  .category {
+    transition: all 0.5s;
+    white-space: nowrap;
+    cursor: pointer;
+    font-family: var(--thirdly-font);
+    text-align: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0.07px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 16px;
+  }
+
+  .category:nth-child(1n) {
+    width: 140px;
+  }
+  .category:nth-child(2n) {
+    width: 150px;
+  }
+  .category:nth-child(3n) {
+    width: 150px;
+  }
+  .category:nth-child(4n) {
+    width: 150px;
+  }
+  .category:nth-child(5n) {
+    width: 180px;
+  }
+  .category:nth-child(6n) {
+    width: 180px;
+  }
+
+  .category:first-child {
+    border-top-left-radius: 99px;
+    border-bottom-left-radius: 99px;
+  }
+
+  .category:last-child {
+    border-top-right-radius: 99px;
+    border-bottom-right-radius: 99px;
+  }
+}
+
+.cardContainer {
+  position: relative;
+  display: block;
+  max-width: 952px;
+  height: 368px;
+  margin: 0 auto;
+
+  .cardDescription {
+    font-size: 16px;
+    font-family: var(--thirdly-font);
+    margin-bottom: 16px;
+    line-height: 140%;
+  }
+}
+
+.cardCategory {
+  transition: all 0.5s;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  max-width: 952px;
+  display: flex;
+  align-items: center;
+}
+
+.visible {
+  transition: all 0.5s;
+  opacity: 1;
+}
+
+.hidden {
+  background: none;
+  opacity: 0;
+  transition: all 0.5s;
+}
+
+.contentCard {
+  width: 44%;
+  padding-left: 60px;
+
+  .cardName {
+    font-family: var(--secondaryFont);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+  }
+
+  p {
+    margin-top: 16px;
+    max-width: 368px;
+  }
+}
+
+.activeCategory {
+  background: #000;
+  color: white;
+  font-family: var(--thirdly-font);
+}
+
+.footer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-repeat: no-repeat;
+  height: 530px;
+  width: 100%;
+  z-index: 2;
+
+  :global {
+    .uix-x-button-thirdly {
+      width: 185px;
+      font-size: 12px;
+    }
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    background-size: contain;
+    background-image: url('/assets/images/landing/background.png');
+    bottom: 0;
+    top: 0;
+    left: -1681px;
+    right: -1681px;
+    z-index: -1;
+  }
+
+  .footerTitle {
+    font-size: 48px;
+    color: var(--text-white);
+    margin-bottom: 48px;
+    font-family: var(--secondaryFont);
+    line-height: 132%;
+    letter-spacing: 0.48px;
+
+    @media (max-width: 1024px) {
+      font-size: 34px;
+    }
+  }
+
+  div {
+    text-align: center;
+  }
+
+  :global {
+    .uix-x-button-thirdly {
+      background: white;
+      color: #000;
+    }
+  }
+}
+
+.faqSection {
+  margin: 96px 0;
+
+  position: relative;
+  z-index: 2;
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: var(--background-main);
+    left: -10000px;
+    right: -10000px;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+  }
+}
+
+.faqTitle {
+  width: 710px;
+  font-family: var(--secondaryFont);
+  font-size: 34px;
+  text-align: center;
+  margin: 0 auto 48px;
+  line-height: 132%;
+  letter-spacing: 0.34px;
+
+  @media (max-width: 1024px) {
+    font-size: 24px;
+  }
+}
+
+.faqItems {
+  width: 700px;
+  margin: 0 auto;
+}
+
+.sliderSection {
+  position: relative;
+  background: #f2f2f4;
+  padding: 96px 0;
+  z-index: 99;
+
+  h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 48px;
+    line-height: 132%;
+    letter-spacing: 0.34px;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    background: #f2f2f4;
+    bottom: 0;
+    top: 0;
+    left: -10000px;
+    right: -10000px;
+    z-index: -1;
+  }
+}
+
+@media (max-width: 1440px) {
+  .cardLeft,
+  .card {
+    width: 100%;
+    gap: 93px;
+    display: flex;
+    align-items: center;
+
+    img {
+      width: 50%;
+      max-width: 612px;
+      max-height: 418px;
+      height: 100%;
+    }
+
+    .headerCard {
+      width: 50%;
+    }
+  }
+}
